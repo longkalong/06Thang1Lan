@@ -127,13 +127,24 @@
     }
   }
 
-  // Cấu hình thời gian thực tế mở khóa hệ thống kiểm tra: 07:50 ngày 13/11/2026 (+07:00)
-  // Thông báo hiển thị với thí sinh là 08:00 nhưng thực tế mở sớm từ 07:50
-  const UNLOCK_TIMESTAMP = new Date('2026-11-13T07:50:00+07:00').getTime();
-  const EXAM_LOCK_MESSAGE = 'Hệ thống kiểm tra đang tạm khóa và sẽ mở lại vào lúc 08:00 ngày 13/11/2026.';
+  // Khóa cổng thi trên môi trường triển khai (production), chỉ mở khi chạy trên máy local
+  const IS_PORTAL_LOCKED = true;
+  const EXAM_LOCK_MESSAGE = 'Hệ thống kiểm tra trực tuyến hiện đang tạm khóa theo kế hoạch của Ban Tổ chức.';
+
+  function isLocalEnvironment() {
+    const protocol = window.location.protocol;
+    const hostname = window.location.hostname;
+    return (
+      protocol === 'file:' ||
+      hostname === 'localhost' ||
+      hostname === '127.0.0.1' ||
+      hostname === '[::1]'
+    );
+  }
 
   function isExamCurrentlyLocked() {
-    return Date.now() < UNLOCK_TIMESTAMP;
+    if (!IS_PORTAL_LOCKED) return false;
+    return !isLocalEnvironment();
   }
 
   const ALL_EXAM_CODES = ['DE01', 'DE02', 'DE03', 'DE04', 'DE05', 'DE06', 'DE07', 'DE08', 'DE09', 'DE10'];
@@ -227,14 +238,6 @@
     if (timerElements.headerBadge) timerElements.headerBadge.style.display = 'none';
     if (bottomBar) bottomBar.style.display = 'none';
     if (paletteDrawer) paletteDrawer.style.display = 'none';
-
-    // Tự động mở khóa ngay trên giao diện nếu thí sinh đang mở sẵn trang web đến 07:50
-    const msUntilUnlock = UNLOCK_TIMESTAMP - Date.now();
-    if (msUntilUnlock > 0 && msUntilUnlock < 86400000) {
-      setTimeout(() => {
-        applyExamLockState();
-      }, msUntilUnlock + 500);
-    }
     return true;
   }
 
