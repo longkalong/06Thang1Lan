@@ -127,8 +127,8 @@
     }
   }
 
-  // Khóa cổng thi trên môi trường triển khai (production), chỉ mở khi chạy trên máy local
-  const IS_PORTAL_LOCKED = true;
+  // Trạng thái khóa cổng thi trực tuyến (false = mở cho tất cả thí sinh)
+  const IS_PORTAL_LOCKED = false;
   const EXAM_LOCK_MESSAGE = 'Hệ thống kiểm tra trực tuyến hiện đang tạm khóa theo kế hoạch của Ban Tổ chức.';
 
   function isLocalEnvironment() {
