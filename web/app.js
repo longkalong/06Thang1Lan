@@ -65,6 +65,14 @@
     applyExamLockState();
   });
 
+  // Cảnh báo nếu thí sinh lỡ tải lại / thoát trang khi đang làm bài thi
+  window.addEventListener('beforeunload', (e) => {
+    if (screens.exam && screens.exam.classList.contains('active') && !state.isSubmitted) {
+      e.preventDefault();
+      e.returnValue = '';
+    }
+  });
+
   function initEventHandlers() {
     // Nút Bắt đầu làm bài
     const btnStart = document.getElementById('btn-start-exam');
@@ -973,10 +981,18 @@
         const rawContent = item.correctItem.noiDungDapAn || '';
         // Loại bỏ tiền tố "A. ", "B. ", "C. ", "D. " nếu đã có sẵn trong nội dung
         const contentWithoutPrefix = rawContent.replace(/^[A-D]\.\s*/i, '');
+        const sourceMeta = item.correctItem.nguonChuyenDe
+          ? `<div style="margin-top: 6px; font-size: 0.85rem; color: #334155;"><strong>Nguồn:</strong> ${escapeHtml(item.correctItem.nguonChuyenDe)}${item.correctItem.dongTaiLieu ? ` (${escapeHtml(item.correctItem.dongTaiLieu)})` : ''}</div>`
+          : '';
+        const sourceQuote = item.correctItem.nguyenVan
+          ? `<div style="margin-top: 4px; font-size: 0.84rem; font-style: italic; color: #475569; border-left: 3px solid #94a3b8; padding-left: 8px;">"${escapeHtml(item.correctItem.nguyenVan)}"</div>`
+          : '';
         cleanExplanation = `
           <div class="review-explanation">
             <strong>📖 Căn cứ tài liệu huấn luyện chuẩn:</strong><br>
             Đáp án chuẩn: <strong>${item.correctItem.kyHieu}</strong>. ${contentWithoutPrefix}
+            ${sourceMeta}
+            ${sourceQuote}
           </div>
         `;
       }

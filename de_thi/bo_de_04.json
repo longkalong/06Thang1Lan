@@ -5,266 +5,265 @@
   "tracNghiem": [
     {
       "ID": "CTCCXD001",
-      "cauHoi": "Khi đám cháy mới phát sinh tại cửa hàng xăng dầu trong lúc đang nhập hàng từ xe ô tô xi téc xuống bể chứa, lực lượng tại chỗ phải thực hiện ngay biện pháp khẩn cấp nào sau đây?",
+      "cauHoi": "Khi xảy ra cháy ở khu vực bồn chứa của cửa hàng kinh doanh xăng dầu trong lúc xe ô tô xi téc đang nhập xăng vào bể, biện pháp xử lý khẩn cấp cần triển khai ngay là gì?",
       "luaChon": [
-        "A. Tiếp tục bơm thật nhanh toàn bộ lượng xăng dầu còn lại trên xe xi téc xuống bể chứa ngầm để làm trống hoàn toàn bồn xe.",
-        "B. Mở toàn bộ nắp các bể chứa ngầm xung quanh để xả hơi xăng dầu ra ngoài không khí và dùng tia nước đặc phun vào miệng bể.",
-        "C. Dừng ngay việc xuất nhập xăng dầu, đóng các van trên xe và bể chứa, tìm cách đưa xe xi téc ra khỏi khu vực nguy hiểm và báo cháy.",
-        "D. Chỉ tập trung di chuyển các thùng dầu nhờn trong kho hàng hóa ra ngoài đường rồi đóng kín cửa phòng giao dịch chờ xe chữa cháy."
+        "A. Tiếp tục bơm thật nhanh phần xăng dầu còn lại trên xe xi téc xuống bể chứa ngầm để làm trống xi téc, sau đó mới đóng van và gọi lực lượng chữa cháy.",
+        "B. Dừng ngay việc xuất nhập, đóng các van khóa đường ống cấp vào bể chứa, phun bọt khống chế đám cháy, gọi báo cháy và di chuyển xe xi téc ra khỏi khu vực cháy.",
+        "C. Chỉ phun tia nước đặc làm mát trực tiếp vào họng nhập kín và đóng van thở của các bể chứa xung quanh, giữ nguyên vị trí xe xi téc để tránh làm rò rỉ thêm nhiên liệu.",
+        "D. Ưu tiên di chuyển toàn bộ hàng hóa, dầu nhờn và thiết bị văn phòng ra ngoài đường giao thông trước, sau đó dùng cát phủ kín khu vực cột bơm rồi chờ xe chữa cháy."
       ],
-      "dapan": 3
+      "dapan": 2
     },
     {
       "ID": "CTCCGO002",
-      "cauHoi": "Theo nguyên tắc chiến thuật chữa cháy cơ sở chế biến gỗ, việc sử dụng lực lượng và chất chữa cháy cần phải tuân thủ định hướng cơ bản nào?",
+      "cauHoi": "Theo nguyên tắc chữa cháy cơ sở gia công, chế biến gỗ, việc bảo đảm nguồn nước, lựa chọn chiến thuật ngăn cháy lan và chất chữa cháy phải tuân thủ định hướng cơ bản nào?",
       "luaChon": [
-        "A. Chỉ sử dụng bình khí chữa cháy cho các bãi gỗ ngoài trời để tránh làm ướt nguyên liệu gỗ quý của doanh nghiệp sản xuất.",
-        "B. Luôn triển khai lực lượng đứng ở phía cuối hướng gió để tận dụng luồng khói che chắn bức xạ nhiệt từ các đống gỗ đang cháy.",
-        "C. Chỉ phun nước làm mát vào phần mái tôn của nhà xưởng mà không phun trực tiếp vào các đống gỗ đang cháy ở bên trong xưởng.",
-        "D. Tập trung lực lượng, phương tiện đủ mạnh để vừa dập tắt đám cháy bằng nước với lưu lượng lớn vừa làm mát, chống cháy lan."
+        "A. Chủ yếu sử dụng phương thức tiếp nước con thoi từ nguồn nước bên ngoài, kết hợp phun khí CO2 và bột chữa cháy khô để bảo vệ nguyên liệu gỗ khỏi bị ngấm ẩm.",
+        "B. Chỉ sử dụng các lăng phun công suất lớn phun tia nước đặc vào trung tâm các đống gỗ đang cháy, hạn chế việc di dời tài sản để tránh làm xáo trộn đội hình chiến đấu.",
+        "C. Sử dụng bọt độ nở cao dạng khô phủ kín toàn bộ mái nhà xưởng và kho bãi ngoài trời nhằm cách ly oxy, chỉ dùng nước khi đám cháy đã chuyển sang giai đoạn cháy tàn.",
+        "D. Bảo đảm nguồn nước liên tục, hạn chế tiếp nước con thoi; chia cắt, di dời tài sản ngăn cháy lan; chữa cháy bằng nước (kết hợp Fireade 2000 hoặc bọt CAFS dạng ướt)."
       ],
       "dapan": 4
     },
     {
       "ID": "CTCCGO003",
-      "cauHoi": "Khi mới phát hiện cháy tại phân xưởng sản xuất của cơ sở chế biến gỗ, người chỉ huy chữa cháy cơ sở phải tổ chức thực hiện ngay nhiệm vụ kỹ thuật nào đối với hệ thống công nghệ?",
+      "cauHoi": "Khi tổ chức chữa cháy tại phân xưởng sản xuất có nhiều bụi gỗ trong cơ sở chế biến gỗ, chỉ huy chữa cháy phải lưu ý biện pháp kỹ thuật nào đối với hệ thống thiết bị và cách thức phun nước?",
       "luaChon": [
-        "A. Cắt điện khu vực cháy, dừng ngay hệ thống thông gió, hệ thống hút bụi gỗ và đóng các van ngăn lửa trên đường ống dẫn bụi.",
-        "B. Tăng tối đa công suất hoạt động của hệ thống quạt hút bụi công nghiệp để hút toàn bộ ngọn lửa từ máy cưa vào buồng chứa bụi.",
-        "C. Mở tất cả các cửa thông gió mái và bật quạt thổi gió tốc độ cao vào bên trong phân xưởng để đẩy bụi gỗ bay lên không trung.",
-        "D. Giữ nguyên điện lưới sản xuất trong phân xưởng để vận hành các băng chuyền gỗ chạy liên tục qua vùng đang có ngọn lửa cháy."
+        "A. Phối hợp cán bộ kỹ thuật dừng hệ thống điện, thông gió, khí thải; chỉ dùng lăng tia đặc sau khi đã dùng lăng phun mưa làm ẩm toàn bộ phòng có bụi gỗ.",
+        "B. Dùng ngay các lăng phun tia nước đặc công suất lớn quét mạnh lên kết cấu mái và máy móc để dập nhanh ngọn lửa, sau đó mới chuyển sang phun sương mù làm mát.",
+        "C. Duy trì hệ thống thông gió và quạt hút bụi hoạt động ở công suất tối đa trong suốt quá trình chữa cháy để hút khói, bụi gỗ ra ngoài buồng lắng và giảm nhiệt độ xưởng.",
+        "D. Chỉ ngắt nguồn điện chiếu sáng trong phân xưởng, giữ nguyên hệ thống băng tải và đường ống hút bụi vận hành nhằm đẩy nhanh các mảnh gỗ đang cháy ra khỏi khu vực máy móc."
       ],
       "dapan": 1
     },
     {
       "ID": "CTCCOT004",
-      "cauHoi": "Khi xe ô tô chở khách hoặc chở hàng hóa bị cháy trong lúc đang lưu thông trên đường bộ, người lái xe cần xử lý ban đầu theo nguyên tắc nào để đảm bảo an toàn?",
+      "cauHoi": "Khi xe ô tô chở khách hoặc xe ô tô chở hàng hóa bị cháy trong lúc đang chạy trên đường, người lái xe phải xử lý dừng xe và báo cháy theo nguyên tắc nào để bảo đảm an toàn?",
       "luaChon": [
-        "A. Điều khiển xe chạy với tốc độ cao nhất đến trạm xăng dầu gần nhất để mượn các bình chữa cháy xách tay của nhân viên bán hàng.",
-        "B. Dừng xe ở vị trí cách xa các công trình, khu dân cư, nhanh chóng tổ chức thoát nạn cho hành khách, báo cháy và chữa cháy ban đầu.",
-        "C. Đỗ xe ngay giữa lòng đường hầm hoặc trên cầu lớn để cản gió lùa rồi đóng kín tất cả các cửa xe nhằm cô lập ngọn lửa bên trong.",
-        "D. Mở nắp bình nhiên liệu của xe để xả bớt áp suất hơi xăng ra mặt đường rồi dùng nước dưới mương phun thẳng vào bình nhiên liệu."
-      ],
-      "dapan": 2
-    },
-    {
-      "ID": "CTCCOT005",
-      "cauHoi": "Theo nguyên tắc tổ chức chữa cháy xe ô tô xi téc chở xăng dầu, nếu đám cháy vừa diễn ra trên miệng xi téc vừa cháy xăng dầu chảy loang trên mặt đất thì trình tự dập tắt như thế nào?",
-      "luaChon": [
-        "A. Phải tập trung toàn bộ lăng phun bọt dập tắt ngọn lửa trên miệng xi téc trước rồi mới quay xuống dập lửa cháy loang trên mặt đất.",
-        "B. Phải dùng tia nước áp lực cao phun thẳng qua miệng xi téc vào bên trong bồn để làm tràn xăng dầu ra ngoài rồi dập tắt một lần.",
-        "C. Phải tập trung lực lượng dập tắt ngọn lửa cháy loang xung quanh trên mặt đất trước, sau đó mới tiến hành dập tắt lửa trên miệng xi téc.",
-        "D. Chỉ cần đắp đê cát xung quanh xe và chờ cho toàn bộ lượng xăng dầu bên trong xi téc tự cháy hết hoàn toàn mà không cần phun bọt."
+        "A. Cố gắng điều khiển xe chạy tiếp về bến xe gần nhất hoặc trung tâm khu dân cư nơi có trụ nước chữa cháy công cộng để thuận tiện cho việc tiếp nước dập lửa.",
+        "B. Dừng xe ngay lập tức tại vị trí phát hiện khói bất kể đang ở khu dân cư đông đúc hay cầu hẹp, tập trung di dời hàng hóa trên thùng xe trước rồi mới báo cháy.",
+        "C. Dừng xe ở cung, đoạn đường cách xa các công trình, làng bản, khu dân cư và thông báo ngay cho lực lượng chữa cháy chuyên nghiệp đến cứu chữa, dập tắt đám cháy.",
+        "D. Đỗ xe vào sát lề đường, đóng kín toàn bộ cửa lên xuống, cửa sổ khoang xe để ngăn không khí bên ngoài cấp oxy cho đám cháy và chờ lực lượng chuyên nghiệp đến xử lý."
       ],
       "dapan": 3
     },
     {
-      "ID": "CTCCKB006",
-      "cauHoi": "Khi đám cháy mới xảy ra tại một bể chứa trong kho xăng dầu, chỉ huy chữa cháy cơ sở phải tổ chức thực hiện ngay các công việc ban đầu nào trước khi lực lượng chuyên nghiệp đến?",
+      "ID": "CTCCOT005",
+      "cauHoi": "Theo nguyên tắc tổ chức chữa cháy xe ô tô xi téc chở xăng dầu, nếu đám cháy vừa diễn ra trên miệng xi téc vừa cháy xăng dầu chảy loang trên sàn và công trình lân cận thì trình tự dập lửa là gì?",
       "luaChon": [
-        "A. Mở van thông giữa các bể chứa để chia đều lượng xăng dầu đang cháy sang tất cả các bể chứa trống còn lại trong cùng một cụm bể.",
-        "B. Tắt hệ thống máy bơm nước làm mát cố định của kho để tiết kiệm nguồn điện ưu tiên cho hệ thống chiếu sáng bảo vệ vòng ngoài.",
-        "C. Phá dỡ một đoạn đê bao ngăn cháy xung quanh bể đang cháy để xả bớt dầu nóng chảy ra hệ thống cống thoát nước chung của khu vực.",
-        "D. Báo động cháy, vận hành ngay hệ thống làm mát và chữa cháy cố định, ngừng xuất nhập, đóng các van chặn và kiểm tra hệ thống đê bao."
+        "A. Tập trung toàn bộ lăng phun bọt độ nở thấp dập tắt ngọn lửa trên miệng xi téc trước nhằm triệt tiêu nguồn phát lửa, sau đó mới quay xuống dập phần xăng dầu chảy loang.",
+        "B. Phun tia nước áp lực cao thẳng vào trong xi téc qua miệng nắp để hạ nhanh nhiệt độ khối nhiên liệu bên trong, đồng thời dùng bình bột xử lý phần lửa cháy loang.",
+        "C. Chỉ phun nước làm mát vỏ xi téc và đắp đê cát khoanh vùng, để phần xăng dầu chảy loang trên sàn tự cháy hết hoàn toàn nhằm giảm lượng chất cháy tồn đọng trên mặt đất.",
+        "D. Tập trung lực lượng dập tắt ngọn lửa xung quanh trên sàn và công trình, thiết bị lân cận trước, sau đó mới tiến hành dập tắt ngọn lửa trên miệng của xi téc."
       ],
       "dapan": 4
     },
     {
-      "ID": "CTCCNCT007",
-      "cauHoi": "Trong nguyên tắc tổ chức chữa cháy nhà cao tầng và siêu cao tầng, nhiệm vụ nào phải được xác định là nhiệm vụ quan trọng hàng đầu và tiến hành đồng thời với việc khống chế đám cháy?",
+      "ID": "CTCCKB006",
+      "cauHoi": "Trong quá trình tổ chức chữa cháy kho, bể chứa xăng dầu, khi phát hiện xuất hiện các dấu hiệu chuẩn bị xảy ra hiện tượng sôi trào, bắn tung sản phẩm dầu mỏ, chỉ huy chữa cháy phải ra lệnh xử lý như thế nào?",
       "luaChon": [
-        "A. Tổ chức tìm kiếm, hướng dẫn thoát nạn và cứu người bị nạn đang mắc kẹt tại tầng bị cháy và các tầng bị nhiễm khói phía trên.",
-        "B. Tập trung di chuyển toàn bộ phương tiện xe cơ giới đang đỗ ở tầng hầm ra ngoài đường phố trước khi triển khai đội hình lên tầng cháy.",
-        "C. Tổ chức tháo dỡ toàn bộ hệ thống kính mặt dựng ở tất cả các tầng của tòa nhà để tạo lối thông gió tự nhiên từ tầng trệt lên mái.",
-        "D. Bơm nước làm ngập toàn bộ các giếng thang máy thông thường từ tầng mái xuống tầng hầm để ngăn chặn hoàn toàn hiệu ứng ống khói."
-      ],
-      "dapan": 1
-    },
-    {
-      "ID": "CTCCNCT008",
-      "cauHoi": "Khi mới phát hiện đám cháy tại nhà cao tầng, lực lượng PCCC cơ sở và ban quản lý tòa nhà phải xử lý hệ thống kỹ thuật của công trình như thế nào?",
-      "luaChon": [
-        "A. Cắt toàn bộ nguồn điện của cả máy bơm chữa cháy và hệ thống quạt tăng áp buồng thang bộ để tránh nguy cơ chập điện trên diện rộng.",
-        "B. Cắt điện khu vực cháy, đưa thang máy thông thường về tầng trệt, kích hoạt hệ thống tăng áp cầu thang bộ, hút khói và bơm chữa cháy.",
-        "C. Sử dụng tất cả các thang máy chở khách thông thường để vận chuyển người dân từ các tầng trên cao đi xuyên qua tầng đang cháy.",
-        "D. Khóa chặt toàn bộ các cửa ra vào buồng thang bộ thoát nạn và cửa lên tầng mái để ngăn không cho khói lan vào hành lang các tầng."
+        "A. Giữ nguyên các đội hình phun bọt sát chân đê bao, đồng thời tăng cường áp suất các lăng giá phun nước trực tiếp vào mặt thoáng chất lỏng để dập tắt hiện tượng sôi.",
+        "B. Ra lệnh cho các lực lượng tham gia chữa cháy nhanh chóng thu hồi phương tiện và rút ra vị trí an toàn ở khoảng cách từ 70 đến 100 m tính từ bể cháy.",
+        "C. Nhanh chóng thu hồi phương tiện và rút toàn bộ lực lượng chữa cháy ra ngoài phạm vi bức xạ nhiệt ở khoảng cách tối thiểu từ 30 đến 50 m tính từ thành bể đang cháy.",
+        "D. Cử tổ chiến sĩ tiếp cận mở ngay các van xả đáy bể để tháo rút toàn bộ lớp đệm nước ra lòng đê bao, đồng thời duy trì phun nước làm mát liên tục tại chân thành bể."
       ],
       "dapan": 2
     },
     {
-      "ID": "CNCHBT009",
-      "cauHoi": "Khi nhận được tin báo xảy ra tai nạn đuối nước tại bãi tắm ở khu du lịch, khu vui chơi giải trí, người chỉ huy cứu nạn, cứu hộ khi đến hiện trường cần thực hiện ngay nhiệm vụ chỉ huy nào?",
+      "ID": "CTCCNCT007",
+      "cauHoi": "Khi tổ chức cứu người bị nạn trong đám cháy nhà nhiều tầng, nhà cao tầng, lực lượng chữa cháy và cứu nạn, cứu hộ phải thực hiện tuần tự ưu tiên cứu người theo thứ tự nào?",
       "luaChon": [
-        "A. Yêu cầu rút toàn bộ nước trong hồ hoặc đắp đê ngăn sóng biển hoàn toàn trước khi cho phép các tổ trinh sát tiếp cận mặt nước.",
-        "B. Tự mình nhảy ngay xuống nước bơi ra xa bờ một mình mà không cần nắm tình hình hay phân công nhiệm vụ cho các chiến sĩ đi cùng.",
-        "C. Nhanh chóng nắm tình hình người bị nạn và đặc điểm vùng nước, tổ chức trinh sát, khoanh vùng hiện trường và quyết định phương án cứu người.",
-        "D. Chỉ đứng trên bờ lập biên bản vụ việc với ban quản lý khu du lịch và giao toàn bộ việc lặn tìm kiếm cho khách du lịch tình nguyện."
+        "A. Ưu tiên cứu những người tập trung trên tầng mái và tầng cao nhất trước, tiếp theo là các tầng phía dưới tầng cháy, cuối cùng mới vào tầng đang bị cháy.",
+        "B. Ưu tiên cứu những người bị kẹt lại trong tầng đang bị cháy, tiếp theo là các tầng trên tầng bị cháy, sau đó mới đến các tầng dưới tầng bị cháy.",
+        "C. Ưu tiên sơ tán toàn bộ người ở các tầng phía dưới tầng bị cháy trước để giải phóng buồng thang bộ, sau đó mới triển khai lên cứu người tại tầng cháy và tầng trên.",
+        "D. Triển khai tìm kiếm và đưa người ra ngoài đồng loạt theo thứ tự từ tầng thấp lên tầng cao, không phân biệt tầng đang có cháy hay các tầng đã bị nhiễm khói."
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CTCCNCT008",
+      "cauHoi": "Khi vận hành hệ thống chống tụ khói trong đám cháy nhà cao tầng, chỉ huy chữa cháy cần tuân thủ nghiêm quy định kỹ thuật nào về số tầng được mở cửa hút khói?",
+      "luaChon": [
+        "A. Chỉ mở cửa hút khói ở nhiều nhất 2 tầng; nghiêm cấm mở từ 3 tầng trở lên vì vượt công suất quạt hút sẽ gây hiệu ứng ngược đẩy khói vào các tầng bên trên.",
+        "B. Mở đồng loạt cửa hút khói ở tất cả các tầng từ tầng bị cháy lên đến tầng mái để tăng tối đa lưu lượng thoát khói ra khỏi hành lang và buồng thang bộ.",
+        "C. Mở tối thiểu từ 3 đến 5 tầng cửa hút khói xung quanh tầng bị cháy nhằm cân bằng áp suất trong giếng chống tụ khói và tránh quá tải cho động cơ quạt hút.",
+        "D. Đóng kín toàn bộ các cửa hút khói và ngắt hệ thống quạt thổi không khí ngoài vào tòa nhà để hạn chế luồng khí cung cấp thêm oxy làm đám cháy phát triển mạnh hơn."
+      ],
+      "dapan": 1
+    },
+    {
+      "ID": "CNCHBT009",
+      "cauHoi": "Khi đến hiện trường vụ tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí, người chỉ huy cứu nạn, cứu hộ cần thực hiện ngay những nhiệm vụ chỉ huy nào sau đây?",
+      "luaChon": [
+        "A. Tổ chức lập biên bản xác minh nguyên nhân tai nạn với ban quản lý khu du lịch trước, sau đó mới cử lực lượng trinh sát tiếp cận khu vực mặt nước tìm kiếm nạn nhân.",
+        "B. Điều động toàn bộ cán bộ, chiến sĩ lập tức bơi trực tiếp ra vùng nước sâu tìm kiếm ngay mà chưa đánh giá tình trạng sóng, dòng chảy hay phân chia khu vực chiến đấu.",
+        "C. Thu thập thông tin tai nạn, vị trí, số lượng, tình trạng nạn nhân, diễn biến vùng nước; quyết định phương án, giao nhiệm vụ, phân chia khu vực và bảo đảm an toàn.",
+        "D. Giao toàn bộ quyền chỉ huy tìm kiếm cứu nạn dưới nước cho lực lượng cứu hộ cơ sở tại bãi tắm, lực lượng chuyên nghiệp chỉ đảm nhiệm công tác bảo vệ an ninh trật tự trên bờ."
       ],
       "dapan": 3
     },
     {
       "ID": "CNCHDN010",
-      "cauHoi": "Theo nguyên tắc tổ chức cứu nạn, cứu hộ tai nạn đuối nước ở sông, suối, thác nước, hồ, ao, giếng, yêu cầu nào về bảo đảm an toàn cho lực lượng trực tiếp làm nhiệm vụ phải được tuân thủ nghiêm ngặt?",
+      "cauHoi": "Theo yêu cầu bảo đảm an toàn trong công tác cứu nạn, cứu hộ người bị đuối nước tại sông, suối, thác nước, hồ, ao, giếng, quy định về trang bị bảo hộ và thông tin khi làm việc dưới nước là gì?",
       "luaChon": [
-        "A. Chiến sĩ khi bơi ra cứu người phải mặc nguyên bộ quần áo chữa cháy tráng nhôm và đi ủng cao su nặng để chống lạnh dưới nước.",
-        "B. Chiến sĩ lặn tìm kiếm dưới sông sâu không được buộc dây tín hiệu vào người để tránh bị vướng vào các cành cây hoặc đá ngầm.",
-        "C. Khi xuống giếng sâu cứu người chỉ cần nín thở tự nhiên để xuống nhanh mà không cần kiểm tra khí độc hay mang theo bình thở cách ly.",
-        "D. Cán bộ, chiến sĩ trực tiếp xuống nước phải mặc áo phao hoặc trang bị lặn, có dây cứu nạn bảo hiểm và luôn hỗ trợ nhau theo tổ, nhóm."
+        "A. Chỉ trang bị bộ thiết bị lặn khi độ sâu mặt nước vượt quá 15 m, còn ở sông suối nông chỉ cần mặc quần áo bảo hộ thông thường và bỏ qua việc bố trí người giữ dây trên bờ.",
+        "B. Khi chiến sĩ lặn tìm kiếm ở khu vực sông, suối có nhiều đá ngầm phải tháo bỏ dây liên lạc nối với lực lượng trên bờ để tránh bị vướng mắc dây vào vật cản dưới đáy nước.",
+        "C. Trường hợp có nhiều người bị nạn cùng lúc phải ưu tiên đưa người còn tỉnh táo, biết bơi lên bờ trước để giải phóng mặt nước, sau đó mới tiếp cận nạn nhân đang nguy kịch.",
+        "D. Trang bị đầy đủ thiết bị bảo hộ cần thiết (phao, áo phao, bộ thiết bị lặn, thiết bị hỗ trợ thở...) và quy định tín hiệu dây giữa lực lượng trên bờ với dưới mặt nước."
       ],
       "dapan": 4
     },
     {
       "ID": "CTCCCR011",
-      "cauHoi": "Theo nguyên tắc tổ chức chữa cháy rừng, để nhanh chóng khống chế và dập tắt đám cháy rừng đạt hiệu quả cao nhất, cần phải quán triệt phương châm huy động lực lượng như thế nào?",
+      "cauHoi": "Theo nguyên tắc tổ chức chữa cháy rừng, việc quán triệt phương châm \"bốn tại chỗ\" bao gồm những nội dung cốt lõi nào?",
       "luaChon": [
-        "A. Thực hiện nghiêm phương châm bốn tại chỗ, huy động sức mạnh tổng hợp của nhiều lực lượng và ưu tiên ngăn chặn hướng cháy lan chính.",
-        "B. Chỉ sử dụng duy nhất xe chữa cháy chuyên nghiệp phun nước từ đường nhựa vào rừng mà không huy động lực lượng kiểm lâm hay người dân.",
-        "C. Luôn bố trí toàn bộ lực lượng đứng chặn trực diện ở ngay phía trước đầu ngọn lửa lớn đang cháy lan nhanh từ chân dốc lên đỉnh dốc.",
-        "D. Chờ cho đám cháy rừng lan từ trên đồi cao xuống đến sát khu vực ruộng nước ở chân núi rồi mới bắt đầu triển khai lực lượng dập tắt."
+        "A. Chỉ huy tại chỗ, lực lượng tại chỗ, phương tiện tại chỗ, hậu cần tại chỗ.",
+        "B. Phòng ngừa tại chỗ, trinh sát tại chỗ, cứu nạn tại chỗ, bảo vệ hiện trường tại chỗ.",
+        "C. Cảnh báo tại chỗ, kiểm lâm tại chỗ, máy móc cơ giới tại chỗ, y tế cấp cứu tại chỗ.",
+        "D. Chủ rừng tại chỗ, dân quân tự vệ tại chỗ, nguồn nước tại chỗ, đường băng cản lửa tại chỗ."
       ],
       "dapan": 1
     },
     {
       "ID": "CTCCNLK012",
-      "cauHoi": "Khi đám cháy mới phát sinh tại một ngôi nhà ở liên kế kết hợp kinh doanh trong khu dân cư, lực lượng tại chỗ (dân phòng, người dân) cần ưu tiên thực hiện ngay các biện pháp nào?",
+      "cauHoi": "Khi đám cháy mới phát sinh tại nhà ở liên kế kết hợp kinh doanh, chỉ huy chữa cháy của cơ sở (chủ hộ hoặc lực lượng dân phòng) cần thực hiện ngay những nhiệm vụ nào?",
       "luaChon": [
-        "A. Đóng sập cửa cuốn mặt tiền từ bên ngoài và khóa chặt lại để ngăn không cho không khí bên ngoài lùa vào cung cấp oxy cho đám cháy.",
-        "B. Hô hoán báo động, gọi báo cháy, cắt điện ngôi nhà cháy, sử dụng phương tiện tại chỗ cứu người mắc kẹt và khống chế ngọn lửa ban đầu.",
-        "C. Dùng vòi nước sinh hoạt phun thẳng vào đường dây điện cao thế đi ngang qua trước mặt tiền nhà để làm mát hệ thống cáp viễn thông.",
-        "D. Tập trung toàn bộ người dân lên mái của ngôi nhà đang cháy để dỡ từng viên ngói ném xuống tầng một nhằm đè tắt ngọn lửa."
-      ],
-      "dapan": 2
-    },
-    {
-      "ID": "CTCCNLK013",
-      "cauHoi": "Theo nguyên tắc chiến thuật chữa cháy nhà liên kế, khi tiếp cận ngôi nhà đang cháy có người mắc kẹt bên trong nhưng lối cửa chính ở tầng một đã bị lửa bao trùm, cần xử lý theo nguyên tắc nào?",
-      "luaChon": [
-        "A. Chỉ đứng ở ngoài đường phun nước qua cửa chính vào tầng một cho đến khi đám cháy tắt hẳn rồi mới vào kiểm tra các tầng lầu.",
-        "B. Yêu cầu những người đang mắc kẹt ở các tầng trên cao tự chạy xuyên qua vùng lửa ở cầu thang bộ tầng một để thoát ra ngoài.",
-        "C. Triển khai đồng thời việc phun nước làm mát, khống chế lửa ở tầng một và bắc thang hoặc qua nhà liền kề phá dỡ chuồng cọp để cứu người.",
-        "D. Dùng máy xúc cơ giới phá sập toàn bộ bức tường chịu lực của ngôi nhà liền kề bên cạnh để tạo bãi đất trống cho xe chữa cháy đỗ."
+        "A. Đóng kín toàn bộ cửa cuốn và cửa sổ các tầng để cô lập oxy bên trong ngôi nhà, sau đó chờ lực lượng Cảnh sát PCCC và CNCH đến tổ chức phá cửa chữa cháy.",
+        "B. Ưu tiên huy động người thân tập trung di chuyển toàn bộ hàng hóa, tài sản giá trị cao tại tầng một ra ngoài trước, sau đó mới hô hoán báo động cho các tầng trên.",
+        "C. Báo động, huy động lực lượng, dùng phương tiện tại chỗ khoanh vùng ngăn cháy lan, hướng dẫn thoát nạn; khi Cảnh sát PCCC và CNCH đến phải báo cáo và bàn giao quyền chỉ huy.",
+        "D. Tiếp tục nắm giữ quyền chỉ huy trực tiếp các mũi tấn công bên trong nhà ngay cả khi lực lượng chuyên nghiệp đã có mặt vì chủ hộ thông thạo kết cấu các phòng hơn."
       ],
       "dapan": 3
     },
     {
-      "ID": "CNCHTC014",
-      "cauHoi": "Trong nguyên tắc bố trí phương tiện và tiếp cận cứu người bị nạn trên cao, việc lựa chọn điểm neo cố định dây cứu nạn, cứu hộ phải đảm bảo yêu cầu kỹ thuật bắt buộc nào?",
+      "ID": "CTCCNLK013",
+      "cauHoi": "Trong công tác cứu người ở đám cháy nhà liên kế, khi cầu thang bộ bên trong và lối ra vào chính đã bị lửa, khói bao trùm, lực lượng chữa cháy và cứu nạn, cứu hộ phải triển khai cứu người theo hướng nào?",
       "luaChon": [
-        "A. Điểm neo phải được buộc vào các đường ống nhựa thoát nước mưa hoặc lan can kính trang trí ở gần vị trí người bị nạn nhất.",
-        "B. Chỉ sử dụng một dây đơn duy nhất không cần dây bảo hiểm phụ để giảm trọng lượng mang vác cho chiến sĩ khi tụt dây từ trên cao.",
-        "C. Điểm neo phải đặt ở ngay phía dưới vị trí đang có ngọn lửa và khói nóng bốc lên từ các tầng dưới để dễ quan sát bằng mắt thường.",
-        "D. Điểm neo phải là các cấu kiện thật sự vững chắc, chịu được tải trọng lớn, có lót bảo vệ dây ở các góc cạnh sắc và luôn có điểm neo dự phòng."
+        "A. Chỉ tập trung phun nước qua cửa chính để dập tắt hoàn toàn ngọn lửa ở tầng một trước, sau khi hết lửa mới tiến lên cầu thang bộ kiểm tra và đưa người bị nạn xuống.",
+        "B. Dùng phương tiện chuyên dùng (thang móc, dây cứu người, xe thang...) phá dỡ lồng sắt tiếp cận cửa sổ, ban công hoặc triển khai qua mái, ban công công trình lân cận.",
+        "C. Hướng dẫn người bị nạn ở các tầng trên dùng khăn ướt che mũi miệng rồi chạy thật nhanh xuyên qua khu vực cầu thang bộ đang bị lửa khói bao trùm để thoát xuống tầng một.",
+        "D. Ưu tiên dùng thiết bị cơ giới phá dỡ bức tường chịu lực ngăn cách giữa hai căn nhà ở tầng một để mở đường tiếp cận thay vì sử dụng cửa sổ, ban công hay mái công trình lân cận."
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CNCHTC014",
+      "cauHoi": "Khi sử dụng dây cứu nạn, cứu hộ để đưa cán bộ, chiến sĩ lên các tầng hoặc chuyển người bị nạn từ trên cao xuống, lực lượng cứu nạn, cứu hộ phải bảo đảm yêu cầu an toàn kỹ thuật nào?",
+      "luaChon": [
+        "A. Chọn vị trí buộc dây gần mép ngoài ban công hoặc khung cửa sổ nhất bất kể độ bền kết cấu nhằm rút ngắn tối đa chiều dài dây thả xuống mặt đất.",
+        "B. Bố trí điểm neo cố định ở tầng thấp hơn vị trí người bị nạn một tầng để lực lượng cứu nạn dễ quan sát trực tiếp và thuận tiện điều chỉnh tốc độ hạ dây.",
+        "C. Có thể sử dụng các loại dây thừng dân dụng sẵn có tại công trình khi thiếu dây chuyên dụng và chỉ cần một điểm neo duy nhất để tiết kiệm thời gian triển khai.",
+        "D. Chọn dây có độ bền cao, nắm vững kỹ thuật sử dụng và chú ý xác định điểm neo, buộc thiết bị cố định, phù hợp, chắc chắn nhằm hạn chế tai nạn bất ngờ."
       ],
       "dapan": 4
     },
     {
       "ID": "CNCHTC015",
-      "cauHoi": "Khi tổ chức cứu nạn, cứu hộ tại hiện trường có sự cố rò rỉ hóa chất độc hại, nguyên tắc tiếp cận hiện trường và bố trí lực lượng, phương tiện phải thực hiện như thế nào?",
+      "cauHoi": "Trong tổ chức hoạt động cứu nạn, cứu hộ có người mắc kẹt trên cao, nguyên tắc bố trí và sử dụng phương tiện cứu nạn, cứu hộ phải bảo đảm những yêu cầu nào sau đây?",
       "luaChon": [
-        "A. Tiếp cận từ phía đầu hướng gió và ở vị trí cao hơn khu vực rò rỉ, trang bị đầy đủ phương tiện bảo hộ chống độc và thiết bị thở cách ly.",
-        "B. Tiếp cận từ phía cuối hướng gió và ở vùng trũng thấp nhất để nhanh chóng thu gom toàn bộ lượng hóa chất lỏng đang chảy tràn.",
-        "C. Cho toàn bộ xe chữa cháy chạy thẳng vào vùng tâm đám mây khí độc trước khi cán bộ, chiến sĩ đeo mặt nạ phòng độc cách ly.",
-        "D. Sử dụng quạt thổi khói công suất lớn thổi trực diện đám mây khí độc hướng về phía khu vực tập kết người dân để làm loãng hóa chất."
+        "A. Phát huy tính năng phương tiện, an toàn tuyệt đối, cơ động không cản trở giao thông, không kích động nạn nhân và luôn có đệm nhảy, bạt căng bảo vệ phía dưới.",
+        "B. Triển khai công khai toàn bộ xe thang, đèn còi ưu tiên và thiết bị phá dỡ áp sát ngay vị trí nạn nhân từ đầu để tạo áp lực tâm lý buộc nạn nhân rời khỏi điểm nguy hiểm.",
+        "C. Chỉ bố trí đệm nhảy hoặc bạt căng phía dưới khi vị trí nạn nhân cao trên 15 m, còn ở độ cao thấp hơn thì chỉ tập trung sử dụng xe thang và dây cứu người.",
+        "D. Đặt cố định toàn bộ xe cứu nạn, cứu hộ chắn ngang toàn bộ mặt đường trước công trình nhằm tận dụng thân xe làm vật cản bảo vệ hiện trường thay cho việc khoanh vùng."
       ],
       "dapan": 1
     },
     {
       "ID": "CNCHDS016",
-      "cauHoi": "Theo nguyên tắc tổ chức cứu nạn, cứu hộ người bị mắc kẹt dưới sâu, trước khi cử cán bộ, chiến sĩ xuống không gian sâu hạn chế để tiếp cận nạn nhân thì bắt buộc phải thực hiện biện pháp nào?",
+      "cauHoi": "Theo biện pháp an toàn chống ngạt khí khi cứu nạn, cứu hộ người mắc kẹt dưới hố sâu, giếng sâu, vị trí thấp trong công trình, lực lượng cứu nạn phải thực hiện những biện pháp nào?",
       "luaChon": [
-        "A. Bơm đầy nước sạch vào lòng giếng hoặc hầm sâu để đẩy người bị nạn nổi tự nhiên lên sát miệng giếng mà không cần dùng dây tời.",
-        "B. Kiểm tra nồng độ oxy và các khí độc, khí cháy nổ, tiến hành thông gió cưỡng bức liên tục và trang bị đầy đủ bình thở, dây bảo hiểm.",
-        "C. Thả các bó đuốc lửa đang cháy xuống dưới đáy hầm sâu để đốt cháy hết toàn bộ lượng khí độc tích tụ ở bên dưới không gian kín.",
-        "D. Cho nhiều chiến sĩ cùng lúc nhảy tự do xuống đáy hố sâu mà không buộc dây cứu nạn để rút ngắn thời gian tiếp cận người bị nạn."
+        "A. Kiểm tra nồng độ oxy, khí độc dưới sâu; áp dụng thông gió, cấp khí sạch, dùng máy hút khí độc hoặc thả bình khí xuống vị trí nạn nhân để giảm nồng độ khí độc.",
+        "B. Cử ngay chiến sĩ đeo mặt nạ lọc độc thông thường xuống tiếp cận đưa nạn nhân lên trước, sau khi hoàn thành giải cứu mới tiến hành đo nồng độ oxy và khí độc dưới hố.",
+        "C. Dùng lăng chữa cháy phun tia nước đặc liên tục dọc thành hố sâu nhằm hòa tan hoàn toàn các loại khí độc tích tụ dưới đáy rồi mới triển khai thang ba xuống cứu nạn.",
+        "D. Mở rộng miệng hố để không khí tự lưu thông tự nhiên trong ít nhất 30 phút nhằm phân tán khí độc trước khi tiến hành kiểm tra tình trạng nạn nhân và triển khai dây tời."
       ],
-      "dapan": 2
+      "dapan": 1
     },
     {
       "ID": "CNCHDS017",
-      "cauHoi": "Khi đến hiện trường vụ tai nạn người bị mắc kẹt dưới sâu, người chỉ huy cứu nạn, cứu hộ phải thực hiện ngay nhiệm vụ chỉ huy ban đầu nào đối với khu vực quanh miệng hố, miệng giếng?",
+      "cauHoi": "Trong tổ chức cứu nạn, cứu hộ sự cố, tai nạn có người mắc kẹt dưới sâu, hoạt động khoanh vùng hiện trường phải được triển khai như thế nào để bảo đảm an toàn và hiệu quả?",
       "luaChon": [
-        "A. Cho tất cả người dân và phương tiện cơ giới hạng nặng đứng tập trung sát mép miệng hố để cùng quan sát xuống phía dưới đáy sâu.",
-        "B. Dùng máy đầm rung công suất lớn đầm chặt vùng đất sát mép miệng giếng trong lúc người bị nạn vẫn đang nằm ở dưới đáy giếng.",
-        "C. Khoanh vùng hiện trường, đưa người không có nhiệm vụ ra xa miệng hố để tránh làm sạt lở đất đá rơi xuống và tổ chức liên lạc với nạn nhân.",
-        "D. Đậy kín hoàn toàn nắp miệng giếng hoặc miệng hầm lại để giữ ấm cho người bị nạn trong suốt thời gian chờ lắp đặt giá ba chân."
+        "A. Chỉ triển khai khoanh vùng hiện trường sau khi đã hoàn thành công tác trinh sát và xác định chính xác độ sâu, tình trạng chấn thương của tất cả các nạn nhân.",
+        "B. Chia hiện trường thành 2 vùng, trong đó bố trí chung khu vực sơ cấp cứu ban đầu, xe cứu thương và phương tiện dự phòng ngay tại Vùng 1 sát miệng hố sâu.",
+        "C. Tổ chức song song với trinh sát, tìm kiếm; chia 3 vùng trong đó Vùng 1 chỉ dành cho lực lượng CNCH chuyên nghiệp làm việc, không để yếu tố bên ngoài tác động.",
+        "D. Cho phép người thân nạn nhân và lực lượng hỗ trợ vòng ngoài đứng trong Vùng 1 quanh miệng giếng, miệng hố để thuận tiện trao đổi thông tin và trấn an người bị nạn."
       ],
       "dapan": 3
     },
     {
       "ID": "CNCHSD018",
-      "cauHoi": "Theo nguyên tắc an toàn trong công tác cứu nạn, cứu hộ sập đổ nhà, công trình xây dựng, việc sử dụng các phương tiện cơ giới hạng nặng (cẩu, máy xúc, máy ủi) phải tuân thủ quy định nào?",
+      "cauHoi": "Khi thực hiện đào bới, giải phóng người bị nạn đang bị chôn vùi dưới đất, đá, gạch vữa tại hiện trường sập đổ công trình, lực lượng cứu nạn, cứu hộ phải tuân thủ quy tắc kỹ thuật nào?",
       "luaChon": [
-        "A. Được phép cho máy xúc múc thẳng vào bất kỳ vị trí nào của đống đổ nát ngay khi vừa đến hiện trường mà không cần dò tìm nạn nhân.",
-        "B. Cho phép các xe tải ben hạng nặng chạy trực tiếp lên trên bề mặt các tấm sàn bê tông bị sập để rút ngắn quãng đường vận chuyển gạch vỡ.",
-        "C. Chỉ sử dụng máy cơ giới hạng nặng vào ban đêm khi đã tắt hết hệ thống đèn chiếu sáng hiện trường để tránh làm chói mắt người lái máy.",
-        "D. Không tự ý dùng máy cơ giới đào bới trực tiếp lên khu vực nghi có người còn sống khi chưa xác định rõ vị trí nạn nhân và chưa chèn chống."
+        "A. Sử dụng máy xúc hoặc thiết bị đục phá cơ giới đào trực tiếp sát vị trí nghi có người bị nạn để rút ngắn tối đa thời gian giải phóng toàn bộ cơ thể nạn nhân.",
+        "B. Khi gần tới nạn nhân nên dùng tay loại bỏ vật liệu, ưu tiên làm lộ phần đầu trước (nếu thấy chân trước phải đổi chiều đào tìm phía đầu) và không lôi kéo khi cơ thể còn bị vùi lấp.",
+        "C. Khi phát hiện phần chân hoặc tay nạn nhân lộ ra thì ưu tiên bám giữ và kéo dần nạn nhân theo hướng đó ra khỏi đống đổ nát trước khi tiếp tục đào bới tìm phần đầu.",
+        "D. Giải phóng đồng thời toàn bộ phần thân và tay chân để cố định xương gãy ngay dưới hố sập, chỉ tiến hành kiểm tra hô hấp và làm sạch mũi miệng sau khi đưa nạn nhân lên cáng."
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CNCHSD019",
+      "cauHoi": "Tại hiện trường sập đổ nhà, công trình có nguy cơ xảy ra sập đổ thứ cấp, biện pháp bảo đảm an toàn và bố trí lực lượng cứu nạn, cứu hộ phải tuân thủ nguyên tắc nào?",
+      "luaChon": [
+        "A. Huy động tối đa quân số các tổ cứu nạn đồng loạt vào vùng nguy hiểm để hoàn thành việc đào bới thật nhanh trước khi các cấu kiện xây dựng tiếp tục dịch chuyển.",
+        "B. Tạm dừng toàn bộ việc kê chèn, gia cố chống sập đổ nhằm tránh phát sinh rung chấn, chỉ sử dụng chó nghiệp vụ làm việc liên tục không nghỉ cho đến khi tìm hết nạn nhân.",
+        "C. Dùng phương tiện cơ giới hạng nặng kéo sập toàn bộ các phần kết cấu còn đứng vững của công trình trước khi cho các tổ trinh sát mang thiết bị bảo hộ tiếp cận tìm kiếm.",
+        "D. Gia cố chống sập đổ hoặc loại bỏ vị trí có nguy cơ đổ sập, đồng thời bố trí lực lượng CNCH ở mức thấp nhất có thể nhưng vẫn bảo đảm hiệu quả công tác CNCH."
       ],
       "dapan": 4
     },
     {
-      "ID": "CNCHSD019",
-      "cauHoi": "Tại hiện trường sập đổ nhà, công trình, người chỉ huy cứu nạn, cứu hộ phải thiết lập ngay cơ chế giám sát an toàn nào để bảo vệ lực lượng đang làm việc trong vùng nguy hiểm?",
-      "luaChon": [
-        "A. Cử cán bộ an toàn theo dõi liên tục sự dịch chuyển của kết cấu công trình và quy định rõ tín hiệu cảnh báo rút quân khẩn cấp.",
-        "B. Thu hồi toàn bộ bộ đàm liên lạc của các tổ cứu nạn đang chui trong hốc sập để tránh sóng vô tuyến làm nhiễu thiết bị dò tìm âm thanh.",
-        "C. Khóa tất cả các lối ra vào khu vực đống đổ nát từ bên ngoài cho đến khi các tổ cứu nạn đưa được toàn bộ nạn nhân ra khỏi hiện trường.",
-        "D. Yêu cầu các chiến sĩ tháo bỏ mũ bảo hộ và găng tay bảo hộ khi chui vào các khoảng trống hẹp để di chuyển cơ thể được nhẹ nhàng hơn."
-      ],
-      "dapan": 1
-    },
-    {
       "ID": "CTCCTG020",
-      "cauHoi": "Khi đám cháy mới phát sinh tại cơ sở tôn giáo, tín ngưỡng (chùa, đền, đình, nhà thờ), người đứng đầu cơ sở và lực lượng tại chỗ cần thực hiện ngay những nhiệm vụ nào?",
+      "cauHoi": "Khi đám cháy mới phát sinh tại cơ sở tôn giáo (chùa, nhà thờ, đền, thánh thất...), chỉ huy chữa cháy của cơ sở và lực lượng PCCC tại chỗ phải xử lý theo trình tự thống nhất nào?",
       "luaChon": [
-        "A. Đóng kín tất cả các cửa gỗ của khu vực chánh điện và giữ nguyên hệ thống điện chiếu sáng bên trong để người dân tiếp tục hành lễ.",
-        "B. Báo động cháy, hướng dẫn khách hành hương thoát nạn, cắt điện khu vực cháy, dùng phương tiện tại chỗ chữa cháy và di chuyển cổ vật quý.",
-        "C. Tập trung toàn bộ đồ thờ cúng bằng gỗ, vải, giấy, vàng mã gom vào giữa gian chính điện để tạo thành đê chắn ngăn ngọn lửa lan rộng.",
-        "D. Chờ lực lượng Cảnh sát PCCC và CNCH đến mới được phép mở cổng chùa và tuyệt đối không được sử dụng bình chữa cháy xách tay tại chỗ."
+        "A. Đóng kín tất cả cửa khu vực chính điện và cửa phụ để ngăn gió lùa, giữ nguyên hệ thống điện chiếu sáng phục vụ di chuyển đồ thờ cúng ra ngoài sân.",
+        "B. Huy động toàn bộ tín đồ và người dân tập trung di dời cổ vật, đồ thờ cúng có giá trị ra khỏi khu vực cháy trước khi gọi báo cháy 114 và ngắt nguồn điện.",
+        "C. Cắt điện khu vực cháy, hô hoán báo động, gọi báo cháy 114, hướng dẫn thoát nạn, dùng phương tiện tại chỗ chữa cháy, di dời tài sản chống cháy lan và bàn giao quyền chỉ huy.",
+        "D. Chỉ đứng ngoài cổng chính chờ lực lượng Cảnh sát PCCC và CNCH đến tiếp cận triển khai chữa cháy, không tự ý cắt điện hoặc sử dụng phương tiện chữa cháy tại chỗ."
       ],
-      "dapan": 2
+      "dapan": 3
     }
   ],
   "tuLuan": [
     {
       "ID": "TL001",
       "cauHoi": "Đồng chí hãy trình bày nguyên tắc tổ chức chữa cháy và nội dung trinh sát đám cháy đối với kho, bể chứa xăng dầu?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
-        "huy động tập trung lực lượng phương tiện đủ mạnh",
-        "tận dụng hệ thống làm mát chữa cháy cố định",
-        "làm mát liên tục bể cháy và bể lân cận",
-        "chuẩn bị đầy đủ cơ số chất tạo bọt",
-        "tấn công đồng loạt dứt điểm",
-        "chủ động phòng ngừa sôi trào bắn tóe nổ bể",
-        "trinh sát có cán bộ kỹ thuật kho tham gia",
-        "xác định người bị nạn khả năng thoát nạn",
-        "loại bể chứa dung tích mức độ hư hỏng",
-        "loại xăng dầu chiều cao mức chất lỏng",
-        "sự tồn tại lớp nước đệm dưới đáy bể",
-        "tình trạng mái bể các van thở van chặn",
-        "tình trạng đê bao rãnh thoát nước ngăn lửa",
-        "tình trạng hệ thống làm mát chữa cháy cố định",
-        "nguồn nước dự trữ lượng bọt tại kho"
+        "cháy nhiều bể lực lượng phương tiện không đủ thì tập trung dập tắt từng bể",
+        "nguyên tắc chọn bể chữa cháy trước là hạn chế cháy lan đến các bể lân cận",
+        "chữa cháy bể có nhiều khả năng cháy lan trước đồng thời làm mát bể kế cận",
+        "các bể cháy liền nhau thì chữa bể bị cháy ở đầu gió trước",
+        "hai bể cháy cạnh nhau cùng ngang hướng gió thì chữa bể có nhiệt độ bốc cháy cao hơn trước",
+        "chưa đủ lực lượng dập một bể thì chữa cháy xung quanh bể và làm lạnh bể cháy bể kế cận",
+        "chỉ khi tập trung đủ lực lượng phương tiện và dự trữ chất tạo bọt mới phun bọt tấn công liên tục",
+        "trinh sát số lượng và loại xăng dầu trong bể đang cháy và các bể lân cận",
+        "đặc điểm kiến trúc và tình trạng bể đang cháy và các bể lân cận",
+        "có đê ngăn xăng dầu không và tình trạng đê còn tác dụng không",
+        "tình trạng và tác dụng các ống dẫn các van đường ống công nghệ ở bể đang cháy",
+        "khả năng bơm chuyển xăng dầu sang cụm bể khác hoặc bơm nước vào bể cháy bảo vệ và xáo trộn",
+        "khả năng sôi trào của dầu dự kiến thời gian sôi trào và địa hình nơi dầu có thể tràn ra",
+        "số lượng tình trạng phương tiện chữa cháy cố định nguồn nước thiết bị tạo bọt chất tạo bọt"
       ]
     },
     {
       "ID": "TL002",
       "cauHoi": "Đồng chí hãy trình bày các phương pháp và biện pháp kỹ thuật chữa cháy rừng trực tiếp và gián tiếp?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
-        "phương pháp chữa cháy rừng trực tiếp",
-        "áp dụng khi đám cháy nhỏ mới phát sinh",
-        "cháy dưới tán tốc độ lan truyền chậm",
-        "tác động trực tiếp vào mép lửa",
-        "dùng cành cây tươi bàn dập dập lửa",
-        "dùng máy thổi gió thổi tạt ngọn lửa",
-        "phun nước hóa chất đất cát phủ gốc lửa",
-        "phương pháp chữa cháy rừng gián tiếp",
-        "áp dụng khi đám cháy lớn cháy tán rừng",
-        "nhiệt lượng cao không tiếp cận trực tiếp được",
-        "tạo đường băng trắng cản lửa",
-        "phát dọn cày ủi vật liệu cháy trước mặt lửa",
-        "kết hợp tận dụng địa hình sông suối đường mòn",
-        "đốt chặn có kiểm soát từ băng cản lửa",
-        "tổ chức làm nguội dập tàn lửa chống cháy lại"
+        "đánh giá đám cháy xác định lưỡi lửa tốc độ cháy lan vật liệu cháy điều kiện tự nhiên đường băng tự nhiên",
+        "phương pháp chữa cháy trực tiếp bố trí đội hình đối đầu bao vây ngọn lửa",
+        "áp dụng đối với đám cháy cường độ thấp dễ tiếp cận tốc độ 0,4 km/giờ áp dụng vào chiều tối",
+        "tập trung người vào hướng gió lây lan chặn đứng ngay",
+        "dùng nhánh cây thân cây chuối cào ống thụt nước hoặc máy móc đập liên tục từ nhiều phía",
+        "tách rời đám cháy phân tán sức nóng giảm sấy khô vật liệu cháy lân cận",
+        "phương pháp chữa cháy gián tiếp áp dụng khi đám cháy lớn cường độ cao tốc độ nhanh diện tích lớn hơn 01 ha",
+        "làm băng khống chế lửa ở phía trước đám cháy cong về hai phía ngọn lửa",
+        "bề rộng băng 15 đến 20 m đến 20 đến 30 m ít nhất 1,5 lần chiều cao ngọn lửa",
+        "tận dụng địa hình tự nhiên sông suối ngòi hoặc cơ giới trên địa hình dốc dưới 10 độ băng rộng ít nhất 10 m",
+        "đào rãnh ngăn cháy ngầm sâu hơn lớp than bùn 20 đến 50 cm rộng 6 đến 10 m không làm sụt lở",
+        "biện pháp đốt chặn phát dọn cây cỏ đẩy về hướng đám cháy dùng dầu đốt vệt dài cháy ngược về đám cháy",
+        "đốt tạo tuyến lửa có điều khiển rộng 25 đến 40 m khoảng cách L bằng Vl nhân tau và làm nhiều đai cản lửa dự phòng"
       ]
     }
   ]

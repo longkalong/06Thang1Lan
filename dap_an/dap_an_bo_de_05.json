@@ -4,123 +4,183 @@
   "dapAnTracNghiem": [
     {
       "ID": "CTCCXD001",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Tham gia hoạt động trinh sát, điều khiển hệ thống chữa cháy tại cơ sở và cung cấp các thông tin cần thiết"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Tham gia các hoạt động trinh sát, điều khiển hệ thống chữa cháy tại cơ sở và cung cấp các thông tin cần thiết khác",
+      "nguonChuyenDe": "Chuyên đề 1: Chiến thuật chữa cháy cửa hàng kinh doanh xăng, dầu",
+      "dongTaiLieu": "L60",
+      "nguyenVan": "1.4. Đặc điểm về lực lượng, phương tiện chữa cháy tại chỗ Tại các cửa hàng kinh doanh xăng dầu đều thành lập và duy trì lực lượng PCCC cơ sở đảm bảo số lượng theo yêu cầu. Trong giờ làm việc, lực lượng này gồm thành viên Ban giám đốc, kế toán, nhân viên xuất nhập, nhân viên kỹ thuật, bảo vệ… Tuy nhiên, ngoài giờ làm việc, chỉ duy trì một số nhân viên và bảo vệ với số lượng tối thiểu. Lực lượng này hàng năm đều được huấn luyện nghiệp vụ về phòng cháy và cháy chữa và thường xuyên phối hợp với lực lượng chữa cháy chuyên nghiệp để thực tập các phương án chữa cháy đã được lập. Khi xảy ra cháy, chỉ huy chữa cháy cần huy động tối đa lực lượng cơ sở tham gia các hoạt động trinh sát, điều khiển hệ thống chữa cháy tại cơ sở và cung cấp các thông tin cần thiết khác."
     },
     {
       "ID": "CTCCXD002",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Phun bọt dập tắt đám cháy kết hợp đóng các van khóa đường ống cấp và di chuyển xe xi téc ra khỏi vùng cháy"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Phun bọt dập tắt đám cháy, kết hợp đóng các van khóa hệ thống đường ống cấp vào bể chứa và di chuyển xe xi téc ra khỏi vùng cháy",
+      "nguonChuyenDe": "Chuyên đề 1: Chiến thuật chữa cháy cửa hàng kinh doanh xăng, dầu",
+      "dongTaiLieu": "L114",
+      "nguyenVan": "Trong trường hợp xảy ra cháy ở khu vực bồn chứa khi ôtô xitéc nhập xăng vào các bể thì cần phải tiến hành phun bọt dập tắt đám cháy, kết hợp đóng các van khóa của hệ thống đường ống cấp vào các bể chứa. Đồng thời phải huy động mọi lực lượng, phương tiện cần thiết di chuyển xe xitec ra khỏi khu vực cháy."
     },
     {
       "ID": "CTCCGO003",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Để hình dung trước về khu vực chiến đấu và xác định hướng tấn công chính trước khi đến hiện trường đám cháy"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Hình dung trước về khu vực chiến đấu và xác định hướng tấn công chính trước khi đến hiện trường",
+      "nguonChuyenDe": "Chuyên đề 2: Chiến thuật chữa cháy cơ sở gia công, chế biến gỗ",
+      "dongTaiLieu": "L234-L238",
+      "nguyenVan": "Chỉ huy chữa cháy sau khi tiếp nhận thông tin về vụ cháy xảy ra phải tiến hành xử lý thông tin trên cơ sở một số nguyên tắc sau đây:\n+ Nắm bắt thông tin về hướng gió, hàng hóa bố trí trong cơ sở để hình dung trước về khu vực chiến đấu, hướng tấn công chính."
     },
     {
       "ID": "CTCCGO004",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Đặt ở đầu hướng gió, nơi thuận tiện cho việc quan sát đám cháy và toàn bộ hoạt động của lực lượng chữa cháy"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Đặt ở đầu hướng gió, nơi thuận tiện cho việc quan sát đám cháy và toàn bộ hoạt động của lực lượng, phương tiện tham gia chữa cháy",
+      "nguonChuyenDe": "Chuyên đề 2: Chiến thuật chữa cháy cơ sở gia công, chế biến gỗ",
+      "dongTaiLieu": "L254",
+      "nguyenVan": "Ban chỉ huy chữa cháy, CNCH có quyền chỉ huy tất cả các lực lượng, phương tiện tham gia chữa cháy, chịu trách nhiệm về kết quả dập tắt đám cháy, về an toàn cho người và các phương tiện trong quá trình chữa cháy. Vị trí của Ban chỉ huy chữa cháy, CNCH phải đặt ở đầu hướng gió, nơi thuận tiện cho việc quan sát đám cháy và toàn bộ các hoạt động của lực lượng, phương tiện tham gia chữa cháy."
     },
     {
       "ID": "CTCCOT005",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Để vận chuyển lực lượng, phương tiện cần thiết đến nơi xảy ra cháy hoặc hỗ trợ di chuyển phương tiện gặp sự cố"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Vận chuyển lực lượng, phương tiện cần thiết đến nơi xảy ra cháy hoặc huy động phương tiện thô sơ tiếp nước chữa cháy",
+      "nguonChuyenDe": "Chuyên đề 3: Chiến thuật chữa cháy ô tô",
+      "dongTaiLieu": "L480",
+      "nguyenVan": "Quá trình tổ chức dập tắt đám cháy phải có kế hoạch đề ra phương án cụ thể. Ngoài lực lượng phương tiện chữa cháy chuyên nghiệp, chỉ huy chữa cháy cần phải huy động phương tiện xe cứu hộ giao thống của đơn vị vận tải, quần chúng nhân dân cùng tham gia để vận chuyển lực lượng phương tiện cần thiết đến nơi xảy ra cháy hoặc các phương tiện thô sơ để tiếp nước chữa cháy."
     },
     {
       "ID": "CTCCOT006",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Đánh giá mức độ phức tạp của đám cháy, thành lập Ban tham mưu chữa cháy và phân chia các giai đoạn dập tắt cháy"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Đánh giá mức độ phức tạp của đám cháy, xét thấy cần thiết phải thành lập Ban tham mưu chữa cháy và phân chia các giai đoạn để dập tắt đám cháy",
+      "nguonChuyenDe": "Chuyên đề 3: Chiến thuật chữa cháy ô tô",
+      "dongTaiLieu": "L564",
+      "nguyenVan": "Tuy nhiên, việc sử dụng linh hoạt 2 phương pháp này trong dập tắt đám cháy ở trường hợp cháy xe ô tô xi téc chở xăng dầu là hết sức quan trọng. Để đảm bảo hiệu quả khi dập tắt các đám cháy xăng dầu, đặc biêt là các đám cháy xảy ra trên các xe ô tô xi téc, chỉ huy chữa cháy cần đánh giá mức độ phức tạp của đám cháy, xét thấy cần thiết phải thành lập Ban tham mưu chữa cháy và phân chia các giai đoạn để dập tắt đám cháy."
     },
     {
       "ID": "CTCCKB007",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Đại diện cơ sở hoặc người phụ trách công tác an toàn, kỹ thuật của khu vực, cơ sở kho bể nơi xảy ra cháy"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Đại diện cơ sở hoặc người phụ trách công tác an toàn, kỹ thuật của khu vực, cơ sở nơi xảy ra cháy",
+      "nguonChuyenDe": "Chuyên đề 4: Chiến thuật chữa cháy kho, bể chứa xăng dầu",
+      "dongTaiLieu": "L948",
+      "nguyenVan": "Bên cạnh đó, người chỉ huy cần kịp thời quyết định thành lập Ban tham mưu chữa cháy, CNCH để giúp Ban chỉ huy điều hành các hoạt động chữa cháy và CNCH tại hiện trường bảo đảm tính thống nhất, kịp thời, chính xác và hiệu quả. Thành viên tham gia Ban tham mưu có năng lực, chuyên môn sâu về nghiệp vụ chữa cháy, CNCH và đại diện cơ sở hoặc người phụ trách công tác an toàn, kỹ thuật của khu vực, cơ sở nơi xảy ra cháy."
     },
     {
       "ID": "CTCCKB008",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Truyền đạt chính xác, kịp thời mệnh lệnh từ người chỉ huy và tổng hợp, báo cáo kết quả thực hiện của các đơn vị"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Truyền đạt chính xác, kịp thời mệnh lệnh từ người chỉ huy đến chỉ huy các đơn vị tham gia và tổng hợp, theo dõi, báo cáo kết quả thực hiện",
+      "nguonChuyenDe": "Chuyên đề 4: Chiến thuật chữa cháy kho, bể chứa xăng dầu",
+      "dongTaiLieu": "L954",
+      "nguyenVan": "các đơn vị tham gia hỗ trợ chữa cháy, CNCH  và bảo đảm an ninh, trật tự tại khu vực nơi xảy ra cháy, sự cố, tai nạn; các khu vực chữa cháy, CNCH; Trung tâm Thông tin chỉ huy Công an cấp tỉnh; bộ phận tiếp nhận và xử lý thông tin báo cháy, báo tình huống CNCH của các đơn vị Cảnh sát PCCC và CNCH. Cán bộ chiến sĩ được phân công làm nhiệm vụ thông tin liên lạc có trách nhiệm truyền đạt chính xác, kịp thời mệnh lệnh từ người chỉ huy đến chỉ huy các đơn vị tham gia chữa cháy, CNCH; tổng hợp, theo dõi và báo cáo kết quả thực hiện nhiệm vụ của các đơn vị cho người chỉ huy."
     },
     {
       "ID": "CTCCNCT009",
       "dapan": 3,
       "kyHieu": "C",
-      "noiDungDapAn": "C. Chỉ huy chữa cháy trực tiếp hoặc ủy quyền cho người phát ngôn cung cấp thông tin chính xác, đầy đủ và kịp thời"
+      "noiDungDapAn": "C. Chỉ huy chữa cháy trực tiếp hoặc ủy quyền cho người phát ngôn cung cấp thông tin chính xác, đầy đủ, cập nhật và kịp thời",
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1200, L1204",
+      "nguyenVan": "Để đảm bảo thông tin đúng về vụ cháy xảy ra tại các cơ sở nhất là những vụ cháy gây thiệt hại nhiều người, chỉ huy chữa cháy trực tiếp hoặc ủy quyền cho người phát ngôn cung cấp thông tin về vụ cháy. Người phát ngôn cung cấp cho các đơn vị truyền thông về vụ việc xảy ra với các thông tin như ngày giờ xảy ra cháy, thiệt hại ban đầu, số người bị nạn,… trong đó cần nhấn mạnh đến việc triển khai của lực lượng chữa cháy chuyên nghiệp và các kết quả thực hiện nhiệm vụ của mình.\nDo đặc thù nhà nhiều tầng, cao tầng có liên quan đến số lượng người bị nạn do lượng người làm việc tại khu vực này thường tập trung đông. Vì vậy, chỉ huy chữa cháy phải là người trực tiếp thực hiện phát ngôn, truyền thông vụ cháy. Các thông tin được trao đổi ngay từ đầu đó là vị trí phát sinh cháy, thiệt hại thống kê được, công tác triển khai của các lực lượng chức năng,… Các thông tin này cần chính xác, đầy đủ, cập nhật, công khai tránh tính đa chiều của dư luận."
     },
     {
       "ID": "CTCCNCT010",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Trực tiếp kiểm tra kỹ lưỡng hiện trường đám cháy để bảo đảm an toàn sau đó mới ra quyết định thu hồi lực lượng"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Trực tiếp kiểm tra hiện trường đám cháy, sau đó mới ra quyết định thu hồi lực lượng, phương tiện",
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1328",
+      "nguyenVan": "Khi đến đám cháy, đối với các đám cháy nhỏ, không phức tạp, chỉ huy chữa cháy đưa ra nhận định đúng diễn biến tình hình, mức độ thiệt hại về tài sản từ đó quyết định phương pháp, biện pháp dập tắt đám cháy, triển khai đội hình chiến đấu. Đối với đám cháy đã tự tắt và các trường hợp lực lượng Cảnh sát PCCC và CNCH đã dập tắt, chỉ huy chữa cháy trực tiếp kiểm tra hiện trường sau đó mới ra quyết định thu hồi lực lượng, phương tiện."
     },
     {
       "ID": "CNCHBT011",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Vùng nước lạ, dòng chảy xiết, sóng, nước xoáy, đáy biển và chỗ trũng không phẳng, nền trơn, dốc, thời tiết, tàu bè"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Vùng nước lạ, dòng chảy xiết, sóng, nước xoáy, đáy biển và chỗ trũng không phẳng, nền trơn, dốc, thời tiết bão bùng, tàu bè",
+      "nguonChuyenDe": "Chuyên đề 6: Chiến thuật CNCH tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí",
+      "dongTaiLieu": "L1520, L1526",
+      "nguyenVan": "- Xác định tình hình, diễn biến sự cố, tai nạn tại hiện trường:\n+ Đối với biển: vùng nước lạ, dòng chảy xiết, sóng, nước xoáy, đáy biển và chỗ trũng không phẳng, nền trơn, dốc, thời tiết bão bùng, tàu bè."
     },
     {
       "ID": "CNCHDN012",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Tổ chức phân luồng giao thông và sẵn sàng lực lượng, phương tiện mô tô nước, ca nô phối hợp tìm kiếm, CNCH"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Tổ chức phân luồng giao thông theo nhiệm vụ, sẵn sàng lực lượng, phương tiện (mô tô nước, ca nô,...) phối hợp tổ chức tìm kiếm, cứu nạn, cứu hộ",
+      "nguonChuyenDe": "Chuyên đề 7: Chiến thuật CNCH người bị đuối nước tại sông, suối, thác nước, hồ, ao, giếng nước, hố sâu có nước",
+      "dongTaiLieu": "L2006",
+      "nguyenVan": "- Cảnh sát giao thông (giao thông đường thuỷ, giao thông đường bộ): Tổ chức phân luồng giao thông theo nhiệm vụ, sẵn sàng lực lượng, phương tiện (mô tô nước, cano,…) phối hợp với các đơn vị khác tổ chức tìm kiếm, CNCH có hiệu quả."
     },
     {
       "ID": "CTCCCR013",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Nhanh chóng báo bằng mọi cách cho cơ quan, đơn vị quản lý địa bàn nơi xảy ra cháy biết để xử lý và báo cáo cấp trên"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Bằng mọi cách nhanh chóng báo cho các cơ quan, đơn vị quản lý địa bàn nơi xảy ra cháy biết để xử lý, đồng thời báo cáo cấp trên trực tiếp của mình",
+      "nguonChuyenDe": "Chuyên đề 8: Chiến thuật chữa cháy rừng",
+      "dongTaiLieu": "L2196",
+      "nguyenVan": "Khi nhận được tin báo về vụ cháy rừng xảy ra trong địa bàn được phân công quản lý thì phải nhanh chóng huy động lực lượng, phương tiện đến tổ chức chữa cháy, đồng thời báo cho các cơ quan, đơn vị cần thiết khác biết để chi viện chữa cháy; trường hợp cháy rừng xảy ra ngoài địa bàn được phân công quản lý thì sau khi nhận được tin báo cháy phải bằng mọi cách nhanh chóng báo cho các cơ quan, đơn vị quản lý địa bàn nơi xảy ra cháy biết để xử lý, đồng thời báo cáo cấp trên trực tiếp của mình."
     },
     {
       "ID": "CTCCCR014",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Lưỡi lửa, tốc độ cháy lan, loại vật liệu cháy, điều kiện địa hình, thời tiết, số người cần thiết, nguồn nước và băng cản lửa"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Lưỡi lửa, tốc độ cháy lan, loại vật liệu cháy, địa hình, nhiệt độ không khí, tốc độ gió, thời gian trong ngày, số người cần thiết, nguồn nước và đường băng ngăn cháy tự nhiên",
+      "nguonChuyenDe": "Chuyên đề 8: Chiến thuật chữa cháy rừng",
+      "dongTaiLieu": "L2216-L2218",
+      "nguyenVan": "Phương pháp chữa cháy trực tiếp và chữa cháy gián tiếp. Để quyết định áp dụng chữa cháy trực tiếp hay gián tiếp, người chỉ huy phải nhanh chóng đánh giá đám cháy, gồm các chi tiết: Xác định lưỡi lửa (đầu đám cháy); ước lượng tốc độ cháy lan của đám cháy; loại vật liệu cháy sẽ tiếp tục; các điều kiện tự nhiên ảnh hưởng đến đám cháy như địa hình, nhiệt độ không khí, tốc độ gió, thời gian trong ngày…;\nxác định số người cần cho chữa cháy; nguồn nước có thể phục vụ chữa cháy; các đường băng ngăn cháy tự nhiên có thể lợi dụng được."
     },
     {
       "ID": "CTCCNLK015",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Khẩn trương báo động, hướng dẫn thoát nạn, ưu tiên khoanh vùng đám cháy, ngăn cháy lan và vận động người dân phối hợp"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Khẩn trương báo động, huy động lực lượng, hướng dẫn thoát nạn, ưu tiên khoanh vùng đám cháy, ngăn cháy lan và vận động người dân xung quanh phối hợp",
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2370",
+      "nguyenVan": "a) Chỉ huy chữa cháy của cơ sở Khi tiếp nhận thông tin về vụ cháy, chỉ huy chữa cháy của cơ sở là người chủ hộ hoặc lực lượng dân phòng cần khẩn trương báo động, huy động lực lượng, sử dụng phương tiện chữa cháy tại chỗ ngăn cháy lan, hướng dẫn những người có mặt trong khu vực thoát nạn. Với các nhà ở kết hợp kinh doanh, do không gian hạn chế, nhiều chất dễ cháy nên cần thiết ưu tiên việc khoanh vùng đám cháy, ngăn cháy lan và để thực hiện nhiệm vụ này, trong nhiều trường hợp chỉ huy chữa cháy của cơ sở cần phải vận động người dân xung quanh phối hợp dập tắt đám cháy."
     },
     {
       "ID": "CTCCNLK016",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Huy động xe thang để triển khai hiệu quả các hoạt động chữa cháy và cứu nạn, cứu hộ đối với khu vực ở trên cao"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Huy động xe thang để triển khai các hoạt động chữa cháy và cứu nạn, cứu hộ trên cao đạt hiệu quả",
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2366",
+      "nguyenVan": "- Đối với đám cháy nhà liên kế từ 05 tầng trở lên, tiếp giáp đường giao thông lớn hoặc có khu vực bảo đảm triển khai xe thang thì cần huy động xe thang để triển khai các hoạt động chữa cháy, CNCH  trên cao đạt hiệu quả."
     },
     {
       "ID": "CNCHTC017",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Mời các đơn vị liên quan đến ma túy hoặc người có thể giao tiếp với nạn nhân để hỗ trợ khi thương thuyết, vận động"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Phối hợp với lực lượng Cảnh sát điều tra tội phạm về ma túy, cơ quan chuyên trách phòng, chống ma túy hoặc người có thể giao tiếp với nạn nhân để hỗ trợ khi thương thuyết",
+      "nguonChuyenDe": "Chuyên đề 10A: Chiến thuật CNCH sự cố, tai nạn trên cao",
+      "dongTaiLieu": "L2802",
+      "nguyenVan": "- Trong các trường hợp liên quan đến ma tuý và người nước ngoài, có thể mời các đơn vị liên quan đến ma tuý hoặc người có thể giao tiếp với nạn nhân để hỗ trợ khi thương thuyết với nạn nhân."
     },
     {
       "ID": "CNCHDS018",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Quyết định phương pháp, biện pháp CNCH, phân chia khu vực, giao nhiệm vụ, tổ chức phá dỡ và bảo đảm an toàn"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Quyết định phương pháp, biện pháp cứu nạn, cứu hộ, phân chia khu vực, giao nhiệm vụ, tổ chức phá dỡ và bảo đảm an toàn cho lực lượng, phương tiện",
+      "nguonChuyenDe": "Chuyên đề 10B: Chiến thuật CNCH sự cố, tai nạn có người mắc kẹt dưới sâu",
+      "dongTaiLieu": "L2986-L2996",
+      "nguyenVan": "- Tổ chức và chỉ huy lực lượng CNCH và các lực lượng khác tham gia CNCH tại hiện trường sự cố, tai nạn có người mắc kẹt dưới sâu; ra mệnh lệnh, giao nhiệm vụ cho các lực lượng trực tiếp thực hiện CNCH và các lực lượng tham gia.\n- Tổ chức triển khai các biện pháp bảo đảm an toàn cho các lực lượng, phương tiện tham gia CNCH."
     },
     {
       "ID": "CNCHSD019",
       "dapan": 2,
       "kyHieu": "B",
-      "noiDungDapAn": "B. Chỉ huy đơn vị Cảnh sát PCCC và CNCH trực tiếp quản lý địa bàn và đại diện chính quyền địa phương, cơ sở gặp sự cố"
+      "noiDungDapAn": "B. Chỉ huy đơn vị Cảnh sát PCCC và CNCH trực tiếp quản lý địa bàn và đại diện chính quyền địa phương, cơ sở nơi xảy ra sự cố",
+      "nguonChuyenDe": "Chuyên đề 11: Chiến thuật CNCH sự cố, tai nạn sập đổ nhà, công trình",
+      "dongTaiLieu": "L3288",
+      "nguyenVan": "Thành phần ban chỉ huy CNCH bao gồm: trưởng ban là người chỉ huy CNCH; các Phó Trưởng ban là chỉ huy đơn vị Cảnh sát PCCC và CNCH trực tiếp quản lý địa bàn nơi xảy ra tai nạn, sự cố; đại diện chính quyền địa phương, cơ sở nơi xảy ra sự cố; các thành viên là chỉ huy các lực lượng khác được điều động tham gia CNCH."
     },
     {
       "ID": "CTCCTG020",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Huy động thêm xe chiếu sáng, xe chở phương tiện và báo cáo người có thẩm quyền huy động giàn đèn chiếu sáng di động"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Huy động thêm xe chiếu sáng, xe chở phương tiện và báo cáo người có thẩm quyền huy động giàn đèn chiếu sáng di động",
+      "nguonChuyenDe": "Chuyên đề 12: Chiến thuật chữa cháy cơ sở tôn giáo",
+      "dongTaiLieu": "L3698-L3700, L3710-L3716",
+      "nguyenVan": "- Trường hợp xảy ra cháy vào thời điểm ngày lễ, hội, ngày sinh hoạt tôn giáo:\n+ Xe chữa cháy, xe cứu nạn, cứu hộ, xe chiếu sáng (trong trường hợp xảy ra cháy vào ban đêm), xe chở phương tiện;\n* Báo cáo người có thẩm quyền huy động lực lượng, phương tiện hỗ trợ chữa cháy, cứu nạn, cứu hộ gồm:\n+ Máy bơm chữa cháy của các cơ sở gần nơi xảy ra cháy để tham gia dập tắt đám cháy.\n+ Các loại xe tiếp nước phục vụ chữa cháy.\n+ Giàn đèn chiếu sáng di động, xe cứu thương."
     }
   ],
   "dapAnTuLuan": [
@@ -129,42 +189,59 @@
       "cauHoi": "Đồng chí hãy trình bày công tác tổ chức cứu người bị nạn (phương pháp gián tiếp, phương pháp trực tiếp và thứ tự ưu tiên) khi xảy ra cháy tại nhà cao tầng, siêu cao tầng?",
       "tuKhoa": [
         "cứu người gián tiếp",
-        "cứu người trực tiếp",
+        "tự thoát khỏi nơi nguy hiểm",
         "hướng dẫn thoát nạn",
-        "lối thoát hiểm an toàn",
+        "lối, cửa thoát hiểm an toàn",
         "phân bố đều dòng người",
-        "buồng thang",
+        "hành lang, tiền sảnh, buồng thang",
         "phương tiện cứu người di động",
-        "xe thang",
-        "đệm khí",
-        "phá dỡ tạo lối phụ",
-        "mang vác cõng khiêng dìu",
-        "không thể tự thoát",
+        "xe thang, cần nâng, ống tụt, đệm khí",
+        "phá dỡ tạo lối, cửa phụ",
+        "cứu người trực tiếp",
+        "không thể tự ra khỏi nơi nguy hiểm",
+        "mang, vác, cõng, khiêng, dìu",
+        "trẻ em, người bệnh, người cao tuổi",
         "tầng đang bị cháy",
-        "tầng trên tầng bị cháy",
-        "tầng dưới tầng bị cháy"
-      ]
+        "các tầng trên tầng bị cháy",
+        "các tầng dưới tầng bị cháy"
+      ],
+      "goiYDapAn": [
+        "1. Phương pháp cứu người gián tiếp (áp dụng đối với người có thể tự thoát khỏi nơi nguy hiểm): hướng dẫn, hỗ trợ người bị nạn tự thoát theo các lối, cửa thoát hiểm an toàn; phân bố đều dòng người từ các căn hộ trên cùng tầng di chuyển trật tự qua hành lang, tiền sảnh, buồng thang xuống nơi an toàn.",
+        "2. Hướng dẫn người bị nạn đến tiền sảnh, phòng đệm hoặc vị trí thuận lợi để thoát ra bằng phương tiện cứu người di động (xe thang, cần nâng, ống tụt, thang dây, dây cứu người, tấm vải bạt, đệm mút, đệm khí...); tạo lối, cửa phụ hoặc khoảng trống (do phá dỡ) để đưa người sang công trình lân cận an toàn; thường xuyên theo dõi, triển khai lăng phun nước, thoát khói bảo vệ trên đường thoát nạn.",
+        "3. Phương pháp cứu người trực tiếp (áp dụng đối với người không thể tự ra khỏi nơi nguy hiểm như trẻ em, người bệnh, người tàn tật, người cao tuổi, thể trạng hoặc tinh thần yếu): chiến sĩ thực hiện thao tác bằng tay (mang, vác, cõng, khiêng, dìu...) hoặc sử dụng phương tiện, dụng cụ thích hợp đưa nạn nhân đến nơi an toàn.",
+        "4. Thứ tự ưu tiên cứu người bị nạn: ưu tiên trước hết những người bị mắc kẹt trong tầng đang bị cháy, tiếp theo là các tầng trên tầng bị cháy, sau đó mới đến các tầng dưới tầng bị cháy."
+      ],
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1304-L1322",
+      "nguyenVan": "- Cứu người gián tiếp. Phương pháp này được áp dụng đối với những người tự thoát khỏi nơi đang bị các yếu tố nguy hiểm của đám cháy đe dọa. Việc thoát nạn được tiến hành bằng các biện pháp sau:\n+ Lực lượng chữa cháy có thể hướng dẫn, hỗ trợ để người bị nạn tự thoát ra khỏi nơi nguy hiểm theo những lối, cửa thoát hiểm được xác định là an toàn.\n+ Các chiến sĩ chữa cháy phải phân bố đều dòng người bị nạn từ các căn hộ trên cùng tầng nhà di chuyển một cách trật tự theo hành lang, tiền sảnh, buồng thang để xuống nơi an toàn.\n+ Hướng dẫn người bị nạn đến tiền sảnh, phòng đệm hoặc những vị trí thuận lợi để ra nơi an toàn thông qua các phương tiện cứu người di động như: xe thang, cần nâng, ống tụt, thang dây, dây cứu người hoặc các tấm vải bạt, đệm mút, đệm khí và các phương tiện, dụng cụ khác.\n+ Tạo ra những lối, cửa phụ hoặc khoảng trống (do phá dỡ) từ thực tế của tình huống cháy nhằm đưa người bị nạn đến nơi an toàn (sang ngôi nhà hoặc trần nhà lân cận có lối thông nhau hoặc phương tiện tiếp cận được).\nTrong quá trình thoát nạn, lực lượng chữa cháy phải thường xuyên theo dõi, giám sát và áp dụng các biện pháp thích hợp (triển khai lăng phun nước để khống chế sự phát triển của đám cháy, hạ thấp nhiệt tác động từ đám cháy, thoát khói, ngăn chặn nguy cơ sụp đổ cấu kiện xây dựng…) nhằm bảo vệ an toàn cho họ và người bị nạn trên đường thoát nạn.\n- Cứu người trực tiếp được áp dụng khi người bị nạn trên các tầng của ngôi nhà không thể tự ra khỏi nơi nguy hiểm. Phương pháp này được thể hiện bằng những biện pháp sau:\n+ Chiến sĩ chữa cháy thực hiện các thao tác bằng tay để mang, vác, cõng, khiêng, dìu,... họ đến nơi an toàn. Đối tượng này gồm: trẻ em, người bệnh, người tàn tật, những người cao tuổi hoặc người có thể trạng sức khoẻ và tinh thần yếu,…\n+ Sử dụng các loại phương tiện, dụng cụ thích hợp để chuyển người bị nạn đến nơi an toàn;\nTrong từng tình huống cụ thể, các chiến sĩ tham gia cứu người bị nạn phải xác định tuần tự ưu tiên khi tiến hành cứu người bị nạn. Đối tượng được ưu tiên cứu trong loại nhà này là những người bị kẹt lại trong tầng đang bị cháy, các tầng trên tầng bị cháy, sau đó mới đến các tầng dưới tầng bị cháy."
     },
     {
       "ID": "TL002",
       "cauHoi": "Đồng chí hãy nêu các biện pháp chữa cháy, triển khai mũi chiến đấu và tổ chức thoát khói đối với đám cháy nhà liên kế dạng nhà ống?",
       "tuKhoa": [
         "phương pháp làm lạnh",
+        "chất chữa cháy là nước",
         "lăng B đa tác dụng",
-        "cửa chính",
-        "cầu thang bộ",
-        "thang ba",
-        "xe thang",
-        "xe cần vươn",
-        "mặt thoáng",
-        "mái ban công nhà lân cận",
-        "thiết bị phá dỡ",
-        "tháo dỡ lồng sắt",
-        "biển quảng cáo",
-        "mở cửa sổ",
-        "cửa tầng tum",
-        "máy hút đẩy khói"
-      ]
+        "tiếp cận qua cửa chính",
+        "cầu thang bộ trong nhà",
+        "thang 3, xe thang, xe cần vươn",
+        "mặt thoáng phía trước, sau",
+        "mái, ban công nhà lân cận",
+        "thiết bị phá dỡ (kìm, cưa, banh)",
+        "tháo dỡ biển quảng cáo",
+        "tháo dỡ lồng sắt ban công",
+        "mở cửa sổ, cửa tầng tum",
+        "máy hút hoặc đẩy khói"
+      ],
+      "goiYDapAn": [
+        "1. Phương pháp và chất chữa cháy chủ yếu: áp dụng phương pháp làm lạnh, sử dụng chất chữa cháy là nước, thường dùng lăng B và ưu tiên lăng đa tác dụng để linh hoạt điều chỉnh kiểu phun phù hợp từng tình huống.",
+        "2. Các hướng triển khai mũi chiến đấu đối với nhà liên kế dạng nhà ống (thường có 01 cầu thang bộ trong nhà, 01 mặt giáp đường giao thông và 03 mặt kín): triển khai đội hình phun nước trực tiếp qua cửa chính theo đường cầu thang bộ; triển khai lên cao qua thang 3, xe thang, xe cần vươn tiếp cận qua mặt thoáng phía trước, phía sau công trình.",
+        "3. Phá dỡ vật cản và tiếp cận từ công trình lân cận: trường hợp cửa chính đóng kín, mặt thoáng có biển quảng cáo hoặc lồng sắt bao quanh ban công thì khẩn trương dùng thiết bị phá dỡ (kìm, cưa, banh...) tháo dỡ vật cản; đồng thời có thể kiến thiết, triển khai đường vòi qua mái, ban công các nhà, công trình lân cận để đưa mũi chiến đấu tiếp cận điểm cháy an toàn, hiệu quả.",
+        "4. Tổ chức thoát khói: mở cửa sổ, cửa tầng tum và triển khai thiết bị chuyên dùng như máy hút khói hoặc máy đẩy khói nhằm giảm khói, khí độc, tạo điều kiện thuận lợi cho hoạt động chữa cháy và cứu nạn, cứu hộ."
+      ],
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2428-L2446",
+      "nguyenVan": "c) Phương pháp, biện pháp dập tắt đám cháy Đối với nhà liên kế, phương pháp dập tắt đám cháy thường áp dụng là phương pháp làm lạnh, sử dụng chất chữa cháy là nước, thường sử dụng lăng B để chữa cháy, ưu tiên sử dụng lăng đa tác dụng có thể điều chỉnh các cách phun để đảm bảo tính linh hoạt trong các trường hợp khác nhau.\nCác biện pháp chữa cháy được áp dụng gồm:\n- Triển khai đội hình phun nước tiếp cận trực tiếp qua cửa chính, theo đường cầu thang bộ của căn nhà.\n- Triển khai đội hình lên cao qua thang 3 hoặc qua xe thang, xe cần vươn tiếp cận các tầng phía trên của căn nhà.\n- Triển khai đội hình qua mái, ban công các nhà, công trình lân cận để đưa các mũi chiến đấu tiếp cận, dập tắt đám cháy.\nNếu cửa chính của ngôi nhà đóng, các biển quảng cáo, lồng sắt bao quanh ban công, mặt thoáng của căn nhà thì nhanh chóng sử dụng các thiết bị phá dỡ (kìm, cưa, banh…) tháo dỡ các vật cản để triển khai các mũi chiến đấu.\n- Các nhà liên kế thường có 01 cầu thang bộ bên trong nhà, có 01 mặt tiếp giáp với đường giao thông  03 mặt còn lại là kín, vì vậy khi tổ chức chữa cháy công trình dạng nhà ống cần lưu ý việc triển khai các mũi chiến đấu theo các hướng như sau:\n+ Thông qua cửa chính triển khai các mũi chiến đấu theo đường cầu thang bộ trong nhà để triển khai chữa cháy.\n+ Thông qua các mặt thoáng của công trình. Chỉ huy chữa cháy căn cứ tình hình thực tế có thể sử dụng xe thang, xe cần vươn hoặc các loại thang để triển khai các mũi chiến đấu qua mặt thoáng phía trước, sau của công trình. Nếu mặt thoáng phía trước, sau của công trình bố trí các biển quảng cáo, lồng sắt bao quanh ban công thì nhanh chóng sử dụng các thiết bị phá dỡ (kìm, cưa, banh…) tháo dỡ các vật cản để triển khai các mũi chiến đấu. Ngoài ra có thể kiến thiết, triển khai đường vòi qua mái, ban công các công trình tiếp giáp để đưa các mũi chiến đấu tiếp cận điểm cháy trên các tầng của công trình bị cháy một cách thuận lợi, an toàn nhất cho công tác chữa cháy.\n- Tổ chức thoát khói bằng các biện pháp mở cửa sổ, cửa tầng tum, triển khai các thiết bị chuyên dùng như máy hút hoặc đẩy khói, tạo điều kiện thuận lợi cho các hoạt động chữa cháy."
     }
   ]
 }

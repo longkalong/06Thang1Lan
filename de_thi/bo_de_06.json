@@ -7,219 +7,219 @@
       "ID": "CTCCXD001",
       "cauHoi": "Khi tổ chức trinh sát đám cháy tại cửa hàng kinh doanh xăng, dầu, đối với nguy cơ xảy ra hiện tượng sôi trào của chất lỏng cháy thì tổ trinh sát cần nắm rõ nội dung nào?",
       "luaChon": [
-        "A. Khả năng sôi trào, dự kiến thời gian sôi trào và địa hình nơi dầu có thể tràn ra để có biện pháp xử lý",
-        "B. Lịch sử bảo dưỡng định kỳ của các trụ bơm nhiên liệu và danh sách các nhà cung cấp xăng dầu cho cửa hàng",
-        "C. Tổng mức đầu tư xây dựng công trình cửa hàng xăng dầu và quy trình kiểm định chất lượng nhiên liệu đầu vào",
-        "D. Số lượng các phương tiện giao thông đã từng vào mua xăng dầu tại cửa hàng trong ngày xảy ra sự cố cháy nổ"
+        "A. Hồ sơ bảo dưỡng định kỳ các trụ bơm nhiên liệu, hạn kiểm định đồng hồ lưu lượng và danh sách đơn vị cung cấp xăng dầu",
+        "B. Tổng mức đầu tư xây dựng công trình cửa hàng, quy trình lấy mẫu kiểm định nhiên liệu đầu vào và định mức hao hụt thương mại",
+        "C. Khả năng sôi trào của chất lỏng cháy, dự kiến thời gian sôi trào và địa hình nơi dầu có thể tràn ra để có biện pháp xử lý",
+        "D. Thống kê số lượng phương tiện giao thông vào mua xăng dầu trong ca trực và danh sách khách hàng thanh toán trước khi cháy"
       ],
-      "dapan": 1
+      "dapan": 3
     },
     {
       "ID": "CTCCXD002",
       "cauHoi": "Khi tiến hành trinh sát đám cháy tại cửa hàng kinh doanh xăng, dầu, song song với công tác trinh sát thì người chỉ huy chữa cháy phải đồng thời tổ chức triển khai ngay nhiệm vụ nào?",
       "luaChon": [
-        "A. Tổ chức họp kiểm điểm trách nhiệm của nhân viên bán hàng và lập biên bản đình chỉ hoạt động của cửa hàng",
-        "B. Tổ chức tháo dỡ toàn bộ mái che của khu vực cột bơm xăng dầu trước khi phun chất chữa cháy vào đám cháy",
-        "C. Tổ chức triển khai công tác cứu người bị nạn và di chuyển các tài sản trong khu vực cháy ra vị trí an toàn",
-        "D. Tổ chức bơm hút toàn bộ nước thải trong hệ thống cống rãnh công cộng xung quanh cửa hàng vào bể chứa xăng"
+        "A. Tổ chức triển khai công tác cứu người bị nạn và di chuyển tài sản ra vị trí an toàn",
+        "B. Tổ chức tháo dỡ mái che thép khu vực đảo cột bơm để tạo khoảng thoáng trước khi phun bọt",
+        "C. Hoãn hoạt động di chuyển phương tiện xung quanh cho tới khi xác định xong trữ lượng bể ngầm",
+        "D. Niêm phong văn phòng cửa hàng và yêu cầu nhân viên lập bảng kiểm kê hàng hóa tồn kho ban đầu"
       ],
-      "dapan": 3
+      "dapan": 1
     },
     {
       "ID": "CTCCGO003",
       "cauHoi": "Khi tổ chức trinh sát đám cháy tại kho, bãi chứa gỗ của cơ sở gia công, chế biến gỗ, việc xác định hướng đám cháy lan truyền mạnh nhất giúp chỉ huy chữa cháy giải quyết vấn đề gì?",
       "luaChon": [
-        "A. Làm căn cứ để tính toán giá thành thiệt hại của từng nhóm gỗ tròn, gỗ xẻ và gỗ thành phẩm có trên kho bãi",
-        "B. Làm căn cứ để xác định hướng tấn công chính và phân chia các khu vực chiến đấu phù hợp với tình huống cháy",
-        "C. Làm căn cứ để yêu cầu cơ sở ngừng hoàn toàn việc cung cấp thông tin về sơ đồ bố trí kho bãi cho lực lượng PCCC",
-        "D. Làm căn cứ để rút toàn bộ lực lượng chữa cháy về phía cuối hướng gió nơi đang bị khói và tàn lửa bao phủ"
+        "A. Làm căn cứ phân loại giá trị giữa các nhóm gỗ tròn, gỗ xẻ để lập biên bản thiệt hại",
+        "B. Làm căn cứ đặt Ban chỉ huy chữa cháy ở phía cuối gió để quan sát hướng tàn lửa bay",
+        "C. Làm căn cứ thu hẹp phạm vi trinh sát các công trình, khu dân cư ở phía cuối hướng gió",
+        "D. Làm căn cứ xác định hướng tấn công chính và phân chia các khu vực chiến đấu"
       ],
-      "dapan": 2
+      "dapan": 4
     },
     {
       "ID": "CTCCGO004",
       "cauHoi": "Khi tổ chức trinh sát đám cháy bên trong các phân xưởng sản xuất của cơ sở gia công, chế biến gỗ, lực lượng trinh sát phải phán đoán trước nguy cơ cháy lan ở những vị trí kín khuất nào?",
       "luaChon": [
-        "A. Trên mặt đường giao thông nội bộ trải nhựa bê tông và khu vực cổng bảo vệ nằm cách xa phân xưởng sản xuất",
-        "B. Bên trong các bể chứa nước dự trữ chữa cháy đặt ngầm dưới mặt đất và hệ thống trụ nước chữa cháy ngoài nhà",
-        "C. Tại các bãi đất trống dùng để tập kết vật liệu xây dựng không cháy nằm ở phía đầu hướng gió của nhà xưởng",
-        "D. Trong hầm chứa bụi gỗ, hệ thống đường ống hút bụi, đường ống thông gió hoặc các vị trí kín khuất khác"
+        "A. Trên tuyến đường nội bộ trải bê tông xung quanh xưởng và nhà bảo vệ nằm độc lập ở đầu gió",
+        "B. Trong hầm chứa bụi gỗ, đường ống hút bụi, đường ống thông gió hoặc các nơi kín khuất khác",
+        "C. Bên trong hệ thống bể nước dự trữ chữa cháy đặt ngầm và tuyến ống cấp ra trụ nước ngoài nhà",
+        "D. Tại bãi đất trống tập kết vật liệu không cháy nằm cách biệt với khu vực nhà xưởng sản xuất"
       ],
-      "dapan": 4
+      "dapan": 2
     },
     {
       "ID": "CTCCOT005",
-      "cauHoi": "Khi thành lập tổ trinh sát đám cháy xe ô tô chở khách, chở hàng đang bốc cháy, trong thành phần của tổ trinh sát nhất thiết phải có đối tượng nào tham gia cùng cán bộ chiến sĩ?",
+      "cauHoi": "Khi thành lập tổ trinh sát đám cháy xe ô tô chở khách, chở hàng, trong thành phần của tổ trinh sát nhất thiết phải có đối tượng nào tham gia cùng cán bộ chiến sĩ?",
       "luaChon": [
-        "A. Nhân viên bán vé tại các trạm thu phí đường bộ nằm cách xa khu vực phương tiện giao thông đang xảy ra cháy",
-        "B. Đại diện cơ quan bảo hiểm cơ giới và cán bộ đăng kiểm phương tiện giao thông đường bộ tại địa phương",
-        "C. Những người dân hiếu kỳ đang đứng quan sát phía bên ngoài hành lang bảo vệ an toàn của tuyến đường giao thông",
-        "D. Lái xe hoặc chủ phương tiện vì họ nắm rõ hàng hóa vật tư hiện có trên xe và diễn biến phát triển đám cháy"
+        "A. Nhân viên điều hành tại trạm thu phí hoặc trạm cân tải trọng gần nhất nhằm cung cấp thông tin lưu lượng giao thông",
+        "B. Đại diện doanh nghiệp bảo hiểm cơ giới và cán bộ đăng kiểm phương tiện địa phương để xác nhận tình trạng kỹ thuật xe",
+        "C. Lái xe hoặc chủ phương tiện vì họ nắm rõ hàng hóa, vật tư hiện có trên xe và diễn biến phát triển của đám cháy",
+        "D. Đại diện chính quyền cấp xã nơi tuyến đường đi qua cùng người chứng kiến ngoài vành đai để ghi nhận thời điểm cháy"
       ],
-      "dapan": 4
+      "dapan": 3
     },
     {
       "ID": "CTCCOT006",
-      "cauHoi": "Khi tổ chức trinh sát đám cháy xe ô tô xi téc đang trong quá trình xuất, nhập xăng dầu tại cửa hàng hoặc kho chứa, tổ trinh sát cần xác định rõ những thông tin nào về tình trạng xuất nhập?",
+      "cauHoi": "Khi tổ chức trinh sát đám cháy xe ô tô xi téc đang trong quá trình xuất, nhập xăng dầu tại cửa hàng hoặc kho chứa, tổ trinh sát cần xác định rõ những thông tin nào về tình trạng xuất, nhập?",
       "luaChon": [
-        "A. Lượng xăng dầu còn lại trong xi téc, đã ngừng xuất nhập hay chưa và trạng thái đóng hay mở của các họng, van",
-        "B. Nhãn hiệu của lốp xe ô tô xi téc, năm sản xuất của động cơ xe cơ sở và định mức tiêu hao nhiên liệu trên đường",
-        "C. Họ tên đầy đủ của người thiết kế bồn chứa và lịch trình di chuyển dự kiến của phương tiện trong tháng tiếp theo",
-        "D. Số lượng các bình chữa cháy xách tay đã hết hạn sử dụng được lưu giữ trong kho phế liệu của đơn vị vận tải"
+        "A. Chủng loại lốp xe cơ sở, năm sản xuất động cơ, chu kỳ bảo dưỡng hộp số và định mức tiêu hao nhiên liệu vận hành của xe xi téc",
+        "B. Lượng còn lại trong xi téc, đã ngừng xuất nhập hay chưa và trạng thái đóng kín hay vẫn đang mở của các họng xuất - nhập, đầu nối, mặt bích",
+        "C. Hồ sơ thiết kế kết cấu khung gầm của nhà sản xuất, tuyến vận chuyển cố định trong tháng và đơn vị ký hợp đồng vận tải nhiên liệu",
+        "D. Số lượng bình chữa cháy xách tay dự phòng lưu giữ tại kho của doanh nghiệp vận tải và lịch kiểm định định kỳ ở kỳ tiếp theo"
       ],
-      "dapan": 1
+      "dapan": 2
     },
     {
       "ID": "CTCCKB007",
       "cauHoi": "Khi tổ chức trinh sát đám cháy tại kho, bể chứa xăng dầu, ngoài việc nắm số lượng và loại xăng dầu trong bể, cán bộ chiến sĩ trinh sát cần xác định khả năng xử lý kỹ thuật công nghệ nào?",
       "luaChon": [
-        "A. Khả năng tháo rời toàn bộ vỏ thép của bể chứa đang cháy để vận chuyển sang khu vực kho chứa khác trong lúc cháy",
-        "B. Khả năng bơm chuyển xăng dầu từ bể cháy sang cụm bể khác hoặc bơm nước vào bể đang cháy để xáo trộn, hạn chế cháy",
-        "C. Khả năng mở toàn bộ các van xả đáy để xả tràn tự do toàn bộ xăng dầu đang cháy ra khu vực dân cư xung quanh",
-        "D. Khả năng dùng tia nước đặc áp lực cao phun sục thẳng từ trên đỉnh bể xuống đáy bể để làm đầy bể chứa xăng"
+        "A. Khả năng mở đồng loạt các van xả đáy để tháo tràn tự do lượng xăng dầu đang cháy ra hệ thống mương thoát nước bên ngoài đê ngăn cháy của kho",
+        "B. Khả năng dùng lăng giá phun tia nước đặc áp lực cao sục thẳng từ đỉnh bể xuống bề mặt chất lỏng đang cháy nhằm đẩy nhanh quá trình pha loãng xăng",
+        "C. Khả năng cắt rời phần vỏ thép phía trên của bể chứa đang cháy bằng thiết bị cơ khí ngay trong quá trình dập lửa để giảm sức ép lên thành bể",
+        "D. Khả năng bơm chuyển xăng dầu từ bể cháy sang các bể ở cụm bể khác hoặc bơm nước vào bể đang cháy (đối với bể dầu phù hợp) để bảo vệ bể và xáo trộn, hạn chế tốc độ cháy"
       ],
-      "dapan": 2
+      "dapan": 4
     },
     {
       "ID": "CTCCNCT008",
       "cauHoi": "Khi tổ chức trinh sát đám cháy tại nhà cao tầng, siêu cao tầng, nếu đám cháy xảy ra ở khu vực các tầng phía bên dưới thì chỉ huy chữa cháy cần phân bổ các nhóm trinh sát như thế nào?",
       "luaChon": [
-        "A. Chỉ cử một chiến sĩ trinh sát duy nhất đi bộ lên tầng mái mà không cần triển khai nhóm trinh sát cứu người",
-        "B. Bố trí số tổ trinh sát xác định thông tin về đám cháy nhiều gấp đôi số nhóm xác định nguy hiểm đối với người",
-        "C. Triển khai nhiều hơn số nhóm trinh sát xác định mức độ nguy hiểm đối với người bị nạn so với xác định đám cháy",
-        "D. Không tổ chức trinh sát bên trong tòa nhà mà chỉ đứng quan sát khói từ phía ngoài đường giao thông nội bộ"
+        "A. Triển khai nhiều hơn số nhóm trinh sát xác định mức độ nguy hiểm đối với người bị nạn và ít hơn số tổ trinh sát xác định thông tin về đám cháy",
+        "B. Triển khai số tổ trinh sát xác định vị trí, diện tích, hướng phát triển của đám cháy nhiều hơn số nhóm xác định mức độ nguy hiểm đối với người bị nạn",
+        "C. Cử một nhóm trinh sát theo thang bộ lên kiểm tra tầng mái, hoãn kiểm tra các tầng phía trên tầng cháy cho tới khi khống chế ngọn lửa",
+        "D. Tập trung lực lượng trinh sát quan sát dấu hiệu khói, lửa từ bên ngoài mặt đứng tòa nhà thay cho tiếp cận các hành lang bị nhiễm khói"
       ],
-      "dapan": 3
+      "dapan": 1
     },
     {
       "ID": "CTCCNCT009",
-      "cauHoi": "Để đảm bảo an toàn trong quá trình trinh sát đám cháy tại các gian phòng có nhiều khói của nhà cao tầng, chiến sĩ trinh sát phải thực hiện biện pháp duy trì liên lạc nào?",
+      "cauHoi": "Để bảo đảm an toàn trong quá trình trinh sát đám cháy tại các gian phòng có nhiều khói của nhà cao tầng, chiến sĩ trinh sát phải thực hiện biện pháp duy trì liên lạc nào?",
       "luaChon": [
-        "A. Tháo bỏ mặt nạ phòng độc cách ly để có thể hô hoán to tiếng giúp đồng đội đứng ở tầng một nghe thấy rõ ràng",
-        "B. Đi độc lập một mình vào sâu trong các phòng kín và đóng chặt toàn bộ cửa lại để ngăn khói lan ra hành lang",
-        "C. Sử dụng điện thoại cá nhân thông thường thay thế hoàn toàn cho bộ đàm chuyên dụng và dây dẫn đường cứu nạn",
-        "D. Buộc một đầu dây theo người, đầu dây còn lại giao cho chiến sĩ đứng ngoài để duy trì liên lạc suốt thời gian trinh sát"
+        "A. Buộc một đầu dây theo người, một đầu dây còn lại giao cho chiến sĩ đứng ngoài để duy trì liên lạc trong suốt thời gian trinh sát",
+        "B. Di chuyển độc lập vào sâu trong từng gian phòng có khói đậm đặc và đóng kín cửa phía sau để tự cô lập khói rồi gọi điện báo cáo",
+        "C. Tháo tạm mặt nạ phòng độc cách ly tại các góc hành lang để truyền đạt tín hiệu bằng giọng nói trực tiếp cho bộ phận hỗ trợ phía ngoài",
+        "D. Dùng tín hiệu đèn pin chiếu qua khe cửa làm phương thức liên lạc chính thay cho dây dẫn đường và bộ đàm chuyên dụng trong vùng khói"
       ],
-      "dapan": 4
+      "dapan": 1
     },
     {
       "ID": "CNCHBT010",
       "cauHoi": "Khi tổ chức trinh sát hiện trường vụ tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí, quy định về số lượng và thành phần của một tổ trinh sát như thế nào?",
       "luaChon": [
-        "A. Chỉ gồm 01 chiến sĩ CNCH hoạt động độc lập dưới nước và không được phép có người của địa phương đi cùng",
-        "B. Gồm toàn bộ nhân viên bán vé của khu du lịch tự tổ chức lặn tìm kiếm mà không có cán bộ chiến sĩ CNCH",
+        "A. Bố trí 01 chiến sĩ cứu nạn, cứu hộ hoạt động độc lập dưới nước nhằm bảo đảm cơ động, tách biệt với nhân viên tại chỗ của khu du lịch",
+        "B. Bố trí 02 cán bộ chiến sĩ trinh sát trên bờ cùng bảo vệ khu du lịch rồi mới đề xuất tổ chức trinh sát dưới mặt nước",
         "C. Từ 03 người trở lên và có thêm 01 thành viên là nhân viên hoặc người am hiểu địa hình nơi xảy ra tai nạn",
-        "D. Tối đa 02 người và chỉ sử dụng các nhân viên y tế chưa qua huấn luyện nghiệp vụ cứu nạn dưới nước tham gia"
+        "D. Giao toàn bộ việc trinh sát ban đầu dưới nước cho nhân viên cứu hộ bãi tắm thực hiện trước khi lực lượng chuyên nghiệp vào"
       ],
       "dapan": 3
     },
     {
       "ID": "CNCHBT011",
-      "cauHoi": "Khi tổ chức khoanh vùng hiện trường tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vực Vùng 2 của hiện trường được xác định có chức năng gì?",
+      "cauHoi": "Khi tổ chức khoanh vùng hiện trường tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí, khu vực Vùng 2 của hiện trường được xác định có chức năng gì?",
       "luaChon": [
-        "A. Là vùng hỗ trợ cho Vùng 1, nơi tập kết lực lượng, phương tiện và những người không có nhiệm vụ ở ngoài vùng này",
-        "B. Là khu vực có người bị nạn đang chìm dưới mặt nước và chỉ dành riêng cho các chiến sĩ CNCH trực tiếp lặn cứu",
-        "C. Là khu vực dành cho khách du lịch và người dân hiếu kỳ tập trung đứng xem quá trình trục vớt phương tiện chìm",
-        "D. Là vùng chỉ dành riêng cho các phóng viên báo chí tác nghiệp và đặt các quầy dịch vụ giải khát của khu du lịch"
+        "A. Là khu vực có người bị nạn dưới nước, nơi bố trí các chiến sĩ cứu nạn, cứu hộ trực tiếp lặn tìm kiếm và cứu người",
+        "B. Là vùng hỗ trợ cho Vùng 1, nơi tập kết lực lượng, phương tiện và những người không có nhiệm vụ sẽ ở ngoài vùng này",
+        "C. Là vùng đặt Ban chỉ huy, Ban tham mưu cứu nạn, cứu hộ và các lực lượng phối hợp bảo vệ, giữ gìn an ninh, trật tự vòng ngoài",
+        "D. Là khu vực đệm dọc bãi cát cho thân nhân nạn nhân và du khách theo dõi quá trình tìm kiếm dưới sự hướng dẫn của khu du lịch"
       ],
-      "dapan": 1
+      "dapan": 2
     },
     {
       "ID": "CNCHDN012",
-      "cauHoi": "Khi trinh sát và xác định vị trí người bị nạn đuối nước tại những khu vực có dòng chảy như sông, suối, thác nước, lực lượng CNCH cần đặc biệt chú ý quan sát yếu tố nào?",
+      "cauHoi": "Khi trinh sát và xác định vị trí người bị nạn đuối nước tại những khu vực có dòng chảy như sông, suối, hồ, thác nước, lực lượng cứu nạn, cứu hộ cần đặc biệt chú ý quan sát yếu tố nào?",
       "luaChon": [
-        "A. Quan sát màu sắc trang phục của những người đứng trên bờ để phỏng vấn về lịch sử hình thành của dòng sông",
-        "B. Quan sát hướng của dòng chảy và vận tốc của dòng chảy để xác định khả năng bị cuốn trôi của người bị nạn",
-        "C. Quan sát các công trình kiến trúc nhà cao tầng nằm cách xa bờ sông để bố trí xe thang vươn cần xuống mặt nước",
-        "D. Quan sát nhiệt độ sôi trào của mặt nước sông để chuẩn bị các lăng phun bọt hòa không khí có bội số nở thấp"
+        "A. Tập trung tìm kiếm trong bán kính cố định ngay tại điểm nạn nhân rơi xuống vì cơ thể ít bị dòng nước cuốn trôi",
+        "B. Quan sát lưu lượng tàu thuyền qua lại ở thượng lưu cách hiện trường nhiều ki-lô-mét để suy đoán vị trí chìm",
+        "C. Đánh giá độ đục của nước mặt và nhiệt độ không khí trên bờ để khoanh vùng tìm kiếm hẹp sát bờ gần nhất",
+        "D. Quan sát hướng của dòng chảy và vận tốc của dòng chảy để xác định khả năng bị cuốn trôi của người bị nạn"
       ],
-      "dapan": 2
+      "dapan": 4
     },
     {
       "ID": "CTCCCR013",
       "cauHoi": "Trong công tác trinh sát đám cháy rừng, đối với trường hợp diện tích đám cháy rừng quá rộng lớn thì chỉ huy chữa cháy có thể đề xuất biện pháp trinh sát nào?",
       "luaChon": [
-        "A. Cử từng chiến sĩ đi bộ đơn lẻ xuyên qua tâm đám cháy rừng đang bùng phát mạnh mà không mang theo bộ đàm",
-        "B. Dừng toàn bộ hoạt động trinh sát đám cháy và chờ đến khi đám cháy rừng tự tắt hoàn toàn mới vào kiểm tra",
-        "C. Sử dụng xe thang chữa cháy đô thị di chuyển lên các sườn núi dốc đứng để quan sát đám cháy từ trên ngọn cây",
-        "D. Đề xuất lãnh đạo các cấp sử dụng máy bay trực thăng để trinh sát và giám sát việc chiến đấu dập tắt đám cháy"
+        "A. Cử từng chiến sĩ đi bộ đơn lẻ băng thẳng qua vùng tâm đám cháy đang bùng phát mạnh nhằm đo đạc nhanh chu vi và vận tốc cháy lan",
+        "B. Đề xuất lãnh đạo các cấp sử dụng máy bay trực thăng để trinh sát và giám sát việc chiến đấu dập tắt đám cháy của cán bộ chiến sĩ",
+        "C. Hoãn toàn bộ hoạt động trinh sát và lập băng cản lửa trên thực địa cho tới khi đám cháy thu hẹp về phạm vi quan sát bằng mắt thường",
+        "D. Điều động xe thang chữa cháy đô thị tiến sâu vào các tuyến đường mòn dốc đứng trong rừng để nâng trinh sát lên quan sát trên tán cây"
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CTCCNLK014",
+      "cauHoi": "Khi tổ chức trinh sát đám cháy tại nhà liên kế làm từ vật liệu dễ cháy như nhà tranh tre nứa lá, ngoài những thông tin chung thì chỉ huy chữa cháy cần nhanh chóng nắm bắt nguy cơ đặc thù nào?",
+      "luaChon": [
+        "A. Nguy cơ sập đổ hệ kết cấu bê tông cốt thép chịu lực nhiều tầng và hiện tượng tụ khói áp suất cao bên trong các buồng thang bộ kín của ngôi nhà",
+        "B. Nguy cơ phát nổ hỗn hợp hơi chất lỏng cháy tích tụ trong tầng hầm kỹ thuật và cháy lan theo hệ thống trục thông gió điều hòa trung tâm",
+        "C. Nguy cơ biến dạng khung giàn thép vượt nhịp lớn và suy giảm áp lực của hệ thống cấp nước chữa cháy vách tường lắp đặt sẵn trên các tầng",
+        "D. Nguy cơ đám cháy \"nhảy cóc\", cháy do bức xạ nhiệt và cháy lan đến các ngôi nhà làm bằng vật liệu dễ cháy lân cận để có biện pháp bảo vệ, chống cháy lan hợp lý"
       ],
       "dapan": 4
     },
     {
-      "ID": "CTCCNLK014",
-      "cauHoi": "Khi tổ chức trinh sát đám cháy tại ngôi nhà liên kế làm từ vật liệu dễ cháy (nhà tranh tre nứa lá), ngoài những thông tin chung thì chỉ huy chữa cháy cần nhanh chóng nắm bắt nguy cơ đặc thù nào?",
-      "luaChon": [
-        "A. Nguy cơ sập đổ hệ thống giếng thang máy tốc độ cao và hư hỏng hệ thống tăng áp buồng thang bộ chống khói",
-        "B. Nguy cơ sôi trào dầu mỏ từ các bể chứa trụ đứng dung tích lớn và nổ hỗn hợp hơi xăng dầu trong hầm bơm",
-        "C. Nguy cơ đám cháy nhảy cóc, cháy do bức xạ nhiệt và cháy lan đến các ngôi nhà làm bằng vật liệu dễ cháy lân cận",
-        "D. Nguy cơ dòng chảy xa bờ cuốn trôi phương tiện cứu nạn và hội chứng thần kinh áp lực cao đối với chiến sĩ"
-      ],
-      "dapan": 3
-    },
-    {
       "ID": "CNCHTC015",
-      "cauHoi": "Khi tổ chức khoanh vùng hiện trường cứu nạn, cứu hộ sự cố cháy nhà cao tầng có người mắc kẹt trên cao, trong điều kiện địa hình thực tế chật hẹp khó thiết lập đủ ba vùng thì nguyên tắc bắt buộc là gì?",
+      "cauHoi": "Khi tổ chức khoanh vùng hiện trường cứu nạn, cứu hộ sự cố cháy nhà cao tầng có người mắc kẹt trên cao, trong điều kiện địa hình thực tế khó thiết lập đủ ba vùng thì nguyên tắc bắt buộc là gì?",
       "luaChon": [
-        "A. Vùng thứ nhất cơ bản và nhất định phải có, hai vùng còn lại phụ thuộc theo tình huống và địa hình thực tế",
-        "B. Chỉ cần thiết lập Vùng 3 dành cho lực lượng bảo vệ trật tự còn Vùng 1 và Vùng 2 có thể loại bỏ hoàn toàn",
-        "C. Bắt buộc phải hủy bỏ toàn bộ kế hoạch cứu người trên cao nếu không dựng đủ rào chắn cho cả ba vùng hiện trường",
-        "D. Gộp chung Vùng 1 với khu vực tập trung người dân hiếu kỳ để người dân trực tiếp vận hành xe thang cứu nạn"
+        "A. Vùng thứ nhất cơ bản và nhất định phải có, hai vùng còn lại phụ thuộc theo tình huống tại hiện trường và địa hình thực tế",
+        "B. Ưu tiên thiết lập đủ Vùng 3 cho lực lượng bảo vệ trật tự và phương tiện dự phòng, còn Vùng 1 và Vùng 2 gộp chung tùy địa hình",
+        "C. Hoãn triển khai các đội hình cứu người trên cao cho tới khi giải tỏa xong mặt bằng và dựng đủ hàng rào cứng cho cả ba vùng",
+        "D. Giữ nguyên diện tích cố định cho Vùng 2 đặt thiết bị y tế và hậu cần, đồng thời chuyển Vùng 1 sang khu vực ngoài phạm vi tòa nhà"
       ],
       "dapan": 1
     },
     {
       "ID": "CNCHTC016",
-      "cauHoi": "Khi trinh sát hiện trường vụ việc người có ý định tự tử trên cao đã tự nhốt mình và di chuyển qua lại giữa các phòng trong căn hộ, thông tin từ trinh sát dùng ống nhòm quan sát sẽ giúp chỉ huy quyết định điều gì?",
+      "cauHoi": "Khi trinh sát hiện trường vụ việc người có ý định tự tử trên cao đã tự nhốt mình và di chuyển qua lại giữa các phòng trong căn hộ, thông tin từ trinh sát được trang bị ống nhòm quan sát từ khu nhà lân cận giúp chỉ huy quyết định điều gì?",
       "luaChon": [
-        "A. Quyết định thời điểm cắt toàn bộ nguồn cấp nước chữa cháy của thành phố và giải tán lực lượng y tế tại chỗ",
-        "B. Quyết định vị trí của đệm hơi cứu hộ, lưới cứu hộ, thiết lập dây và cung cấp phạm vi cứu hộ cho nhiều vị trí",
-        "C. Quyết định sử dụng lăng giá phun tia nước đặc áp lực cao bắn thẳng vào tất cả các cửa sổ kính của căn hộ đó",
-        "D. Quyết định rút toàn bộ các tổ cứu hộ đang chờ bên ngoài cửa căn hộ xuống mặt đất để tránh làm ồn khu dân cư"
+        "A. Quyết định thời điểm ngắt hệ thống cấp nước sinh hoạt của tòa nhà và rút lực lượng y tế dự phòng ra xa hiện trường để tránh gây chú ý",
+        "B. Quyết định triển khai lăng phun tia nước áp lực cao qua cửa sổ phòng khách, phòng ngủ nhằm khống chế không cho nạn nhân tiến ra lan can",
+        "C. Quyết định vị trí của đệm hơi cứu hộ, lưới cứu hộ, vị trí thiết lập dây và cung cấp vùng phạm vi cứu hộ cho nhiều vị trí trong căn hộ",
+        "D. Quyết định giải tán tổ cứu hộ mang công cụ phá dỡ đang ứng trực bên ngoài cửa căn hộ để chuyển sang chờ nạn nhân tự nguyện mở cửa đi ra"
       ],
-      "dapan": 2
+      "dapan": 3
     },
     {
       "ID": "CNCHDS017",
-      "cauHoi": "Khi tổ chức trinh sát hiện trường sự cố, tai nạn có người mắc kẹt dưới giếng sâu, ngoài các nội dung trinh sát chung thì lực lượng CNCH cần chú ý xác định rõ những thông tin cụ thể nào?",
+      "cauHoi": "Khi tổ chức trinh sát hiện trường sự cố, tai nạn có người mắc kẹt dưới giếng sâu, ngoài các nội dung trinh sát chung thì lực lượng cứu nạn, cứu hộ cần chú ý xác định rõ những thông tin cụ thể nào?",
       "luaChon": [
-        "A. Số lượng các tầng lánh nạn của tòa nhà, áp suất dư trong buồng thang bộ và tình trạng hoạt động của thang máy",
-        "B. Hướng gió thổi trên ngọn cây rừng, vận tốc cháy lan của đám cháy tán rừng và chiều rộng của băng trắng cản lửa",
-        "C. Tình trạng đóng mở của van hô hấp trên đỉnh bể chứa xăng dầu và trữ lượng chất tạo bọt hòa không khí tại kho",
-        "D. Chiều rộng của miệng giếng, chiều sâu của giếng, chiều sâu mực nước, khí độc phát sinh và phương tiện tiếp cận"
+        "A. Niên đại xây dựng của giếng nước, tiêu chuẩn vệ sinh môi trường của nguồn nước sinh hoạt và số hộ gia đình đang khai thác chung công trình giếng",
+        "B. Mực nước ngầm trung bình theo mùa của toàn khu vực dân cư, quy hoạch thoát nước đô thị và sơ đồ mạng lưới ống cấp nước sạch trên tuyến đường gần nhất",
+        "C. Trữ lượng nước tối đa có thể bơm hút phục vụ chữa cháy, công suất máy bơm dân dụng tại hộ gia đình và tình trạng đường dây chiếu sáng sân vườn",
+        "D. Chiều rộng miệng giếng, chiều sâu của giếng, chiều sâu mực nước dưới giếng, khí độc phát sinh và những phương tiện có thể tiếp cận xung quanh giếng"
       ],
       "dapan": 4
     },
     {
       "ID": "CNCHDS018",
-      "cauHoi": "Khi khoanh vùng hiện trường cứu nạn, cứu hộ sự cố có người mắc kẹt dưới sâu, khu vực Vùng 2 (tiếp giáp Vùng 1) được sử dụng để bố trí những lực lượng và hoạt động nào?",
+      "cauHoi": "Trong chiến thuật cứu người bị nạn mắc kẹt dưới sâu (giếng, hố sâu, vị trí thấp trong công trình), biện pháp triển khai thang ba cứu nạn, cứu hộ xuống khu vực có người bị nạn thường được áp dụng trong trường hợp và điều kiện nào?",
       "luaChon": [
-        "A. Chỉ bố trí lực lượng Cảnh sát giao thông phân luồng từ xa và tập kết các phương tiện truyền thông báo chí",
-        "B. Chỉ dành cho người dân xung quanh và thân nhân người bị nạn đứng quan sát trực tiếp xuống dưới miệng hố sâu",
-        "C. Bố trí lực lượng, phương tiện CNCH chuyên dụng, y tế, hậu cần, chiếu sáng và diễn ra hoạt động sơ cấp cứu ban đầu",
-        "D. Là vùng sâu dưới lòng đất nơi trực tiếp có người bị nạn mắc kẹt và chỉ có chiến sĩ CNCH đang thực hiện đào bới"
-      ],
-      "dapan": 3
-    },
-    {
-      "ID": "CNCHSD019",
-      "cauHoi": "Khi tổ chức trinh sát hiện trường sự cố, tai nạn sập đổ nhà, công trình để xác định tình trạng nạn nhân bị chôn vùi hoặc bị cấu kiện đè lên cơ thể, lực lượng trinh sát cần làm rõ chi tiết nào?",
-      "luaChon": [
-        "A. Có nhìn thấy toàn thân hay một phần cơ thể không, cấu kiện đè lên bộ phận nào và tình trạng hô hấp, mạch, chấn thương",
-        "B. Trình độ học vấn, nghề nghiệp trước đây của nạn nhân và giá trị hợp đồng thuê nhà giữa nạn nhân với chủ công trình",
-        "C. Đơn vị trúng thầu thi công phần móng công trình và chủng loại sơn trang trí nội thất được sử dụng trong tòa nhà",
-        "D. Khoảng cách từ công trình bị sập đổ đến các khu du lịch sinh thái và bãi tắm biển ở các địa phương giáp ranh"
+        "A. Cứu nạn nhân bất tỉnh hoặc còn tỉnh nhưng không thể tự thoát do không có lối thoát nạn, tại vị trí có độ sâu nhỏ hơn 10 m và hiện trường triển khai được thang ba",
+        "B. Áp dụng cho mọi giếng khoan, hầm sâu có độ sâu từ 15 m đến 25 m bất kể đường kính miệng hố để rút ngắn thời gian so với thiết lập giá ba chân và ròng rọc",
+        "C. Áp dụng cho trường hợp nạn nhân còn tỉnh táo, đủ sức khỏe tự leo lên mặt đất và không triển khai phương pháp thang ba khi nạn nhân đã rơi vào trạng thái bất tỉnh",
+        "D. Áp dụng ưu tiên tại các vực sâu có địa hình sạt lở phức tạp, độ sâu lớn hơn 10 m khi hiện trường đã có sẵn các điểm neo cố định thuận lợi để kéo bằng cầu dây"
       ],
       "dapan": 1
     },
     {
-      "ID": "CTCCTG020",
-      "cauHoi": "Khi tiến hành trinh sát đám cháy tại cơ sở tôn giáo ở những khu vực có hóa chất nguy hiểm hoặc điện cao áp, quy định bắt buộc đối với tổ trinh sát là gì?",
+      "ID": "CNCHSD019",
+      "cauHoi": "Khi sử dụng thiết bị nâng chuyên dụng (gối hơi, kìm banh thủy lực,...) để nâng cấu kiện xây dựng, vật thể nặng đè lên nạn nhân tại hiện trường sập đổ công trình, lực lượng cứu nạn, cứu hộ phải tuân thủ nguyên tắc thao tác nào?",
       "luaChon": [
-        "A. Chiến sĩ trinh sát phải cởi bỏ toàn bộ thiết bị bảo hộ cá nhân và bộ đàm liên lạc để di chuyển nhanh hơn",
-        "B. Phải có cán bộ kỹ thuật của cơ sở đi cùng để hướng dẫn và trang bị đầy đủ thiết bị bảo hộ cá nhân, mặt nạ cách ly",
-        "C. Tuyệt đối không được mang theo đèn chiếu sáng phòng nổ, máy đo nhiệt độ hay camera nhiệt vào khu vực trinh sát",
-        "D. Chỉ cử những người dân xung quanh chưa qua huấn luyện nghiệp vụ vào kiểm tra trước rồi báo lại cho chỉ huy"
+        "A. Nâng nhanh hết hành trình tối đa của gối hơi hoặc kìm banh thủy lực trong một nhịp để mở rộng không gian phía trên rồi mới bắt đầu đặt các vật kê chèn cố định",
+        "B. Nâng cấu kiện lên độ cao lớn nhất có thể để nhiều chiến sĩ cùng chui xuống bế nạn nhân ra ngoài, hạn chế đặt nhiều nêm chèn làm vướng hướng di chuyển cáng",
+        "C. Nâng từ từ, quan sát và kiểm soát chuyển động của cấu kiện và các kết cấu khác, vừa nâng vừa dùng các loại chèn cố định cấu kiện và nâng đến độ cao vừa đủ đưa nạn nhân ra ngoài",
+        "D. Kết hợp đồng thời nâng bằng gối hơi với dùng búa, xà beng tác động mạnh vào chân cấu kiện nhằm làm bung nhanh các mối liên kết bê tông cốt thép xung quanh"
+      ],
+      "dapan": 3
+    },
+    {
+      "ID": "CTCCTG020",
+      "cauHoi": "Khi tiến hành trinh sát đám cháy tại cơ sở tôn giáo trong điều kiện khói, khí độc phức tạp hoặc ở những khu vực có hóa chất nguy hiểm, điện cao áp, quy định bắt buộc đối với tổ trinh sát là gì?",
+      "luaChon": [
+        "A. Giảm bớt trang bị bảo hộ cồng kềnh và mặt nạ cách ly để chiến sĩ dễ len lỏi qua các gian thờ tự hẹp, đồng thời tận dụng ánh sáng tự nhiên thay cho đèn chiếu sáng",
+        "B. Trang bị đầy đủ thiết bị bảo hộ cá nhân, mặt nạ phòng độc cách ly, phương tiện liên lạc, chiếu sáng, phá dỡ, đo nhiệt và phải có cán bộ kỹ thuật của cơ sở đi cùng hướng dẫn",
+        "C. Giao lực lượng tại chỗ và người am hiểu khuôn viên cơ sở đi trinh sát trước khu vực có điện cao áp rồi báo lại trước khi chiến sĩ chuyên nghiệp tiếp cận hiện trường",
+        "D. Mang theo bình chữa cháy xách tay và bộ đàm vào kiểm tra nhanh khu vực có hóa chất nguy hiểm, hạn chế dùng camera nhiệt và thiết bị phá dỡ cầm tay trong gian kín"
       ],
       "dapan": 2
     }
@@ -227,46 +227,48 @@
   "tuLuan": [
     {
       "ID": "TL001",
-      "cauHoi": "Đồng chí hãy trình bày công tác tổ chức cứu người bị nạn (các phương pháp, vị trí có thể có nạn nhân và các phương tiện thiết bị triển khai) trong sự cố cháy nhà cao tầng?",
+      "cauHoi": "Đồng chí hãy trình bày công tác tổ chức cứu người bị nạn (các phương pháp, vị trí có thể có nạn nhân và các phương tiện, thiết bị triển khai) trong sự cố cháy nhà cao tầng?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
         "phương pháp gián tiếp",
-        "phương pháp trực tiếp",
         "hướng dẫn tự thoát",
-        "buồng thang an toàn",
-        "mang vác cõng khiêng dìu",
+        "hành lang, tiền sảnh, buồng thang an toàn",
+        "tạo lối, cửa phụ",
+        "phương pháp trực tiếp",
+        "mang, vác, cõng, khiêng, dìu dắt",
         "tầng đang bị cháy",
-        "tầng trên tầng bị cháy",
-        "ban công cửa sổ",
-        "sân thượng",
-        "lô gia",
-        "thang máy",
+        "các tầng trên tầng bị cháy",
+        "ban công, cửa sổ",
+        "sân thượng, lô gia",
+        "thang máy, buồng thang bộ nhiễm khói",
+        "phòng làm việc, phòng ở",
         "xe thang",
         "bạt và đệm hơi",
-        "máy bay trực thăng",
-        "dây CNCH",
-        "cầu dây nghiêng"
+        "máy bay trực thăng cứu nạn",
+        "dây CNCH, cầu dây nghiêng"
       ]
     },
     {
       "ID": "TL002",
       "cauHoi": "Đồng chí hãy nêu các nội dung cần xác định khi trinh sát hiện trường và nguyên tắc phân chia 03 vùng khi khoanh vùng hiện trường sự cố, tai nạn sập đổ nhà, công trình?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
         "tình trạng nạn nhân",
-        "chôn vùi",
+        "số lượng, vị trí, sức khỏe",
+        "bị chôn vùi",
         "cấu kiện đè lên cơ thể",
-        "không gian hẹp",
+        "khoảng không gian hẹp",
         "tình trạng chấn thương",
         "nguy cơ sập đổ thứ cấp",
-        "nồng độ oxy khí độc",
+        "nồng độ oxy, khí độc, khí cháy nổ",
         "đặc điểm công trình sập đổ",
-        "vùng 1",
+        "nguyên nhân, dấu vết vật chứng",
+        "Vùng 1",
         "lực lượng CNCH chuyên nghiệp",
-        "vùng 2",
-        "sơ cấp cứu ban đầu",
-        "hậu cần chiếu sáng",
-        "vùng 3",
-        "khu vực hỗ trợ",
-        "bảo vệ hiện trường"
+        "Vùng 2",
+        "sơ cấp cứu ban đầu, hậu cần, chiếu sáng",
+        "Vùng 3 (khu vực hỗ trợ)",
+        "phương tiện dự phòng, bảo vệ hiện trường"
       ]
     }
   ]

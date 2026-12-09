@@ -5,265 +5,263 @@
   "tracNghiem": [
     {
       "ID": "CTCCXD001",
-      "cauHoi": "Khi xảy ra cháy tại cửa hàng xăng dầu, nếu đám cháy phát triển đến khu vực các bể chứa ngầm thì diễn biến nguy hiểm nào sau đây thường xuất hiện?",
+      "cauHoi": "Khi xảy ra cháy ở khu vực chứa xăng dầu của cửa hàng kinh doanh xăng dầu có téc chứa đặt nổi, nếu thời gian cháy kéo dài mà không có biện pháp khống chế, làm mát kịp thời thì nguy cơ nghiêm trọng nào sẽ xảy ra?",
       "luaChon": [
-        "A. Toàn bộ lượng xăng dầu trong bể ngầm lập tức đông đặc lại do chênh lệch áp suất giữa lòng đất và môi trường bên ngoài.",
-        "B. Ngọn lửa thường xuất hiện ở các họng nhập, van thở của bể chứa và có nguy cơ gây nổ bể chứa nếu bị tác động nhiệt kéo dài.",
-        "C. Bể chứa ngầm sẽ tự động trồi hẳn lên trên mặt sân bê tông và làm sập toàn bộ hệ thống mái che khu vực cột bơm nhiên liệu.",
-        "D. Khói và hơi xăng dầu chỉ lan truyền ngầm theo hệ thống cống thoát nước mà không bốc cháy thành ngọn lửa ở trên mặt đất."
+        "A. Xăng dầu trong téc chứa sẽ lập tức xảy ra hiện tượng bắn tung sản phẩm dầu mỏ ngay trong những phút đầu tiên và chỉ gây cháy cục bộ trong lòng đê bao.",
+        "B. Hơi xăng dầu thoát ra qua van thở nhẹ hơn không khí nên bốc thẳng lên tầng cao, chủ yếu làm hư hại phần mái che khu vực cột bơm mà không đe dọa khu dân cư.",
+        "C. Ngọn lửa chỉ duy trì cháy ổn định tại họng nhập kín và hệ thống ống dẫn hơi, tự suy giảm cường độ khi lớp bề mặt chất lỏng bên trong téc đạt tới nhiệt độ sôi.",
+        "D. Có nguy cơ nổ téc chứa, gây cháy lan và sập đổ các công trình của cửa hàng cũng như khu dân cư liền kề do tác động của sóng chấn động."
       ],
-      "dapan": 2
+      "dapan": 4
     },
     {
       "ID": "CTCCGO002",
-      "cauHoi": "Trong đám cháy tại phân xưởng sản xuất của cơ sở chế biến gỗ, sự tồn tại của lớp bụi gỗ tích tụ trên các kết cấu xây dựng và trong hệ thống hút bụi dẫn đến nguy cơ đặc biệt nào?",
+      "cauHoi": "Trong đám cháy tại phân xưởng sản xuất của cơ sở gia công, chế biến gỗ, sự tồn tại của lớp bụi gỗ tích tụ trên các kết cấu xây dựng, máy móc và đường ống hút bụi tiềm ẩn nguy cơ đặc biệt nào?",
       "luaChon": [
-        "A. Bụi gỗ khi bị đốt nóng sẽ chảy lỏng thành lớp màng keo chống cháy bao phủ bề mặt các kiện gỗ nguyên liệu ở bên dưới.",
-        "B. Bụi gỗ hút ẩm mạnh từ bọt chữa cháy làm giảm nồng độ oxy trong không khí và khiến ngọn lửa tự tắt ở khu vực mái xưởng.",
-        "C. Bụi gỗ bị xáo trộn bay lơ lửng trong không khí khi gặp nguồn nhiệt đám cháy có thể gây nổ bụi làm tốc mái, sập đổ công trình.",
-        "D. Bụi gỗ chỉ cháy âm ỉ bên trong đường ống kim loại mà không làm đám cháy lan truyền sang các bộ phận sản xuất lân cận."
+        "A. Bụi gỗ chỉ có khả năng bắt cháy khi nhiệt độ môi trường vượt quá 600°C và luôn cháy âm ỉ tại chỗ mà không lan truyền theo hệ thống vận chuyển khí nén.",
+        "B. Khi nồng độ bụi đạt 12,6–25 g/m³ gặp nguồn nhiệt sẽ gây nổ bụi, đồng thời sóng chấn động sau nổ làm bụi lắng đọng bay lơ lửng tạo thành hỗn hợp nổ mới.",
+        "C. Bụi gỗ chỉ tạo thành hỗn hợp nguy hiểm nổ khi kết hợp với hơi dung môi sơn, vecni trong phân xưởng đánh bóng và có độ ẩm gỗ nguyên liệu đạt trên 40%.",
+        "D. Lớp bụi gỗ lắng đọng làm giảm nhanh tốc độ cháy lan trên bề mặt gỗ xẻ nhưng lại gây tắc nghẽn hoàn toàn đường ống cấp nước của hệ thống chữa cháy cố định."
       ],
-      "dapan": 3
+      "dapan": 2
     },
     {
       "ID": "CTCCGO003",
-      "cauHoi": "Khi cháy tại kho hoặc bãi chứa gỗ nguyên liệu của cơ sở chế biến gỗ, tác động của dòng khí nhiệt đối lưu mạnh từ đám cháy kết hợp với gió lớn sẽ dẫn đến hiện tượng gì?",
+      "cauHoi": "Khi xảy ra đám cháy lớn tại bãi chứa gỗ tròn lộ thiên của cơ sở gia công, chế biến gỗ, tác động của các dòng khí xoáy mạnh từ đám cháy sẽ dẫn đến hiện tượng nguy hiểm nào?",
       "luaChon": [
-        "A. Làm các đống gỗ nguyên liệu tự động liên kết chặt vào nhau thành khối vững chắc không thể bị sạt lở trong suốt quá trình cháy.",
-        "B. Làm giảm hoàn toàn bức xạ nhiệt ra xung quanh nên lực lượng chữa cháy có thể tiếp cận sát chân đống gỗ mà không cần làm mát.",
-        "C. Khiến toàn bộ khói và khí độc bị nén chặt xuống sát mặt đất mà không thể bay lên cao hay phát tán ra ngoài phạm vi kho bãi.",
-        "D. Cuốn theo các tàn lửa bay xa theo hướng gió làm phát sinh các đám cháy mới ở các đống gỗ khác hoặc công trình dân cư lân cận."
+        "A. Cuốn các mảnh gỗ, kể cả mảnh gỗ đang cháy dở bay xa hàng trăm mét, gây ra các đám cháy mới khi gặp chất và vật liệu dễ cháy.",
+        "B. Ép toàn bộ khói và sản phẩm cháy có độ đậm đặc cao tích tụ sát mặt đất trong bán kính 10–15 m nhưng hạn chế khả năng bức xạ nhiệt ra xung quanh.",
+        "C. Chỉ làm tăng vận tốc cháy lan bên trong phạm vi đống gỗ đang cháy dưới 10 m, không đủ động năng để phát tán tàn lửa vượt ra ngoài ranh giới bãi gỗ.",
+        "D. Hút không khí ẩm từ xung quanh vào tâm cháy làm giảm chiều cao ngọn lửa xuống dưới 10 m và ngăn không cho các đống gỗ cách xa 40 m tự bốc cháy."
       ],
-      "dapan": 4
+      "dapan": 1
     },
     {
       "ID": "CTCCOT004",
-      "cauHoi": "Trong diễn biến đám cháy xe ô tô chở khách, các vật liệu nội thất như mút xốp, cao su, da, nhựa tổng hợp khi cháy sẽ tạo ra yếu tố nguy hiểm nào đe dọa trực tiếp tính mạng hành khách?",
+      "cauHoi": "Khi xe ô tô chở khách hoặc xe ô tô chở hàng hóa, vật tư dễ cháy bị cháy trong lúc đang chạy trên đường, đặc điểm diễn biến của đám cháy có tính chất nguy hiểm nào sau đây?",
       "luaChon": [
-        "A. Tốc độ cháy lan nhanh, tỏa ra nhiều khói đặc và các chất khí độc hại bao trùm khoang xe gây ngạt thở và làm mất khả năng thoát nạn.",
-        "B. Tạo ra lớp bọt xốp trương nở bịt kín toàn bộ hệ thống ống xả động cơ làm xe tự động di chuyển lùi về phía sau với tốc độ cao.",
-        "C. Chỉ phát sinh ngọn lửa màu xanh nhạt không có khói và làm giảm nhiệt độ bên trong khoang hành khách xuống mức đóng băng.",
-        "D. Làm toàn bộ cửa kính cường lực của xe tự động mở tung ra ngoài giúp hành khách thoát nạn dễ dàng mà không cần phá dỡ."
-      ],
-      "dapan": 1
-    },
-    {
-      "ID": "CTCCOT005",
-      "cauHoi": "Khi đám cháy đã phát triển lớn bao trùm toàn bộ xe ô tô xi téc chở xăng dầu trong một thời gian, nguy cơ đặc biệt nguy hiểm nào có thể xảy ra đe dọa lực lượng chữa cháy?",
-      "luaChon": [
-        "A. Hệ thống bơm nhiên liệu dưới gầm xe tự động hút ngược toàn bộ xăng dầu đang cháy trên mặt đất trở lại vào bên trong xi téc.",
-        "B. Vỏ bình nhiên liệu hoặc thành xi téc mất độ bền cơ học dẫn đến nổ hoặc cụm van khóa bị phá hủy làm xăng dầu tràn ra gây cháy lớn.",
-        "C. Khung gầm bằng thép của xe cơ sở bị từ hóa mạnh làm hút chặt các lăng phun bọt kim loại của chiến sĩ đứng ở khu vực lân cận.",
-        "D. Lượng xăng dầu bên trong xi téc tự động chuyển hóa thành nhựa đường rắn chắc nên không còn khả năng bay hơi hay bốc cháy."
-      ],
-      "dapan": 2
-    },
-    {
-      "ID": "CTCCKB006",
-      "cauHoi": "Trong đám cháy bể chứa dầu mỏ (dầu thô, маzut) có lẫn nước ở đáy bể, hiện tượng 'sôi trào' (boil-over) xảy ra do cơ chế vật lý nào sau đây?",
-      "luaChon": [
-        "A. Do bọt chữa cháy phun vào bể phản ứng hóa học với thành thép tạo ra khí hydro đẩy lớp dầu lạnh ở dưới đáy trào qua miệng bể.",
-        "B. Do gió bão bên ngoài thổi mạnh vào miệng bể chứa làm tạo thành các cơn sóng dầu lớn đánh bật phần mái bể và văng ra đê bao.",
-        "C. Do lớp dầu nóng tiến dần xuống đáy bể làm lớp nước (hoặc nhũ tương nước - dầu) hóa hơi đột ngột, giãn nở thể tích đẩy dầu trào ra ngoài.",
-        "D. Do hệ thống van thở trên mái bể bị đóng kín hoàn toàn khiến hơi dầu ngưng tụ thành nước mưa rơi ngược xuống bề mặt chất lỏng."
+        "A. Luồng gió ngược chiều chuyển động của xe sẽ ép ngọn lửa tập trung lại trong khoang động cơ, hạn chế khả năng cháy lan sang khoang hành khách và khoang hàng.",
+        "B. Tốc độ phát triển đám cháy chậm hơn so với khi xe dừng đỗ trong bến bãi do nhiệt lượng vùng cháy liên tục bị tản nhanh ra môi trường không khí bên ngoài.",
+        "C. Điều kiện trao đổi khí rất thuận lợi làm vận tốc phát triển đám cháy lớn, sản phẩm cháy mang theo nhiệt lượng và tàn lửa dễ gây đám cháy mới ở khu vực khác.",
+        "D. Đám cháy chỉ đe dọa trực tiếp đến hành khách trên xe trong trường hợp xe chạy qua hầm đường bộ, còn trên đường thoáng hầu như không ảnh hưởng công trình xung quanh."
       ],
       "dapan": 3
     },
     {
-      "ID": "CTCCKB007",
-      "cauHoi": "Khi chữa cháy các bể chứa dầu có nhiệt độ vùng cháy cao, hiện tượng 'bắn tóe' (slop-over) dầu đang cháy ra ngoài thành bể thường xảy ra trong tình huống nào?",
+      "ID": "CTCCOT005",
+      "cauHoi": "Khi đám cháy đã phát triển lớn bao trùm toàn bộ xe ô tô xi téc chở xăng dầu trong một thời gian, nguy cơ đặc biệt nguy hiểm nào có thể xảy ra đe dọa lực lượng chữa cháy và khu vực xung quanh?",
       "luaChon": [
-        "A. Khi lực lượng chữa cháy ngừng toàn bộ việc phun nước làm mát vào thành bể chứa liền kề nằm ở phía cuối hướng gió thổi.",
-        "B. Khi bắt đầu mở hệ thống van xả nước đáy bể để rút bớt lượng nước tích tụ lâu ngày ở dưới đáy của bể chứa xăng dầu.",
-        "C. Khi sử dụng bình bột chữa cháy xách tay phun vào các đốm lửa nhỏ đang cháy rải rác ở khu vực chân đê bao ngăn cháy.",
-        "D. Khi phun nước hoặc phun bọt chữa cháy trực tiếp vào bề mặt lớp dầu đang có nhiệt độ cao làm nước hóa hơi cục bộ gây sủi bọt trào ra."
+        "A. Vỏ bình nhiên liệu hoặc thành xi téc mất độ bền cơ học dẫn đến nguy cơ nổ, hoặc gioăng mặt bích, cụm van khóa bị phá hủy làm xăng dầu tràn ra cháy lớn.",
+        "B. Chỉ xảy ra cháy cục bộ trên nắp xi téc ở dạng ngọn đuốc ổn định vì thân xi téc bằng thép chịu được áp suất dư trên 0,8 bar nên khó bị phá hủy do nhiệt.",
+        "C. Nguy cơ nổ xi téc chỉ xuất hiện khi xe đang mở nắp nhập hàng tại cửa hàng xăng dầu, còn khi cụm van đã đóng kín thì xăng dầu không thể thoát ra ngoài.",
+        "D. Hệ thống thu hồi hơi và dây xích tiếp địa trên xe sẽ tự động giảm áp suất dư trong các khoang chứa, giúp ngăn chặn hoàn toàn tình trạng chảy tràn nhiên liệu."
+      ],
+      "dapan": 1
+    },
+    {
+      "ID": "CTCCKB006",
+      "cauHoi": "Trong đám cháy bể chứa xăng dầu, hiện tượng sôi trào chất lỏng cháy ra ngoài thành bể xảy ra theo cơ chế nào và đặc biệt dễ xuất hiện trong điều kiện nào?",
+      "luaChon": [
+        "A. Do lớp nung nóng trên 100°C tiến xuống tiếp xúc lớp đệm nước đáy bể gây bốc hơi mãnh liệt, phá thủng lớp dầu phía trên đẩy hàng tấn dầu bắn lên hàng chục mét.",
+        "B. Do hàm lượng nước trong xăng dầu đạt từ 18% trở lên kết hợp với tốc độ gió lớn trên 10 m/s làm mặt thoáng dao động mạnh và tràn qua mép trên thành bể chứa.",
+        "C. Do hỗn hợp hơi xăng dầu trong khoảng không tự do của bể bị nổ làm hất tung nắp bể, tạo sóng chấn động đẩy toàn bộ lượng chất lỏng cháy vượt qua đê bao ngăn cháy.",
+        "D. Do nước dạng nhũ tương trong xăng dầu hóa hơi ở lớp nung nóng trên 100°C gây sủi bọt, tăng thể tích 4–5 lần trào qua thành bể; rất dễ xảy ra khi mặt chất lỏng cách mép bể nhỏ hơn 1,5 m."
       ],
       "dapan": 4
     },
     {
-      "ID": "CTCCNCT008",
-      "cauHoi": "Trong đám cháy nhà cao tầng và siêu cao tầng, 'hiệu ứng ống khói' có tác động như thế nào đến sự lan truyền của khói và sản phẩm cháy?",
+      "ID": "CTCCKB007",
+      "cauHoi": "Khi chữa cháy bể chứa các sản phẩm dầu nặng (như dầu thô, mazut), cơ chế và dấu hiệu nhận biết sắp xảy ra hiện tượng bắn tung chất lỏng cháy ra ngoài bể là gì?",
       "luaChon": [
-        "A. Làm khói và khí nóng chuyển động rất nhanh theo phương thẳng đứng qua các giếng thang, trục kỹ thuật lên làm nhiễm khói các tầng trên.",
-        "B. Làm toàn bộ khói độc bị hút ngược từ các tầng trên cao xuống tập trung hoàn toàn ở khu vực tầng hầm mà không thoát ra ngoài được.",
-        "C. Tạo ra màn chắn không khí lạnh ở các hành lang giúp ngăn chặn hoàn toàn ngọn lửa lan từ căn hộ đang cháy sang các căn hộ kế bên.",
-        "D. Khiến sản phẩm cháy tự động thoát hết ra ngoài qua các khe hở cửa sổ mặt tiền mà không xâm nhập vào buồng thang bộ thoát nạn."
-      ],
-      "dapan": 1
-    },
-    {
-      "ID": "CTCCNCT009",
-      "cauHoi": "Khi xảy ra cháy lớn tại nhà cao tầng, bên cạnh sự lan truyền theo chiều dọc qua các trục thông tầng, ngọn lửa thường lan truyền lên các tầng phía trên từ mặt ngoài tòa nhà theo con đường nào?",
-      "luaChon": [
-        "A. Lan truyền ngầm bên trong lõi bê tông cốt thép của các cột chịu lực chính nằm ở khu vực tâm của mặt bằng tòa nhà.",
-        "B. Phá vỡ kính cửa sổ rồi bốc lên qua ban công, cửa sổ tầng trên hoặc cháy lan dọc theo lớp vật liệu ốp mặt ngoài và rèm cửa dễ cháy.",
-        "C. Truyền nhiệt qua hệ thống đường ống cấp nước sinh hoạt bằng kim loại làm bốc cháy các thiết bị vệ sinh ở tất cả các tầng lầu.",
-        "D. Chỉ có thể lan truyền từ tầng mái xuống các tầng dưới thông qua hệ thống dây dẫn chống sét được lắp đặt ở bốn góc công trình."
+        "A. Do nước dạng nhũ tương hóa hơi làm sủi bọt tăng thể tích chất lỏng lên 4–5 lần tràn đều qua mép bể; dấu hiệu là tiếng cháy giảm dần, khói đen đặc bốc cao và ngọn lửa đỏ sẫm.",
+        "B. Lớp nung nóng trên 100°C làm lớp đệm nước đáy bể bốc hơi mạnh phá thủng khối dầu phía trên; dấu hiệu là tiếng ồn, sôi réo tăng, thành bể rung mạnh, khói trắng tăng, ngọn lửa sáng rực màu cam.",
+        "C. Do hỗn hợp hơi dầu trong khoảng không tự do vượt giới hạn nổ trên khi van thở bị kẹt đóng kín; dấu hiệu là ngọn lửa chuyển sang màu vàng xanh, ít khói và thành bể móp vào phía trong.",
+        "D. Do phun bọt hòa không khí độ nở thấp từ dưới đáy bể vượt quá áp suất thiết kế của thiết bị tạo bọt; dấu hiệu là mặt dầu sủi bọt trắng dày đặc và nhiệt độ phần thành bể giảm nhanh đột ngột."
       ],
       "dapan": 2
     },
     {
-      "ID": "CNCHBT010",
-      "cauHoi": "Tại các bãi tắm biển trong khu du lịch, sự xuất hiện của 'dòng chảy xa bờ' (rip current) có diễn biến gây nguy hiểm như thế nào đối với người tắm biển?",
+      "ID": "CTCCNCT008",
+      "cauHoi": "Đặc trưng lan truyền khói và sản phẩm cháy theo phương thẳng đứng trong đám cháy nhà cao tầng (ví dụ nhà 12–16 tầng khi cháy xảy ra ở các tầng 1, 2, 3) diễn biến như thế nào?",
       "luaChon": [
-        "A. Tạo thành những cột nước xoáy tròn dựng đứng giữa mặt biển làm lật úp tất cả các tàu cứu hộ cỡ lớn ngay khi vừa tiếp cận.",
-        "B. Đẩy toàn bộ người tắm biển dạt mạnh vào sát bờ cát và làm mắc cạn các phương tiện mô tô nước của lực lượng cứu nạn, cứu hộ.",
-        "C. Là dòng nước mạnh chảy từ bờ hướng ra biển, cuốn người đang bơi ở vùng nước nông trôi nhanh ra vùng nước sâu dẫn đến đuối sức.",
-        "D. Làm nhiệt độ nước biển ở khu vực ven bờ tăng cao đột ngột và giải phóng nhiều khí độc gây ngạt thở cho người đang bơi trên mặt nước."
+        "A. Khói chỉ tích tụ cục bộ trong phạm vi hành lang tầng bị cháy khoảng 15–20 phút rồi mới bắt đầu xâm nhập chậm lên tầng kế tiếp khi cửa buồng thang bị phá vỡ hoàn toàn.",
+        "B. Khói lan truyền rất nhanh lên các tầng trên qua giếng thang máy, buồng thang bộ; chỉ sau 5–6 phút sản phẩm cháy đã lan toàn bộ buồng thang bộ, gây nguy hiểm cho người thoát nạn.",
+        "C. Sản phẩm cháy chủ yếu lan tỏa theo phương ngang vào các căn hộ cùng tầng với vận tốc lớn hơn phương thẳng đứng, còn buồng thang bộ chỉ nhiễm khói nhẹ ở phần đỉnh mái.",
+        "D. Khói nóng tập trung chủ yếu ở các tầng dưới tầng bị cháy do chênh lệch áp suất với tầng hầm, chỉ tạo thành lớp \"đệm nóng\" trên 100°C khi đám cháy đã kéo dài trên 30 phút."
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CTCCNCT009",
+      "cauHoi": "Trong đám cháy nhà cao tầng, ngoài hướng cháy lan bên trong qua giếng kỹ thuật và trục thông tầng, ngọn lửa thường lan truyền từ mặt ngoài lên các tầng phía trên theo con đường nào?",
+      "luaChon": [
+        "A. Lan truyền chủ yếu qua hệ thống khung bê tông cốt thép chịu lực và các vách ngăn chống cháy sau khi kết cấu mặt dựng bị tác động nhiệt kéo dài trên 60 phút.",
+        "B. Chỉ lan truyền lên trên thông qua giếng thang máy chữa cháy độc lập và hệ thống ống cấp nước chữa cháy vách tường bố trí dọc theo mặt ngoài tòa nhà.",
+        "C. Nhiệt độ vượt ngưỡng 250–300°C làm vỡ kính cửa sổ, ngọn lửa cháy lan qua ban công, lô gia, cửa sổ, vật liệu che chắn, ốp lát mặt ngoài lên các căn hộ tầng trên.",
+        "D. Cháy lan từ tầng mái xuống các tầng dưới trước nhờ tàn lửa rơi tự do, còn chiều lan từ tầng dưới lên tầng trên qua mặt ngoài chỉ xảy ra khi có gió lớn trên 10 m/s."
       ],
       "dapan": 3
     },
     {
-      "ID": "CNCHDN011",
-      "cauHoi": "Trong tai nạn đuối nước ở sông, suối có dòng chảy xiết hoặc lũ quét, diễn biến tình trạng và vị trí của người bị nạn thường có đặc điểm phức tạp nào?",
+      "ID": "CNCHBT010",
+      "cauHoi": "Trong công tác cứu nạn, cứu hộ tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí, yếu tố chủ quan nào từ phía người bị nạn thường gây khó khăn, nguy hiểm trực tiếp?",
       "luaChon": [
-        "A. Người bị nạn luôn giữ nguyên tại vị trí rơi xuống nước ban đầu vì dòng nước xiết tạo lực ép giữ chặt cơ thể xuống mặt cát phẳng.",
-        "B. Dòng nước lũ luôn tự động đẩy người bị nạn lên các gò đất cao khô ráo ở hai bên bờ ngay sau khi tai nạn vừa mới xảy ra.",
-        "C. Người bị nạn hoàn toàn không bị va đập vào các vật cản dưới nước vì dòng chảy mạnh đã cuốn trôi hết đá ngầm và cây cối từ trước.",
-        "D. Người bị nạn bị dòng nước cuốn trôi nhanh đi xa vị trí ban đầu, dễ va đập vào đá ngầm, vật cản hoặc bị cuốn vào các hốc đá, bụi cây."
+        "A. Nạn nhân hoảng loạn, cố bơi ngược về bờ nên bị sóng cản mạnh nhanh kiệt sức; nhiều người cùng bị nạn bám kéo nhau chìm hoặc mất kiểm soát do dùng chất kích thích.",
+        "B. Diễn biến thời tiết bất thường như mưa, bão, gió lớn, sấm sét xuất hiện đột ngột làm thay đổi hoàn toàn phương án và kỹ, chiến thuật cứu nạn, cứu hộ đã triển khai.",
+        "C. Địa hình khu vực bãi tắm hiểm trở, diện tích mặt nước rộng lớn và thời điểm tổ chức cứu nạn, cứu hộ diễn ra vào ban đêm gây khó khăn cho việc quan sát, định vị.",
+        "D. Lực lượng cứu hộ tại chỗ của khu du lịch chưa được trang bị đầy đủ phương tiện chuyên dụng như ca nô, mô tô nước, phao tròn và thiếu sự phân luồng giao thông."
+      ],
+      "dapan": 1
+    },
+    {
+      "ID": "CNCHDN011",
+      "cauHoi": "Trong tai nạn đuối nước xảy ra tại các khu vực suối, thác nước, đặc điểm dòng chảy và địa hình lòng suối thường gây ra những nguy hiểm đặc trưng nào đối với người bị nạn?",
+      "luaChon": [
+        "A. Dòng nước suối thường đục nặng phù sa và chảy êm theo tầng ổn định nên nạn nhân ít bị di chuyển khỏi vị trí ban đầu nhưng rất khó quan sát dưới mặt nước.",
+        "B. Lòng suối bằng phẳng và nhiệt độ nước ấm giúp nạn nhân duy trì thể lực lâu hơn, nguy cơ chính chỉ là bị vướng vào lưới đánh cá hoặc phương tiện thủy cỡ lớn.",
+        "C. Dòng nước chảy qua các tảng đá lớn sẽ tự động đẩy vật thể và người bị nạn dạt thẳng vào hai bên bãi bồi khô ráo nên ít xảy ra va đập gây thương tích cơ thể.",
+        "D. Nước trong và lạnh làm nhanh đuối sức, khúc xạ ánh sáng dễ bước hẫng; dòng nước chảy mạnh cuốn nạn nhân va đập vào tảng đá hoặc cuốn vào vùng xoáy sau đá lớn."
       ],
       "dapan": 4
     },
     {
       "ID": "CTCCCR012",
-      "cauHoi": "Khi diễn biến đám cháy rừng phát triển từ 'cháy dưới tán' thành 'cháy tán rừng' (cháy ngọn), đặc điểm lan truyền của đám cháy có tính chất nguy hiểm nào?",
+      "cauHoi": "Khi đám cháy rừng phát triển thành dạng cháy trên tán lá (trên ngọn cây), đặc điểm tốc độ và hình thái lan truyền của đám cháy có tính chất nguy hiểm nào sau đây?",
       "luaChon": [
-        "A. Ngọn lửa bao trùm toàn bộ tầng tán cây trên cao, lan truyền với tốc độ rất nhanh theo chiều gió và phát tán tàn lửa gây cháy vượt qua băng cản.",
-        "B. Ngọn lửa lập tức thu hẹp phạm vi lại thành một điểm nhỏ và chỉ cháy âm ỉ ở phần rễ cây sâu dưới lòng đất mà không tạo ra ngọn lửa.",
-        "C. Đám cháy tự động chuyển hướng đi ngược lại hoàn toàn với chiều gió thổi và làm giảm nhiệt độ bức xạ ở khu vực phía trước mặt lửa.",
-        "D. Tốc độ cháy lan giảm xuống mức thấp nhất do phần lá cây tươi trên ngọn tiết ra nhiều hơi nước làm dập tắt ngọn lửa ở tầng dưới."
-      ],
-      "dapan": 1
-    },
-    {
-      "ID": "CTCCCR013",
-      "cauHoi": "Tại hiện trường đám cháy rừng ở khu vực đồi núi có địa hình dốc đứng, yếu tố độ dốc địa hình tác động như thế nào đến tốc độ và diễn biến cháy lan?",
-      "luaChon": [
-        "A. Đám cháy chỉ có thể lan truyền từ đỉnh dốc xuống chân dốc với tốc độ rất nhanh, còn hướng từ chân dốc lên đỉnh dốc thì tự tắt.",
-        "B. Khi cháy từ chân dốc lên đỉnh dốc, ngọn lửa và dòng khí nóng nung nóng trước lớp vật liệu cháy phía trên làm tốc độ cháy lan tăng vọt.",
-        "C. Độ dốc địa hình không có bất kỳ ảnh hưởng nào đến tốc độ cháy lan vì ngọn lửa trong rừng chỉ phụ thuộc vào độ ẩm của đất.",
-        "D. Địa hình càng dốc thì lượng oxy càng loãng làm cho đám cháy rừng không thể phát triển thành ngọn lửa mà chỉ sinh ra khói nhẹ."
-      ],
-      "dapan": 2
-    },
-    {
-      "ID": "CTCCNLK014",
-      "cauHoi": "Trong đám cháy nhà ở liên kế dạng ống (nhà ở kết hợp kinh doanh), tại sao cầu thang bộ bên trong nhà lại nhanh chóng trở thành con đường đe dọa trực tiếp người ở các tầng trên?",
-      "luaChon": [
-        "A. Vì cầu thang bộ thường được xây bằng gạch đặc nên lập tức sập đổ hoàn toàn ngay trong những phút đầu tiên khi đám cháy mới phát sinh.",
-        "B. Vì hệ thống vòi phun nước chữa cháy tự động lắp ở cầu thang bộ phun ra áp lực quá mạnh làm người dân không thể đi xuống tầng trệt.",
-        "C. Vì cầu thang bộ hở thông suốt giữa các tầng đóng vai trò như ống khói dẫn khói độc, khí nóng và lửa từ tầng dưới bốc nhanh lên các tầng trên.",
-        "D. Vì toàn bộ khói độc từ đám cháy luôn bị hút ra ngoài đường phố qua cửa chính làm bên trong cầu thang bộ bị chân không hoàn toàn."
+        "A. Vận tốc cháy lan chậm, chỉ đạt vài mét trong một ngày đêm, cháy âm ỉ không thành ngọn lửa lớn và rất khó phát hiện phạm vi diện tích đang cháy.",
+        "B. Ngọn lửa luôn duy trì chiều cao thấp hơn tầng tán cây rừng, vận tốc lan truyền tối đa chỉ khoảng 3 m/phút và không bị ảnh hưởng nhiều bởi hướng gió thổi.",
+        "C. Phát triển rất mạnh và nhanh (khi gió lớn mặt lửa đạt tới 400 m/phút), gió bốc tàn lửa và mảng lửa gây đám cháy mới ở cuối hướng gió tạo đặc điểm ngắt quãng.",
+        "D. Luôn cháy độc lập hoàn toàn ở phần ngọn cây, tách biệt với tầng thực bì mặt đất và chỉ có thể xảy ra tại các khu rừng trồng trên địa hình tương đối bằng phẳng."
       ],
       "dapan": 3
     },
     {
-      "ID": "CTCCNLK015",
-      "cauHoi": "Khi đám cháy tại một ngôi nhà liên kế trong khu dân cư phát triển lớn, ngọn lửa thường cháy lan sang các ngôi nhà liền kề xung quanh qua những vị trí nào?",
+      "ID": "CTCCCR013",
+      "cauHoi": "Trong diễn biến đám cháy rừng tại khu vực đồi núi, yếu tố địa hình cao thấp và độ dốc tác động như thế nào đến xu hướng phát triển của đám cháy?",
       "luaChon": [
-        "A. Chỉ cháy lan qua hệ thống đường ống cấp nước sạch bằng nhựa chôn sâu dưới mặt đường nhựa ở phía trước dãy nhà phố.",
-        "B. Chỉ cháy lan qua móng nhà bằng bê tông cốt thép do nhiệt lượng từ đám cháy truyền thẳng xuống tầng đất nền bên dưới.",
-        "C. Hoàn toàn không có khả năng cháy lan sang nhà bên cạnh vì các nhà liên kế luôn có khoảng cách chống cháy rất rộng.",
-        "D. Cháy lan qua cửa sổ, ban công, mái nhà (nhất là mái tôn, trần nhựa, gỗ thông nhau), biển quảng cáo mặt tiền và bức xạ nhiệt."
+        "A. Chỗ trũng thường có gió quẩn mạnh hơn đỉnh đồi nên đám cháy phát triển nhanh nhất theo hướng từ trên cao xuống chân dốc và tập trung mạnh ở vùng thung lũng.",
+        "B. Địa hình đồi núi chỉ làm thay đổi hướng phát triển của đám cháy ngầm trong tầng thảm mục, hầu như không tác động đến tốc độ lan truyền của cháy bề mặt và tán lá.",
+        "C. Chỗ cao gió mạnh hơn, kết hợp dòng nhiệt đối lưu và khuếch tán đốt nóng trước vật liệu phía trên nên đám cháy thường phát triển nhanh từ dưới lên trên, từ thấp lên cao.",
+        "D. Khi đám cháy lan từ chân dốc lên đỉnh dốc, góc nghiêng của sườn núi làm giảm cường độ bức xạ nhiệt vào thảm thực bì phía trên nên vận tốc cháy lan chậm dần lại."
       ],
-      "dapan": 4
+      "dapan": 3
     },
     {
-      "ID": "CNCHTC016",
-      "cauHoi": "Trong quá trình diễn biến sự cố, tai nạn trên cao (như trên tháp cao, cần trục, giàn giáo, mái công trình đang cháy), yếu tố môi trường nào dễ làm phát sinh tai nạn thứ cấp?",
+      "ID": "CTCCNLK014",
+      "cauHoi": "Trong đám cháy nhà ở liên kế dạng nhà ống, sự lan truyền của khói, khí độc qua đường cầu thang bộ hở và giếng trời diễn biến như thế nào, đặc biệt khi không gian phía trên bị bịt kín?",
       "luaChon": [
-        "A. Kết cấu công trình bị suy yếu do nhiệt hoặc chấn động có nguy cơ sập đổ tiếp, kèm theo gió lớn, khói khí độc và vật rơi từ trên cao.",
-        "B. Áp suất khí quyển ở độ cao công trình dân dụng tăng gấp nhiều lần làm nổ tung các bình khí thở cách ly của lực lượng cứu nạn.",
-        "C. Các thiết bị dây cứu nạn chuyên dụng tự động co rút chiều dài khi tiếp xúc với ánh nắng mặt trời làm kẹt ròng rọc chuyển hướng.",
-        "D. Sóng vô tuyến từ các trạm phát sóng lân cận làm đông cứng hoàn toàn hệ thống thủy lực của xe thang và xe nâng chữa cháy."
+        "A. Khói độc bốc nhanh lên cao bao trùm toàn bộ ngôi nhà; khi phía trên bị bịt kín, khói tụ lại, hạ thấp dần mặt phẳng cân bằng áp suất và lan sang ngang vào các phòng.",
+        "B. Khi không gian tầng tum phía trên bị bịt kín, áp suất trong cầu thang bộ tăng cao sẽ tự động đẩy ngược toàn bộ lớp khói độc thoát ra ngoài qua khu vực cửa chính tầng một.",
+        "C. Do khí CO và các sản phẩm cháy không hoàn toàn nặng hơn không khí nên khói độc chủ yếu lắng đọng ở tầng một, ít có khả năng lan theo cầu thang hở lên các tầng trên.",
+        "D. Kết cấu cầu thang bộ hình rẻ quạt hoặc xoắn ốc có chiều rộng vế thang nhỏ sẽ làm giảm mạnh tốc độ trao đổi khí, ngăn không cho khói độc lan sang ngang vào các phòng ngủ."
       ],
       "dapan": 1
     },
     {
-      "ID": "CNCHDS017",
-      "cauHoi": "Trong sự cố người bị mắc kẹt dưới sâu (giếng sâu, hầm lò, hố móng công trình), nguy cơ diễn biến xấu nào của hiện trường có thể vùi lấp thêm nạn nhân và chiến sĩ cứu nạn?",
+      "ID": "CTCCNLK015",
+      "cauHoi": "Do đặc điểm kiến trúc xây dựng thành dãy sát nhau, khi xảy ra cháy tại một ngôi nhà liên kế, ngọn lửa thường dễ dàng cháy lan sang các ngôi nhà liền kề theo những con đường nào?",
       "luaChon": [
-        "A. Nước ngầm dưới đáy hố đột ngột bốc hơi khô cạn hoàn toàn làm tăng nhiệt độ không khí trong lòng giếng lên mức cháy nổ.",
-        "B. Thành giếng, vách đất đá hoặc kết cấu hầm bị chấn động, ngấm nước dẫn đến sạt lở, sập đổ thứ cấp hoặc nước ngầm dâng ngập nhanh.",
-        "C. Lượng oxy tự nhiên ở dưới đáy giếng sâu tăng cao vượt mức bình thường gây hiện tượng say oxy cho người đang mắc kẹt bên dưới.",
-        "D. Các luồng gió xoáy từ trên mặt đất thổi thốc mạnh xuống đáy giếng làm đẩy bật các thiết bị giá ba chân bay lên không trung."
+        "A. Chủ yếu cháy lan qua phần móng và hệ thống đường ống cấp nước sinh hoạt chung của khu đô thị do nhiệt độ cao dẫn truyền trực tiếp xuống nền đất giữa các lô nhà.",
+        "B. Cháy lan do bức xạ nhiệt giữa các nhà xây sát nhau, dùng tường chung hoặc cháy lan rất nhanh theo các biển quảng cáo nhựa – mica lắp nối san sát ở mặt tiền.",
+        "C. Chỉ có khả năng cháy lan sang nhà bên cạnh tại các khu nhà tạm làm bằng vật liệu tranh tre nứa lá, còn nhà ống xây tường gạch ba mặt kín thì không thể cháy lan ngang.",
+        "D. Ngọn lửa chỉ lan được sang nhà kế bên qua khu vực sân thượng tầng tum khi tốc độ gió vượt quá 10 m/s, còn mặt tiền nhà có khoảng thoáng lớn nên ít nguy cơ cháy lan."
+      ],
+      "dapan": 2
+    },
+    {
+      "ID": "CNCHTC016",
+      "cauHoi": "Khi triển khai công tác cứu nạn, cứu hộ đối với các sự cố, tai nạn có người mắc kẹt trên cao, những yếu tố đặc thù nào gây khó khăn và tiềm ẩn nguy hiểm trực tiếp cho lực lượng cứu nạn?",
+      "luaChon": [
+        "A. Càng lên cao tốc độ gió càng giảm mạnh do không khí loãng hơn mặt đất, nhưng lực lượng cứu nạn lại khó liên lạc bằng bộ đàm do nhiễu sóng từ các công trình xung quanh.",
+        "B. Không gian làm việc trên cao thoáng rộng giúp cán bộ, chiến sĩ ước lượng khoảng cách chính xác hơn so với dưới đất, song lại bị hạn chế hoàn toàn về khả năng chiếu sáng ban đêm.",
+        "C. Mọi cấu kiện trên công trình cao tầng kể cả trần kỹ thuật, vách ngăn nhẹ và giàn giáo đều có độ ổn định cao, khó khăn duy nhất là tâm lý lo sợ của người thân nạn nhân.",
+        "D. Tốc độ gió lớn, thời tiết bất lợi, vùng hoạt động hẹp, hạn chế chiều cao xe thang; cấu kiện tại vị trí nạn nhân thiếu ổn định dễ quá tải đổ sập khi tiếp cận trực tiếp."
+      ],
+      "dapan": 4
+    },
+    {
+      "ID": "CNCHDS017",
+      "cauHoi": "Hiện trường các vụ sự cố, tai nạn có người mắc kẹt dưới sâu (giếng, hố sâu, hang sâu, vực sâu, vị trí thấp trong công trình) thường tồn tại những đặc điểm nguy hiểm nổi bật nào?",
+      "luaChon": [
+        "A. Không gian kín dưới mặt đất giúp che chắn tốt nên công tác cứu nạn, cứu hộ hầu như không bị ảnh hưởng bởi điều kiện thời tiết mưa lớn ở trên mặt đất.",
+        "B. Tiềm ẩn nhiều nguy cơ tai nạn thứ cấp như khí độc, thiếu oxy, ngập nước, sạt lở, rơi ngã; thiếu ánh sáng, không gian chật hẹp hạn chế số lượng cán bộ, chiến sĩ tiếp cận.",
+        "C. Có thể huy động đồng loạt nhiều tổ cứu nạn xuống đáy hố cùng một lúc để rút ngắn thời gian giải cứu, yếu tố trở ngại chính chỉ là việc thiết lập hệ thống thông tin liên lạc.",
+        "D. Nồng độ oxy dưới đáy hố sâu, giếng sâu luôn ổn định tương đương trên mặt đất nếu miệng hố để hở, nguy cơ chủ yếu là nạn nhân bị hạ thân nhiệt do nước ngầm lạnh."
       ],
       "dapan": 2
     },
     {
       "ID": "CNCHSD018",
-      "cauHoi": "Tại hiện trường sập đổ nhà, công trình xây dựng, vì sao trong quá trình tìm kiếm cứu nạn luôn tiềm ẩn nguy cơ rất cao xảy ra 'sập đổ thứ cấp'?",
+      "cauHoi": "Tại hiện trường sự cố sập đổ nhà, công trình xây dựng, vì sao \"sập đổ thứ cấp\" được xác định là yếu tố nguy hiểm nhất trong suốt quá trình tổ chức cứu nạn, cứu hộ?",
       "luaChon": [
-        "A. Vì các thiết bị dò tìm âm thanh và camera nội soi phát ra sóng siêu âm có cường độ lớn làm nứt vỡ các dầm bê tông cốt thép.",
-        "B. Vì lực lượng y tế sơ cấp cứu sử dụng bình thở oxy tại khu vực trạm tập kết làm thay đổi áp suất không khí bên trong đống đổ nát.",
-        "C. Vì các cấu kiện còn lại đang ở trạng thái mất cân bằng không ổn định, khi chịu rung chấn từ máy móc cắt phá hoặc dư chấn sẽ tiếp tục sập.",
-        "D. Vì toàn bộ phần móng ngầm của các tòa nhà lân cận tự động dịch chuyển về phía công trình bị sập ngay sau khi cắt điện khu vực."
+        "A. Vì sập đổ thứ cấp chỉ xảy ra một lần duy nhất ngay sau khi cắt nguồn điện tòa nhà, gây ra áp suất nổ lớn làm vỡ toàn bộ các bức tường bao che ở những công trình lân cận.",
+        "B. Vì sập đổ thứ cấp chỉ xuất hiện ở dạng sập đổ kiểu màn cửa hoặc sập đổ thẳng xuống, còn các dạng sập đổ chữ V và chữ A luôn tạo kết cấu tự khóa ổn định vững chắc.",
+        "C. Vì các cấu kiện mất liên kết tạo thành đống đổ nát thiếu ổn định, khi thực hiện cắt, phá cấu kiện để cứu người rất dễ mất cân bằng và tiếp tục sập đổ gây thương vong.",
+        "D. Vì các thiết bị dò tìm âm thanh và camera nội soi phát ra dao động cơ học mạnh làm suy yếu tức thời khả năng chịu lực của các dầm bê tông cốt thép còn nguyên vẹn."
       ],
       "dapan": 3
     },
     {
       "ID": "CNCHSD019",
-      "cauHoi": "Khi một công trình nhà cao tầng hoặc nhà xưởng công nghiệp bị sập đổ đột ngột, những sự cố nguy hiểm kèm theo nào thường phát sinh đe dọa trực tiếp người bị mắc kẹt dưới đống đổ nát?",
+      "cauHoi": "Khi một ngôi nhà hoặc công trình bị sập đổ, những sự cố nguy hiểm kèm theo nào thường phát sinh từ hệ thống kỹ thuật và chất cháy trong công trình, đe dọa trực tiếp nạn nhân và lực lượng cứu nạn?",
       "luaChon": [
-        "A. Chỉ phát sinh tiếng ồn lớn tại thời điểm sập đổ ban đầu, sau đó môi trường bên dưới đống đổ nát hoàn toàn trong lành và an toàn.",
-        "B. Hệ thống cấp nước bị vỡ làm đóng băng toàn bộ đống đổ nát ngay lập tức giúp cố định vững chắc các tấm sàn bê tông bị gãy.",
-        "C. Các chất khí độc và bụi mịn tự động kết tủa thành đá rắn dưới đáy hố móng nên không ảnh hưởng đến đường hô hấp của nạn nhân.",
-        "D. Phát sinh đám cháy, nổ do chập điện hoặc rò rỉ khí đốt, hóa chất; vỡ đường ống nước gây ngập lụt ở các tầng hầm, hố sâu và bụi mù đặc."
+        "A. Hệ thống điện hư hỏng gây nhiễm điện diện rộng dẫn đến điện giật; đường ống nước vỡ gây ngập úng vị trí thấp; rò rỉ chất cháy, khí gas, hóa chất dễ gây cháy nổ thứ cấp.",
+        "B. Hệ thống điện công trình sẽ tự động ngắt hoàn toàn khi dầm sàn gãy sập nên không còn nguy cơ điện giật, mối nguy chủ yếu chỉ là bụi mịn và thiếu ánh sáng trong hốc sập.",
+        "C. Nước từ đường ống vỡ chảy vào đống đổ nát giúp làm mát hiện trường và triệt tiêu hoàn toàn nguy cơ phát sinh đám cháy thứ cấp khi lực lượng cứu nạn dùng máy cắt thép.",
+        "D. Nguy cơ cháy, nổ thứ cấp và rò rỉ khí độc chỉ xuất hiện đối với nhà máy hóa chất chuyên dụng, không phát sinh tại công trình dân dụng có sử dụng bếp gas hay nhiên liệu sinh hoạt."
       ],
-      "dapan": 4
+      "dapan": 1
     },
     {
       "ID": "CTCCTG020",
-      "cauHoi": "Trong diễn biến đám cháy tại các cơ sở tôn giáo, tín ngưỡng có kết cấu khung gỗ cổ (như chùa, đình, đền), nguy cơ sập đổ công trình thường diễn ra như thế nào?",
+      "cauHoi": "Trong diễn biến đám cháy tại cơ sở tôn giáo (chùa, nhà thờ, đền, thánh thất...) có nhiều kết cấu gỗ và tường gạch, nguyên nhân trực tiếp thường thấy nhất dẫn đến sụp đổ công trình là gì?",
       "luaChon": [
-        "A. Ngọn lửa lan nhanh lên hệ thống vì kèo, xà, rui, mè bằng gỗ làm giảm khả năng chịu lực, dẫn đến sập đổ toàn bộ mái ngói nặng xuống dưới.",
-        "B. Phần mái ngói luôn tự động tách rời và trượt nhẹ nhàng ra ngoài sân chùa mà không bao giờ sập xuống khu vực chánh điện bên trong.",
-        "C. Các cột gỗ lim có khả năng tự chống cháy vĩnh viễn dưới tác động nhiệt cao nên kết cấu mái công trình không bao giờ bị biến dạng.",
-        "D. Đám cháy chỉ diễn ra ở phần chân tường gạch bên ngoài mà không thể lan lên phần khung gỗ đỡ mái ở phía trên cao của công trình."
+        "A. Do lực xung kích từ các tia nước đặc áp suất cao phun vào khu vực chính điện làm quá tải trọng lượng mái ngói và xô lệch hệ thống cột trụ đỡ mái.",
+        "B. Do các cấu kiện gỗ trong cơ sở tôn giáo chỉ bắt đầu suy giảm khả năng chịu lực khi nhiệt độ đám cháy vượt quá 800°C nên sụp đổ chỉ xảy ra ở giai đoạn cháy tàn.",
+        "C. Do áp suất nổ khí gas luôn là nguyên nhân phổ biến nhất phá hủy tức thời khung kết cấu, còn tường ngăn và tường bao che bằng gạch ít chịu tác động của nhiệt độ cao.",
+        "D. Do nhiệt của đám cháy nung nóng làm các cấu kiện chịu lực bị giảm dần khả năng chịu lực, nếu không được làm mát kịp thời thì sức nặng của công trình sẽ gây sụp đổ."
       ],
-      "dapan": 1
+      "dapan": 4
     }
   ],
   "tuLuan": [
     {
       "ID": "TL001",
       "cauHoi": "Đồng chí hãy trình bày các biện pháp kỹ thuật an toàn và kiểm soát an toàn khi tổ chức chữa cháy đối với xe ô tô và xe ô tô xi téc chở xăng dầu?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
-        "chỉ huy bình tĩnh sáng suốt quyết định đúng đắn",
-        "trang bị quần áo bảo hộ cách nhiệt chống cháy",
-        "mặt nạ phòng độc thiết bị thở",
-        "khoảng cách an toàn khi chở vũ khí chất nổ",
-        "tuyến vòi chính triển khai dọc theo đường",
-        "cắt ngang đường phải có giải pháp chèn vòi",
-        "khoanh vùng bảo vệ khu vực chiến đấu",
-        "không cho người không có nhiệm vụ vào",
-        "bố trí vị trí đầu hoặc ngang hướng gió",
-        "hạn chế tác động bức xạ nhiệt",
-        "liên tục phun nước làm mát lực lượng phương tiện",
-        "theo dõi tình trạng phương tiện đề phòng nổ bể",
-        "đảm bảo hậu cần nhiên liệu nước hóa chất y tế",
-        "bố trí lực lượng thay ca khi chữa cháy kéo dài"
+        "chỉ huy bình tĩnh sáng suốt quyết định đúng đắn về chiến kỹ thuật",
+        "trang bị đầy đủ quần áo chữa cháy bảo hộ cá nhân cách nhiệt",
+        "mặt nạ phòng độc thiết bị thở khi chữa cháy hóa chất chất độc",
+        "khoảng cách an toàn khi chữa cháy phương tiện chở vũ khí đạn dược chất nổ",
+        "tuyến đường vòi chính triển khai dọc theo đường",
+        "triển khai cắt ngang đường phải có giải pháp chèn tránh xe đè vỡ vòi",
+        "phối hợp lực lượng chức năng khoanh vùng bảo vệ khu vực chiến đấu",
+        "không cho người không có nhiệm vụ vào khu vực chữa cháy",
+        "triển khai lực lượng phương tiện ở đầu hoặc ngang hướng gió",
+        "liên tục phun nước làm mát cho lực lượng phương tiện trong vùng bức xạ nhiệt",
+        "liên tục theo dõi tình trạng phương tiện bị cháy đề phòng nổ bể chứa đám cháy mới",
+        "đảm bảo công tác hậu cần nhiên liệu nước hóa chất thuốc men y tế",
+        "bố trí lực lượng thay ca chiến đấu khi chữa cháy kéo dài"
       ]
     },
     {
       "ID": "TL002",
-      "cauHoi": "Đồng chí hãy trình bày quy định về khoanh vùng hiện trường và các phương pháp tiếp cận, cứu người bị nạn đuối nước ở sông, suối, thác nước, hồ, ao, giếng?",
+      "cauHoi": "Đồng chí hãy trình bày quy định về khoanh vùng hiện trường và các phương pháp tiếp cận, cứu người bị nạn đuối nước tại sông, suối, thác nước, hồ, ao, giếng nước, hố sâu có nước?",
+      "thangDiem": 2.0,
       "tuKhoaDapAn": [
-        "chia hiện trường thành ba vùng",
-        "Vùng 1 khu vực có người bị nạn dưới nước",
-        "chỉ dành cho chiến sĩ CNCH trực tiếp",
-        "Vùng 2 vùng hỗ trợ tập kết lực lượng phương tiện",
-        "Vùng 3 ban chỉ huy ban tham mưu lực lượng phối hợp",
-        "phương pháp tiếp cận trực tiếp",
-        "sử dụng phương tiện thủy ca nô xuồng",
-        "cử chiến sĩ bơi lặn trực tiếp tiếp cận",
-        "tiếp cận từ phía sau lưng nạn nhân",
-        "phương pháp tiếp cận gián tiếp",
-        "dùng sào dây CNCH ném phao tròn áo phao",
-        "đối với nạn nhân ở giếng sâu",
-        "thông gió chiếu sáng kiểm tra khí độc",
-        "sử dụng giá ba chân tời dây CNCH thiết bị thở",
-        "đưa nạn nhân lên vị trí an toàn sơ cấp cứu"
+        "khoanh vùng hiện trường ngay khi đến chia thành ba vùng",
+        "Vùng 1 khu vực có người bị nạn dưới nước chỉ dành cho chiến sĩ CNCH trực tiếp",
+        "Vùng 2 vùng hỗ trợ vùng 1 nơi tập kết lực lượng phương tiện",
+        "Vùng 3 vùng hoạt động của Ban chỉ huy Ban chỉ đạo và lực lượng phối hợp hỗ trợ",
+        "xác định vị trí nạn nhân quan sát hướng và vận tốc dòng chảy khả năng bị trôi xa",
+        "huy động phương tiện chuyên dùng tàu xuồng ca nô mô tô nước bộ đồ lặn phao dây",
+        "phương pháp tiếp cận trực tiếp dùng phương tiện thủy bơi trực tiếp dìu nạn nhân còn tỉnh lặn tìm kiếm",
+        "phương pháp tiếp cận gián tiếp quăng phao tròn áo phao dây cho nạn nhân còn tỉnh",
+        "triển khai lưới hệ móc câu tìm kiếm nạn nhân chìm ở nước sâu có dòng chảy",
+        "loại bỏ yếu tố nguy hiểm ổn định tâm lý cho người bị nạn",
+        "nguyên tắc bố trí phương tiện phát huy tính năng an toàn không gây nguy hiểm nạn nhân",
+        "đưa nạn nhân ra khu vực an toàn tiến hành sơ cấp cứu ban đầu bàn giao cơ quan y tế"
       ]
     }
   ]

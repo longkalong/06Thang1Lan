@@ -968,7 +968,7 @@
               </table>
 
               <div style="font-weight: bold; margin: 10px 0 5px; text-transform: uppercase; font-size: 11pt;">
-                I. KẾT QUẢ KIỂM TRA TRẮC NGHIỆM (20 CÂU)
+                I. KẾT QUẢ KIỂM TRA TRẮC NGHIỆM (20 CÂU — CHẤM RIÊNG THANG ĐIỂM 10)
               </div>
               
               <table class="print-score-box">
@@ -1010,7 +1010,7 @@
               ` : ''}
 
               <div style="font-weight: bold; margin: 8px 0 5px; text-transform: uppercase; font-size: 11pt;">
-                II. NỘI DUNG BÀI LÀM TỰ LUẬN & ĐÁNH GIÁ CỦA CÁN BỘ CHẤM THI
+                II. NỘI DUNG BÀI LÀM TỰ LUẬN & ĐÁNH GIÁ CỦA CÁN BỘ CHẤM THI (CHẤM RIÊNG)
               </div>
 
               <div class="essay-block">
@@ -1041,10 +1041,16 @@
 
               <table class="meta-table" style="margin-top: 8px;">
                 <tr>
-                  <td style="font-weight: bold; width: 25%;">TỔNG ĐIỂM CHUNG:</td>
-                  <td style="width: 25%; font-weight: bold; font-size: 12pt;" class="dotted-line">................ / 10 điểm</td>
-                  <td style="font-weight: bold; width: 20%;">XẾP LOẠI:</td>
-                  <td style="width: 30%; font-weight: bold;" class="dotted-line">................................</td>
+                  <td style="font-weight: bold; width: 22%;">ĐIỂM TRẮC NGHIỆM:</td>
+                  <td style="width: 28%; font-weight: bold; font-size: 11.5pt;" class="dotted-line">${escapeHtml(c.mcqScoreTenScale)} / 10 điểm</td>
+                  <td style="font-weight: bold; width: 22%;">ĐIỂM TỰ LUẬN:</td>
+                  <td style="width: 28%; font-weight: bold; font-size: 11.5pt;" class="dotted-line">............ / 4.0 điểm</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold;">XẾP LOẠI TN:</td>
+                  <td class="dotted-line"><strong>${parseFloat(c.mcqScoreTenScale) >= 5.0 ? 'Đạt' : 'Không đạt'}</strong></td>
+                  <td style="font-weight: bold;">XẾP LOẠI TỰ LUẬN:</td>
+                  <td class="dotted-line">................................</td>
                 </tr>
               </table>
 

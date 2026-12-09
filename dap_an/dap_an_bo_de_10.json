@@ -6,129 +6,189 @@
       "ID": "CTCCXD001",
       "dapan": 3,
       "kyHieu": "C",
-      "noiDungDapAn": "C. Chú ý đề phòng sụp đổ cấu kiện xây dựng do nổ xitéc, bình chứa khí hóa lỏng và trang bị quần áo cách nhiệt, chống cháy"
+      "noiDungDapAn": "C. Đề phòng nguy cơ sụp đổ cấu kiện xây dựng do nổ xi téc, bình chứa khí hóa lỏng và trang bị đầy đủ quần áo cách nhiệt, chống cháy",
+      "nguonChuyenDe": "Chuyên đề 1: Chiến thuật chữa cháy cửa hàng kinh doanh xăng, dầu",
+      "dongTaiLieu": "L136-L140",
+      "nguyenVan": "3.3. Các biện pháp đảm bảo an toàn khi chữa cháy Cán bộ chiến sĩ phải được trang bị đầy đủ quần áo cách nhiệt, chiến sĩ trực tiếp cầm lăng chữa cháy phải mặc quần áo amiăng, găng tay, ủng chống cháy,… Trong quá trình chữa cháy cần đề phòng nguy cơ sụp đổ các cấu kiện xây dựng do nổ xitec chứa nhiên liệu (cháy xe xuất nhập xăng dầu hoặc bể chứa xăng dầu của cửa hàng) hoặc nổ các bình chứa khí hóa lỏng…."
     },
     {
       "ID": "CTCCGO002",
       "dapan": 1,
       "kyHieu": "A",
-      "noiDungDapAn": "A. Phân công một tổ chiến đấu thuộc đơn vị quản lý địa bàn ở lại đề phòng cháy bùng phát lại, các đơn vị ở xa chi viện thu hồi trước"
+      "noiDungDapAn": "A. Phân công một tổ chiến đấu thuộc đơn vị trực tiếp quản lý địa bàn ở lại đề phòng cháy bùng phát; các đơn vị ở xa được huy động chi viện thu hồi trước",
+      "nguonChuyenDe": "Chuyên đề 2: Chiến thuật chữa cháy cơ sở gia công, chế biến gỗ",
+      "dongTaiLieu": "L362-L364",
+      "nguyenVan": "e) Tổ chức các hoạt động sau khi đám cháy được dập tắt Chỉ huy chữa cháy phân công một tổ chiến đấu thuộc đơn vị trực tiếp quản lí địa bàn xảy ra cháy ở lại hiện trường đề phòng đám cháy bùng phát. Sau khi xác định đám cháy được dập tắt hoàn toàn mới tiến hành thu hồi lực lượng, phương tiện trở về đơn vị. Khi ra lệnh thu hồi lực lượng phương tiện cần quyết định đơn vị nào ở xa, được huy động chi viện thu hồi trước và trở về đơn vị thường trực sẵn sàng chiến đấu."
     },
     {
       "ID": "CTCCGO003",
       "dapan": 4,
       "kyHieu": "D",
-      "noiDungDapAn": "D. Bố trí người quan sát, bảo vệ ở phía dưới và hô to để mọi người biết tránh xa khu vực nguy hiểm trước khi thả xuống"
+      "noiDungDapAn": "D. Bố trí người quan sát, bảo vệ ở phía dưới và hô to để mọi người biết tránh xa khu vực nguy hiểm trước khi thả xuống",
+      "nguonChuyenDe": "Chuyên đề 2: Chiến thuật chữa cháy cơ sở gia công, chế biến gỗ",
+      "dongTaiLieu": "L360",
+      "nguyenVan": "Khi thả các cấu kiện từ trên cao xuống cần bố trí người quan sát, bảo vệ ở phía dưới và hô to để mọi người biết tránh xa khu vực nguy hiểm. Các vật liệu phá dỡ phải để vào nơi quy định xa đám cháy để không gây trở ngại cho việc chữa cháy và đe dọa cháy lan."
     },
     {
       "ID": "CTCCOT004",
       "dapan": 2,
       "kyHieu": "B",
-      "noiDungDapAn": "B. Đặt đường vòi chính dọc theo đường, nếu buộc phải cắt ngang qua đường thì phải có giải pháp chèn để tránh xe đè lên làm vỡ vòi"
+      "noiDungDapAn": "B. Triển khai các tuyến đường vòi chính dọc theo đường; nếu phải cắt ngang đường thì có giải pháp chèn tránh xe chạy qua đè làm vỡ vòi",
+      "nguonChuyenDe": "Chuyên đề 3: Chiến thuật chữa cháy ô tô",
+      "dongTaiLieu": "L482",
+      "nguyenVan": "Các tuyến đường vòi chính phải triển khai dọc theo đường, nếu phải triển khai cắt ngang đường thì phải có giải pháp chèn để tránh xe chữa cháy chạy qua đè lên làm vỡ vòi trên tuyến đường vòi chính."
     },
     {
       "ID": "CTCCOT005",
       "dapan": 1,
       "kyHieu": "A",
-      "noiDungDapAn": "A. Luôn triển khai sẵn một lăng phun bọt độ nở trung bình để kịp thời dập tắt và ngăn chặn hiện tượng xăng dầu cháy trở lại"
+      "noiDungDapAn": "A. Luôn triển khai sẵn sàng một lăng phun bọt bội số nở trung bình để kịp thời dập tắt ngọn lửa cháy trở lại trên mặt đất",
+      "nguonChuyenDe": "Chuyên đề 3: Chiến thuật chữa cháy ô tô",
+      "dongTaiLieu": "L604",
+      "nguyenVan": "- Phải luôn triển khai sẵn sàng 1 lăng phun bọt bội số nở trung bình để kịp thời dập tắt ngọn lửa cháy trở lại trên mặt đất."
     },
     {
       "ID": "CTCCKB006",
       "dapan": 3,
       "kyHieu": "C",
-      "noiDungDapAn": "C. Xe thang phải đỗ ở nơi có nền bê tông ngoài lòng đê bao và lăng phun bọt phải được ga rô chắc chắn trên đầu thang"
+      "noiDungDapAn": "C. Xe thang phải đỗ ở nơi có nền bê tông, ngoài lòng đê bao và lăng phun bọt phải được buộc cố định (ga rô) chắc chắn trên đầu thang, không cho phép dịch chuyển",
+      "nguonChuyenDe": "Chuyên đề 4: Chiến thuật chữa cháy kho, bể chứa xăng dầu",
+      "dongTaiLieu": "L1008",
+      "nguyenVan": "- Khi bố trí lực lượng và phương tiện chiến đấu tập trung triển khai chủ yếu về đầu, ngang chiều gió, cần tránh cuối chiều gió vì sẽ bị ảnh hưởng, tác động lớn của dòng nhiệt bức xạ, tiếng ồn đến sức khoẻ, tâm lý chiến đấu của cán bộ chiến sĩ. Xe thang phải được đỗ nơi có nền bê tông, ngoài lòng đê bao. Lăng phun bọt phải được ga rô chắc chắn trên đầu thang, không cho phép dịch chuyển nhất là trong điều kiện có gió to."
     },
     {
       "ID": "CTCCKB007",
       "dapan": 2,
       "kyHieu": "B",
-      "noiDungDapAn": "B. Nhanh chóng thu hồi phương tiện và rút toàn bộ lực lượng ra vị trí an toàn vì đó là dấu hiệu dầu sắp sôi trào và bắn tung ra ngoài"
+      "noiDungDapAn": "B. Ra lệnh nhanh chóng thu hồi phương tiện và rút lực lượng ra vị trí an toàn cách bể cháy 70–100 m vì sắp xảy ra hiện tượng sôi trào, bắn tung",
+      "nguonChuyenDe": "Chuyên đề 4: Chiến thuật chữa cháy kho, bể chứa xăng dầu",
+      "dongTaiLieu": "L860, L1024",
+      "nguyenVan": "Dấu hiệu của hiện tượng bắn tung là tiếng ồn, sôi réo trong bể tăng lên, thành bể rung mạnh, lượng khói trắng tăng lên, ngọn lửa sáng rực và có màu cam.\n- Khi xuất hiện các dấu hiệu chuẩn bị xảy ra sự sôi trào, bắn tung sản phẩm dầu mỏ, chỉ huy chữa cháy cần ra lệnh cho các lực lượng tham gia chữa cháy nhanh chóng thu hồi phương tiện và rút ra vị trí an toàn ở khoảng cách từ 70 - 100 m tính từ bể cháy."
     },
     {
       "ID": "CTCCNCT008",
       "dapan": 4,
       "kyHieu": "D",
-      "noiDungDapAn": "D. Đặt hai ba chạc gồm một chiếc ở dưới mặt đất cạnh nhà và một chiếc trên chiếu nghỉ tầng thấp hơn tầng bị cháy có đầu nối tự do xả nước"
+      "noiDungDapAn": "D. Đặt hai ba chạc gồm một chiếc trên mặt đất cạnh nhà và một chiếc trên chiếu nghỉ tầng thấp hơn tầng bị cháy, để tự do một đầu nối dễ xả nước trước khi thu dọn",
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1334-L1336",
+      "nguyenVan": "Trong trường hợp này, số lượng vòi cần thiết phải được đưa lên vị trí dưới tầng bị cháy (cách một tầng), lần lượt nối các đầu nối giữa các cuộn vòi với nhau và thả dần xuống. Đường vòi có thể dòng xuống bên ngoài ban công, trên vế thang (nhà nhiều tầng) hoặc giữa hai vế thang của đường thang bộ. Theo độ cao của ngôi nhà, đường vòi chính phải cố định bằng các dụng cụ thích hợp nhằm tránh tuột vòi hoặc va đập khi máy bơm hoạt động. Trên đường vòi chính triển khai lên nhà cao tầng cần phải có hai ba chạc. Trong đó, một cái đặt trên mặt đất cạnh ngôi nhà bị cháy, một cái đặt trên chiếu nghỉ của tầng thấp hơn tầng bị cháy. Một đầu nối trên các ba chạc phải để tự do nhằm dễ dàng xả nước ra khỏi đường vòi trước khi thu dọn phương tiện chữa cháy."
     },
     {
       "ID": "CTCCNCT009",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Bố trí một tổ chữa cháy ở lại tiếp tục phun nước làm mát và ngăn chặn khả năng đám cháy bùng phát trở lại"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Bố trí một tổ chiến đấu ở lại thực hiện phun nước làm mát và ngăn chặn khả năng đám cháy bùng phát trở lại",
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1378",
+      "nguyenVan": "g) Tổ chức các hoạt động sau khi đám cháy được dập tắt Đối với đám cháy xảy ra ở công trình nhiều tầng và cao tầng đã đi vào hoạt động thường gây hậu quả nghiêm trọng về người và tài sản, nhất là đám cháy xảy ra ở khu vực tầng hầm, tầng một. Do vậy, chỉ huy chữa cháy cần chủ động quyết định phương án thu hồi lực lượng, phương tiện. Đối với đám cháy tầng hầm, chỉ huy chữa cháy cần bố trí một tổ ở lại thực hiện phun nước làm mát và ngăn cháy trở lại."
     },
     {
       "ID": "CNCHBT010",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Phải quy định tín hiệu dây giữa lực lượng ở trên bờ, trên phương tiện với lực lượng đang làm việc ở dưới mặt nước"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Phải quy định tín hiệu dây giữa lực lượng ở trên với lực lượng đang làm việc ở dưới mặt nước",
+      "nguonChuyenDe": "Chuyên đề 6: Chiến thuật CNCH tai nạn đuối nước tại bãi tắm trong khu du lịch, khu vui chơi giải trí",
+      "dongTaiLieu": "L1628",
+      "nguyenVan": "- Trong quá trình tổ chức CNCH phải trang bị đầy đủ các thiết bị bảo hộ cần thiết như: Phao, áo phao, bộ thiết bị lặn, thiết bị hỗ trợ thở… Khi làm việc dưới nước phải quy định tín hiệu dây giữa lực lượng ở trên với lực lượng ở dưới mặt nước."
     },
     {
       "ID": "CNCHDN011",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Ưu tiên cứu người bị nguy hiểm trước, đồng thời hướng dẫn những người còn tỉnh táo và biết bơi tự bơi vào bờ an toàn"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Quăng phao tròn, áo phao, dây cho nạn nhân còn tỉnh bám kéo vào nơi an toàn; hoặc triển khai lưới, hệ móc câu tìm kiếm nạn nhân bị chìm dưới nước sâu",
+      "nguonChuyenDe": "Chuyên đề 7: Chiến thuật CNCH người bị đuối nước tại sông, suối, thác nước, hồ, ao, giếng nước, hố sâu có nước",
+      "dongTaiLieu": "L1974",
+      "nguyenVan": "- Phương pháp tiếp cận người bị nạn gián tiếp: Cử cán bộ chiến sĩ quăng phao tròn, áo phao, dây,… cho người bị nạn cầm, nắm để kéo người bị nạn vào nơi an toàn (đối với nạn nhân còn tỉnh) hoặc triển khai lưới, hệ móc câu để tìm kiếm người bị nạn,… (đối với nạn nhân bị chìm dưới khu vực nước sâu, có dòng chảy,…)."
     },
     {
       "ID": "CTCCCR012",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Phải tiến hành lập biên bản xác nhận sự việc để làm cơ sở giải quyết các chế độ, chính sách theo quy định"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Phải tiến hành lập biên bản xác nhận để có cơ sở giải quyết các chế độ, chính sách theo quy định",
+      "nguonChuyenDe": "Chuyên đề 8: Chiến thuật chữa cháy rừng",
+      "dongTaiLieu": "L2270",
+      "nguyenVan": "- Do công tác chữa cháy đám cháy rừng thường kéo dài, do vậy, chỉ huy chữa cháy cần có kế hoạch thay phiên, thay ca lực lượng chữa cháy để bảo đảm sức khoẻ cho cán bộ chiến sĩ trực tiếp tham gia chiến đấu. Trường hợp bị thương phải sơ cứu và đưa đi cấp cứu. Nếu bị thương nặng hoặc tử vong phải lập biên bản để có cơ sở giải quyết chính sách, chế độ."
     },
     {
       "ID": "CTCCNLK013",
-      "dapan": 3,
-      "kyHieu": "C",
-      "noiDungDapAn": "C. Nhất thiết phải triển khai tối thiểu hai mũi lăng, trong đó có một mũi lăng chính và một mũi lăng làm nhiệm vụ bảo vệ"
+      "dapan": 4,
+      "kyHieu": "D",
+      "noiDungDapAn": "D. Tối thiểu 02 mũi lăng, gồm 01 mũi lăng chính và 01 mũi lăng bảo vệ",
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2492",
+      "nguyenVan": "- Để tiếp cận căn phòng xảy cháy đảm bảo an toàn nhất thiết phải triển khai tối thiểu 02 mũi lăng, trong đó 01 mũi lăng chính và 01 mũi lăng bảo vệ."
     },
     {
       "ID": "CTCCNLK014",
-      "dapan": 1,
-      "kyHieu": "A",
-      "noiDungDapAn": "A. Không được đi lại vội vàng mà phải hết sức thận trọng, luôn cúi thấp người hoặc bò để hạn chế khói và tránh sụp đổ trần, mái"
+      "dapan": 2,
+      "kyHieu": "B",
+      "noiDungDapAn": "B. Không đi lại vội vàng mà phải hết sức thận trọng, cúi thấp người hoặc bò để hạn chế khói và tránh sụp đổ trần, mái, vì kèo bằng gỗ",
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2490, L2494",
+      "nguyenVan": "- Trong quá trình triển khai chữa cháy, CNCH, nếu ở khu vực nhiều khói thì phải luôn cúi thấp người để hạn chế tác động của khói; khi vào khu vực đám cháy cần chú ý đến các cấu kiện xây dựng có nguy cơ sụp đổ để có biện pháp phòng tránh phù hợp. Nếu chiến đấu trên các tầng gác có nhiều khói, không được đi lại vội vàng mà phải hết sức thận trọng, nếu cần thiết phải bò để tránh sự sụp đổ của các vật liệu, cấu kiện nhất là các trần, mái, vì kèo bằng gỗ..."
     },
     {
       "ID": "CNCHTC015",
-      "dapan": 4,
-      "kyHieu": "D",
-      "noiDungDapAn": "D. Tuyệt đối không được hoạt động độc lập khi tìm kiếm cứu nạn; khi lên tầng mái phải chú ý nguy cơ nổ hệ thống khí gas và sụp đổ cấu kiện"
+      "dapan": 3,
+      "kyHieu": "C",
+      "noiDungDapAn": "C. Nhân viên cảnh sát đánh lạc hướng sự chú ý của nạn nhân để các chiến sĩ CNCH đồng thời triển khai lưới cứu hộ hoặc thả dây xuống giải cứu chớp nhoáng kịp thời",
+      "nguonChuyenDe": "Chuyên đề 10A: Chiến thuật CNCH sự cố, tai nạn trên cao",
+      "dongTaiLieu": "L2858-L2860",
+      "nguyenVan": "Trong thời gian đó, đệm hơi cứu hộ và lưới cứu hộ hoặc dây CNCH có thể được đặt ở vị trí chờ. Tùy thuộc vào khu vực diễn ra sự việc, lực lượng CNCH có thể cần tới 15 phút để triển khai lắp dựng đệm hơi cứu hộ và neo lưới cứu hộ hoặc dây thả xuống vào vị trí tương ứng.\nKhi tất cả các quy trình an toàn trên đã sẵn sàng, các nhân viên cảnh sát có thể đánh lạc hướng nạn nhân và các chiến sĩ CNCH đồng thời triển khai lưới cứu hộ hoặc thả dây xuống để thực hiện giải cứu chớp nhoáng. Các hoạt động tách biệt thứ hai này phải được phối hợp đúng cách để đảm bảo tất cả cứu hộ viên có thể thực hiện kịp thời."
     },
     {
       "ID": "CNCHDS016",
-      "dapan": 2,
-      "kyHieu": "B",
-      "noiDungDapAn": "B. Động viên, trấn an tinh thần của người bị nạn để họ bình tĩnh nghe theo và làm theo những chỉ dẫn của lực lượng CNCH"
+      "dapan": 1,
+      "kyHieu": "A",
+      "noiDungDapAn": "A. Động viên, trấn an tinh thần của người bị nạn để họ bình tĩnh nghe theo và làm theo những chỉ dẫn của lực lượng CNCH",
+      "nguonChuyenDe": "Chuyên đề 10B: Chiến thuật CNCH sự cố, tai nạn có người mắc kẹt dưới sâu",
+      "dongTaiLieu": "L3174",
+      "nguyenVan": "- Khi tiến hành cứu nạn, cứu hộ trong trường hợp có nhiều người bị nạn mắc kẹt dưới sâu, họ dễ bị hoảng hốt, tâm lý và trạng thái thần kinh căng thẳng dẫn đến khi lực lượng CNCH triển khai phương tiện cứu nạn cứu hộ xuống để cứu (như thang ba, dây...) rất có thể xảy ra người bị nạn sẽ chen lấn xô đẩy, với tâm lý ai cũng muốn được cứu trước, do vậy gây khó khăn cho lực lượng cứu nạn, cứu hộ và gây nên tình trạng mất an toàn. Vì thế phải động viên trấn an tinh thần của người bị nạn để họ nghe theo và làm theo những chỉ dẫn của lực lượng cứu nạn, cứu hộ."
     },
     {
       "ID": "CNCHSD017",
       "dapan": 1,
       "kyHieu": "A",
-      "noiDungDapAn": "A. Tiến hành gia cố chống sập đổ, đồng thời bố trí lực lượng CNCH ở mức thấp nhất có thể nhưng vẫn bảo đảm hiệu quả công tác"
+      "noiDungDapAn": "A. Tiến hành gia cố chống sập đổ, đồng thời bố trí lực lượng CNCH ở mức thấp nhất có thể nhưng vẫn bảo đảm hiệu quả công tác",
+      "nguonChuyenDe": "Chuyên đề 11: Chiến thuật CNCH sự cố, tai nạn sập đổ nhà, công trình",
+      "dongTaiLieu": "L3544",
+      "nguyenVan": "- Khi ở khu vực sập đổ có nguy cơ sập đổ thứ cấp, cần phải tiến hành gia cố chống sập đổ, đồng thời bố trí lực lượng CNCH ở mức thấp nhất có thể nhưng vẫn bảo đảm hiệu quả công tác CNCH."
     },
     {
       "ID": "CNCHSD018",
       "dapan": 3,
       "kyHieu": "C",
-      "noiDungDapAn": "C. Phần chân, tay có garo phải được để lộ, không ủ ấm ngay cả khi trời lạnh và phải nới garo định kỳ để tránh hoại tử chi"
+      "noiDungDapAn": "C. Phần chân, tay có garô phải được để lộ, không ủ ấm ngay cả khi trời lạnh và phải nới garô 30–60 phút một lần để tránh hoại tử chi",
+      "nguonChuyenDe": "Chuyên đề 11: Chiến thuật CNCH sự cố, tai nạn sập đổ nhà, công trình",
+      "dongTaiLieu": "L3558",
+      "nguyenVan": "- Chuyển ngay nạn nhân đến bệnh viện gần nhất. Nếu có đặt garo, phần chân, tay có garo phải được để lộ, không ủ ấm ngay cả khi trời lạnh. Để tránh hoại tử chi, cần nới garo 30 – 60 phút một lần./."
     },
     {
       "ID": "CTCCTG019",
       "dapan": 4,
       "kyHieu": "D",
-      "noiDungDapAn": "D. Phải báo cho bộ phận tham mưu và thường xuyên cập nhật thông tin để ghi chép lại thời điểm vào đám cháy và lượng dưỡng khí trong bình"
+      "noiDungDapAn": "D. Phải báo cho bộ phận tham mưu và thường xuyên cập nhật thông tin để ghi chép lại thời điểm vào đám cháy và lượng dưỡng khí trong bình",
+      "nguonChuyenDe": "Chuyên đề 12: Chiến thuật chữa cháy cơ sở tôn giáo",
+      "dongTaiLieu": "L3858",
+      "nguyenVan": "- Tất cả các cán bộ chiến sĩ sử dụng mặt nạ phòng độc cách ly phải báo cho bộ phận tham mưu và thường xuyên cập nhật thông tin để ghi chép lại, gồm: thời điểm vào đám cháy, lượng dưỡng khí có trong bình."
     },
     {
       "ID": "CTCCTG020",
       "dapan": 2,
       "kyHieu": "B",
-      "noiDungDapAn": "B. Chú ý tác phong, cử chỉ, hành động phù hợp, chuẩn mực trước tín đồ và nhân dân, tránh bị đối tượng xấu lợi dụng, kích động"
+      "noiDungDapAn": "B. Chú ý tác phong, cử chỉ, hành động phù hợp, chuẩn mực trước tín đồ tôn giáo và nhân dân, tránh bị đối tượng xấu lợi dụng, kích động",
+      "nguonChuyenDe": "Chuyên đề 12: Chiến thuật chữa cháy cơ sở tôn giáo",
+      "dongTaiLieu": "L3572",
+      "nguyenVan": "Hiện nay, theo thống kê nước ta có 42 tổ chức tôn giáo thuộc 16 tôn giáo được công nhận và cấp đăng ký hoạt động, cùng với hàng trăm nghìn cơ sở tôn giáo tại khắp các tỉnh, thành phố trên cả nước. Các cơ sở tôn giáo là nơi tụ họp, sinh hoạt của các tín đồ tôn giáo, bên cạnh vấn đề về tín ngưỡng còn chứa đựng nhiều vấn đề về an ninh, chính trị, trật tự xã hội nhạy cảm. Trong trường hợp xảy ra sự cố cháy nổ, ngoài việc nhanh chóng dập tắt đám cháy, cứu người, cứu tài sản, lực lượng Cảnh sát PCCC&CNCH khi làm nhiệm vụ cần chú ý đến tác phong, cử chỉ, hành động của mình sao cho phù hợp, chuẩn mực trước các tín đồ tôn giáo và nhân dân, tránh trường hợp bị lợi dụng, kích động trước những đối tượng xấu, làm mất hình ảnh người chiến sỹ CAND."
     }
   ],
   "dapAnTuLuan": [
     {
       "ID": "TL001",
-      "cauHoi": "Đồng chí hãy trình bày công tác kiểm soát an toàn và những điểm cần lưu ý khi tổ chức chữa cháy nhà cao tầng, siêu cao tầng?",
+      "cauHoi": "Đồng chí hãy trình bày công tác kiểm soát an toàn cho lực lượng và phương tiện khi tổ chức chữa cháy nhà cao tầng, siêu cao tầng?",
       "tuKhoa": [
-        "đường cầu thang bộ",
+        "đường thang trong nhà",
         "chống khói, khí độc",
         "không bị nghiêng, đổ",
         "lăng công suất nhỏ",
@@ -136,38 +196,50 @@
         "nổ hệ thống khí gas",
         "sụp đổ cấu kiện",
         "lợi dụng cánh cửa",
+        "thông tin và chiếu sáng",
         "dây có độ bền cao",
-        "thay ca kíp",
-        "mảnh kính vỡ",
-        "đặt 2 ba chạc",
-        "cuộn vòi dự phòng",
-        "kéo vòi bằng dây",
-        "vuông góc tường nhà",
-        "thang máy chữa cháy",
-        "bơm truyền tiếp nước"
-      ]
+        "thay ca, kíp chiến đấu",
+        "phương tiện thay thế"
+      ],
+      "goiYDapAn": [
+        "An toàn khi triển khai theo cầu thang và thang chữa cháy (0,4đ): Khi triển khai theo đường thang trong nhà phải chọn đường, lối ít bị lửa khói, nhiệt độ đe dọa hoặc trang bị đầy đủ phương tiện chống khói, khí độc; các loại thang sử dụng phải bảo đảm kỹ thuật an toàn, không bị nghiêng, đổ do lún đất, áp suất đầu lăng, gió đẩy hoặc lửa khói cản trở.",
+        "Bảo vệ lực lượng trước khói và nhiệt độ cao (0,4đ): Xác định biện pháp thoát khói phù hợp cho vùng cháy và vùng lân cận; trang bị đầy đủ dụng cụ chống khói, chống nhiệt độ cao; sử dụng các lăng công suất nhỏ phun mưa để bảo vệ chiến sĩ, hạ nhiệt độ vùng cháy và bảo vệ cấu kiện xây dựng.",
+        "Phòng ngừa nguy cơ khi lên mái, lên tầng và vào tầng hầm (0,5đ): Khi lên mái, các tầng phải đề phòng nổ hệ thống khí gas, sụp đổ cấu kiện, lửa khói tác động bất ngờ, áp suất đầu lăng tăng đột ngột và trượt ngã; khi vào tầng hầm, tầng nhiều khói phải trang bị đủ dụng cụ chống khói nhiệt, di chuyển giữa các phòng phải lợi dụng cánh cửa tránh lửa khói tạt bất ngờ và luôn có sẵn lăng phun nước; tổ chức tốt thông tin và chiếu sáng cả trong lẫn ngoài tầng hầm.",
+        "An toàn khi sử dụng dây (0,3đ): Khi dùng dây đưa chiến sĩ lên tầng hoặc chuyển người bị nạn từ trên cao xuống phải chọn loại dây có độ bền cao và nắm vững kỹ thuật sử dụng để hạn chế tối đa tai nạn bất ngờ.",
+        "Duy trì sức chiến đấu và phương tiện khi chữa cháy kéo dài (0,4đ): Thường xuyên thay ca, kíp chiến đấu; kiểm tra tình trạng hoạt động của phương tiện chữa cháy và phương tiện phục vụ chữa cháy, chuẩn bị tốt phương tiện thay thế khi xảy ra sự cố bất ngờ."
+      ],
+      "nguonChuyenDe": "Chuyên đề 5: Chiến thuật chữa cháy nhà cao tầng, siêu cao tầng",
+      "dongTaiLieu": "L1382-L1398",
+      "nguyenVan": "3.3. Kiểm soát an toàn Để đảm bảo an toàn cho lực lượng và phương tiện được huy động để tham gia chữa cháy ở nhà nhiều tầng và cao tầng, đòi hỏi chỉ huy chữa cháy phải chú ý những vấn đề sau:\n- Khi triển khai lực lượng và phương tiện lên các tầng cao theo đường thang trong nhà, chỉ huy chữa cháy phải xác định đường, lối ít bị lửa khói và nhiệt độ đám cháy đe doạ hoặc phải được trang bị đầy đủ phương tiện, dụng cụ chống khói, khí độc.\n- Các loại thang được sử dụng để triển khai lực lượng, phương tiện lên tầng phải đảm bảo được các yêu cầu về kỹ thuật an toàn. Thang phải được bố trí ở các vị trí thuận lợi, không bị nghiêng, đổ do lún đất, do áp suất đầu lăng, gió đẩy hoặc bị lửa khói cản trở...\n- Để đảm bảo an toàn cho lực lượng đang thực hiện các nhiệm vụ chiến đấu trong khu vực cháy, chỉ huy chữa cháy cần phải xác định các biện pháp thích hợp để thoát khói ra khỏi vùng cháy, các vùng lân cận đang bị khói đe doạ; trang bị đầy đủ các phương tiện, dụng cụ chống khói; chống sự tác động bởi nhiệt độ cao;\nsử dụng những lăng có công suất nhỏ phun mưa để bảo vệ chiến sĩ, hạ nhiệt độ của vùng cháy, bảo vệ các cấu kiện xây dựng …\n- Khi cần thiết phải lên mái, các tầng của ngôi nhà bị cháy, chiến sĩ cầm lăng phải chú ý nguy cơ nổ hệ thống khí gas, sụp đổ cấu kiện xây dựng, lửa, khói, nhiệt độ tác động bất ngờ, áp suất dầu lăng tăng lên đột ngột và trượt ngã, ...\n- Khi phải vào tầng hầm, lên các tầng có nhiều khói, chiến sĩ phải trang bị đầy đủ các dụng cụ chống khói, nhiệt độ, ... Nếu phải di chuyển từ phòng này qua phòng khác, chiến sĩ phải lợi dụng cánh cửa để tránh nguy tác động đột ngột của ngọn lửa, khói và nhiệt độ, đồng thời luôn luôn có sẵn lăng phun nước. Khi triển khai lực lượng và phương tiện vào khu vực tầng hầm để chữa cháy với không gian kín và điều kiện ánh sáng hạn chế, chỉ huy chữa cháy phải tổ chức tốt khâu thông tin và chiếu sáng cả trong lẫn ngoài khu vực cháy.\n- Nếu sử dụng dây để đưa chiến sĩ lên các tầng hoặc chuyển người bị nạn từ trên cao xuống, lực lượng chữa cháy phải chọn loại dây có độ bền cao và phải nắm vững kỹ thuật sử dụng nhằm hạn chế tới mức thấp nhất những tai nạn bất ngờ có thể xảy ra.\n- Nếu thời gian chữa cháy kéo dài hoặc đám cháy phát triển phức tạp, để cho lực lượng chữa cháy hoạt động liên tục, có hiệu quả, chỉ huy chữa cháy phải thường xuyên thay ca, kíp chiến đấu, kiểm tra tình trạng hoạt động của các loại phương tiện chữa cháy và phương tiện phục vụ chữa cháy, chuẩn bị tốt phương tiện để thay thế khi xảy ra sự cố bất ngờ."
     },
     {
       "ID": "TL002",
-      "cauHoi": "Đồng chí hãy trình bày cách tổ chức chữa cháy nhà liên kế trong ngõ hẹp, trong điều kiện thiếu nước và các biện pháp kiểm soát an toàn cho cán bộ chiến sĩ?",
+      "cauHoi": "Đồng chí hãy trình bày cách tổ chức chữa cháy nhà liên kế trong ngõ hẹp và trong điều kiện thiếu nước?",
       "tuKhoa": [
         "xe trạm bơm",
-        "đỗ ở mặt đường chính",
+        "đỗ ở mặt đường",
+        "máy bơm bố trí dọc ngõ",
         "về một phía ngõ",
+        "truyền, tiếp nước",
         "nhân dân tiếp nước",
         "lưới bảo vệ miệng két",
         "xe xi téc chở nước",
         "phun nước liên tục",
-        "lăng đa tác dụng",
-        "hút trực tiếp từ trụ nước",
-        "cúi thấp người",
-        "tối thiểu 02 mũi lăng",
-        "mũi lăng bảo vệ",
-        "đứng nép về một bên",
-        "lợi dụng cánh cửa",
-        "mặt nạ phòng độc cách ly",
-        "canh gác khu vực phá dỡ"
-      ]
+        "ưu tiên CNCH",
+        "lăng điều chỉnh lưu lượng",
+        "lăng đường kính nhỏ có khóa đóng mở",
+        "lăng hương sen",
+        "hút trực tiếp từ trụ nước"
+      ],
+      "goiYDapAn": [
+        "Tổ chức chữa cháy nhà liên kế trong ngõ hẹp (0,75đ): Khi xe chữa cháy không tiếp cận được phải huy động xe trạm bơm đưa nước vào sâu trong ngõ hoặc triển khai máy bơm dọc theo ngõ tại các vị trí thuận lợi, xe chữa cháy đỗ ở mặt đường/phố chính làm nhiệm vụ cấp nước; xác định số phương tiện và thứ tự di chuyển phù hợp chiều dài ngõ để không cản trở nhau; triển khai đường vòi toàn tuyến về một phía ngõ.",
+        "Huy động nguồn nước và tổ chức tiếp nước khi thiếu nước (0,5đ): Tổ chức truyền, tiếp nước chữa cháy; huy động ngay nhân dân tận dụng nguồn nước sẵn có dùng thùng, xô, chậu đổ vào két nước xe chữa cháy qua lưới bảo vệ trên miệng két để tránh đất, đá, rác, củi khô làm hỏng máy bơm; huy động xe xi téc, xe chở nước tưới đường, tưới cây... tiếp nước.",
+        "Tính toán bảo đảm phun liên tục và lựa chọn lăng phun (0,45đ): Tính toán số xe, số lăng trực tiếp phun phù hợp với số xe chở nước để phun nước liên tục không gián đoạn; khi dập cháy gặp khó khăn phải ưu tiên CNCH, dùng lăng bảo vệ CBCS cứu người; ưu tiên sử dụng lăng hiện đại có chức năng điều chỉnh lưu lượng, cách thức phun hoặc lăng đường kính nhỏ có khóa đóng mở hoặc lăng hương sen.",
+        "Xử lý trụ nước áp suất yếu (0,3đ): Yêu cầu đơn vị cấp nước tăng áp suất trụ nước thành phố, thị xã; nếu áp suất đường ống quá nhỏ có thể lắp đường vòi từ máy bơm xe chữa cháy vào các họng nước của trụ để hút trực tiếp lên tiếp tục chữa cháy."
+      ],
+      "nguonChuyenDe": "Chuyên đề 9: Chiến thuật chữa cháy nhà liên kế",
+      "dongTaiLieu": "L2450-L2478",
+      "nguyenVan": "* Tổ chức chữa cháy nhà liên kế trong ngõ hẹp\n- Trong trường hợp xảy cháy tại ngôi nhà liên kế nằm sâu trong ngõ hẹp, xe chữa cháy không thể tiếp cận nhà xảy cháy, cần phải huy động xe trạm bơm để đưa nước vào sâu trong ngõ hoặc huy động CBCS triển khai đội hình chữa cháy sử dụng máy bơm, xe chữa cháy sẽ đỗ ở mặt đường hoặc phố chính và thực hiện chức năng cấp nước cho các máy bơm chữa cháy được bố trí dọc theo ngõ tại các vị trí thuận lợi.\n- Tùy theo chiều dài cụ thể của ngõ, chỉ huy chữa cháy xác định số phương tiện cần để triên khai, thứ tự di chuyển để các phương tiện không cản trở lẫn nhau hoặc không cản trở đến các hoạt động chữa cháy, CNCH.\n- Đường vòi trên toàn tuyến phải triển khai về một phía ngõ để không cản trở đến các hoạt động chiến đấu khác.\n* Tổ chức chữa cháy nhà liên kế trong điều kiện thiếu nước\n- Trường hợp đám cháy xảy ra ở khu vực thiếu nước, chỉ huy chữa cháy phải huy động lực lượng, phương tiện và tổ chức truyền, tiếp nước chữa cháy.\n- Tổ chức ngay việc nhân dân tiếp nước cho xe, tận dụng mọi nguồn nước sẵn có của nhân dân, đồng thời cho đi tìm thêm nguồn nước. Hướng dẫn cụ thể cho họ sử dụng các dụng cụ thô sơ như: thùng, xô, chậu... lấy nước ở bể nước ăn, thùng phuy, múc dưới bể ngầm...đổ vào két nước xe chữa cháy qua lưới bảo vệ trên miệng két nước đề phòng đất, đá, rác, củi khô đổ vào két làm hư hỏng máy bơm trên xe.\n- Sử dụng các loại xe xi téc hoặc có thể huy động những loại xe có két nước để chở nước như: xe chở nước tưới đường, tưới cây,  xe chở xăng dầu, xe két nước các loại..., chở nước từ nguồn nước đến tiếp cho xe chữa cháy.\n- Phải tính toán số xe, số lăng trực tiếp phun nước vào đám cháy cho phù hợp với số lượng xe chở nước để đảm bảo việc phun nước phải được liên tục không bị gián đoạn.\n- Bên cạnh đó, khi việc dập tắt đám cháy gặp nhiều khó khăn thì phải ưu tiên thực hiện công tác CNCH. Sử dụng các lăng phun bảo vệ cho CBCS triển khai các đội hình tiếp cận và cứu người bị nạn trong khu vực nguy hiểm.  Ưu tiên sử dụng các lăng phun hiện đại có chức năng điều chỉnh lưu lượng, cách thức phun cho phù hợp với các tình huống khác nhau hoặc các lăng có đường kính nhỏ có khóa đóng mở hoặc lăng hương sen.\n- Nếu áp suất của trụ nước chữa cháy của thành phố, thị xã quá yếu phải yêu cầu đơn vị cấp nước tăng áp suất. Trường hợp áp suất trong đường ống dẫn nước quá nhỏ  mà có các trụ nước chữa cháy, thì có thể lắp đường vòi họng đẩy của máy bơm xe chữa cháy vào các họng nước và hút trực tiếp từ họng nước của trụ nước lên để tiếp tục chữa cháy."
     }
   ]
 }

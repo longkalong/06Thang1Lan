@@ -7,217 +7,215 @@
   "tracNghiem": [
     {
       "ID": "CTCCXD001",
-      "cauHoi": "Khi thực hiện các biện pháp bảo đảm an toàn trong quá trình chữa cháy cửa hàng kinh doanh xăng, dầu, cán bộ chiến sĩ ở khu vực có nguy cơ nổ xitéc và các bình chứa khí đốt hóa lỏng phải đặc biệt chú ý điều gì?",
+      "cauHoi": "Khi thực hiện các biện pháp bảo đảm an toàn trong quá trình chữa cháy cửa hàng kinh doanh xăng, dầu, cán bộ chiến sĩ ở khu vực có nguy cơ nổ xi téc và các bình chứa khí hóa lỏng phải đặc biệt chú ý điều gì?",
       "luaChon": [
-        "A. Chú ý mở toàn bộ các nắp hố ga thoát nước ngầm để hơi xăng dầu tích tụ sâu xuống bên dưới nền nhà",
-        "B. Chú ý đứng tập trung sát ngay phía dưới mái che cột bơm để tránh bị ướt quần áo khi phun nước làm mát",
-        "C. Chú ý đề phòng sụp đổ cấu kiện xây dựng do nổ xitéc, bình chứa khí hóa lỏng và trang bị quần áo cách nhiệt, chống cháy",
-        "D. Chú ý tháo bỏ găng tay, ủng chống cháy để dễ dàng di chuyển nhanh qua các vũng xăng dầu đang chảy loang"
+        "A. Bố trí đội hình chiến đấu tập trung dưới mái che cột bơm để tránh tác động trực tiếp của bức xạ nhiệt từ phía đường giao thông",
+        "B. Ưu tiên sử dụng lăng phun tia nước đặc áp lực cao làm mát cục bộ từng cột bơm trước khi phối hợp phân luồng giao thông bên ngoài",
+        "C. Đề phòng nguy cơ sụp đổ cấu kiện xây dựng do nổ xi téc, bình chứa khí hóa lỏng và trang bị đầy đủ quần áo cách nhiệt, chống cháy",
+        "D. Tạm thời không sử dụng quần áo amiăng nặng nề ở tuyến tiếp cận gần để bảo đảm khả năng di chuyển cơ động khi xảy ra sự cố nổ"
       ]
     },
     {
       "ID": "CTCCGO002",
-      "cauHoi": "Trong công tác tổ chức hoạt động sau khi đám cháy tại cơ sở gia công, chế biến gỗ được dập tắt hoàn toàn, chỉ huy chữa cháy phải phân công lực lượng ở lại và thứ tự thu hồi phương tiện như thế nào?",
+      "cauHoi": "Trong công tác tổ chức các hoạt động sau khi đám cháy tại cơ sở gia công, chế biến gỗ được dập tắt hoàn toàn, chỉ huy chữa cháy phải phân công lực lượng ở lại và quyết định thứ tự thu hồi phương tiện như thế nào?",
       "luaChon": [
-        "A. Phân công một tổ chiến đấu thuộc đơn vị quản lý địa bàn ở lại đề phòng cháy bùng phát lại, các đơn vị ở xa chi viện thu hồi trước",
-        "B. Cho toàn bộ các đơn vị quản lý địa bàn rút về trước ngay lập tức và giữ các đơn vị ở xa ở lại dọn dẹp kho bãi",
-        "C. Thu hồi đồng loạt tất cả các xe chữa cháy cùng lúc mà không cần kiểm tra quân số hay cử người bảo vệ hiện trường",
-        "D. Để nguyên toàn bộ các đường vòi chữa cháy đang có áp lực cao tại hiện trường và giao cho công nhân tự thu hồi"
+        "A. Phân công một tổ chiến đấu thuộc đơn vị trực tiếp quản lý địa bàn ở lại đề phòng cháy bùng phát; các đơn vị ở xa được huy động chi viện thu hồi trước",
+        "B. Cho đơn vị trực tiếp quản lý địa bàn thu hồi phương tiện về trước trực sẵn sàng chiến đấu và giao đơn vị chi viện ở lại hiện trường",
+        "C. Thu hồi đồng thời toàn bộ lực lượng, phương tiện chuyên dùng của các đơn vị ngay khi kiểm tra không còn ngọn lửa trần trên bề mặt",
+        "D. Bàn giao toàn bộ đường vòi và máy bơm khiêng tay tại chỗ cho đội PCCC cơ sở tự vận hành làm mát đến khi kết thúc khám nghiệm"
       ]
     },
     {
       "ID": "CTCCGO003",
-      "cauHoi": "Khi thực hiện công tác bảo đảm an toàn trong quá trình phá dỡ cấu kiện xây dựng tại đám cháy cơ sở chế biến gỗ hoặc nhà liên kế, trường hợp cần thả cấu kiện từ trên cao xuống thì phải xử lý thế nào?",
+      "cauHoi": "Khi thực hiện công tác bảo đảm an toàn trong quá trình phá dỡ cấu kiện xây dựng tại đám cháy cơ sở chế biến gỗ hoặc nhà liên kế, trường hợp cần thả cấu kiện từ trên cao xuống thì phải xử lý như thế nào?",
       "luaChon": [
-        "A. Cứ đẩy tự do cấu kiện rơi xuống bất kỳ vị trí nào dưới chân tường mà không cần thông báo cho lực lượng bên dưới",
-        "B. Chất đống các vật liệu vừa phá dỡ ngay trên lối đi chính của lực lượng chữa cháy để làm rào chắn ngăn người qua lại",
-        "C. Phá dỡ trực tiếp vào các cột trụ chịu lực chính của ngôi nhà để toàn bộ phần mái sập xuống cùng một lúc cho nhanh",
+        "A. Tạm dừng toàn bộ các mũi lăng phun nước trên hướng tấn công chính để lực lượng phá dỡ đẩy cấu kiện rơi tự do xuống chân tường ngoài",
+        "B. Tập kết tạm các cấu kiện vừa thả xuống ngay sát lối ra vào chính để sau khi dập tắt đám cháy mới tổ chức vận chuyển ra ngoài khu vực",
+        "C. Phá dỡ trực tiếp một phần kết cấu chịu lực phía dưới để khối cấu kiện sập xuống cùng lúc theo chiều thẳng đứng trong phạm vi chân tường",
         "D. Bố trí người quan sát, bảo vệ ở phía dưới và hô to để mọi người biết tránh xa khu vực nguy hiểm trước khi thả xuống"
       ]
     },
     {
       "ID": "CTCCOT004",
-      "cauHoi": "Khi triển khai đường vòi chữa cháy đối với đám cháy xe ô tô trên đường giao thông, việc đặt đường vòi chính và bảo vệ đường vòi cắt ngang qua đường được thực hiện như thế nào để bảo đảm an toàn?",
+      "cauHoi": "Khi triển khai đường vòi chữa cháy đối với đám cháy xe ô tô trên đường giao thông, việc bố trí đường vòi chính và bảo vệ đường vòi cắt ngang qua đường được thực hiện như thế nào để bảo đảm an toàn?",
       "luaChon": [
-        "A. Đặt tất cả các đường vòi nằm ngoằn ngoèo giữa lòng đường và cho phép các phương tiện giao thông chạy đè trực tiếp qua vòi",
-        "B. Đặt đường vòi chính dọc theo đường, nếu buộc phải cắt ngang qua đường thì phải có giải pháp chèn để tránh xe đè lên làm vỡ vòi",
-        "C. Treo toàn bộ đường vòi chữa cháy lên dây điện cao thế dọc theo tuyến đường để tránh va chạm với phương tiện giao thông",
-        "D. Tuyệt đối không triển khai đường vòi chữa cháy trên mặt đường mà chỉ dùng xô xách nước từ xe chữa cháy đi dập lửa"
+        "A. Triển khai các tuyến đường vòi chính chạy chéo qua lòng đường theo khoảng cách ngắn nhất và chỉ đặt biển cảnh báo cầm tay ở hai đầu tuyến",
+        "B. Triển khai các tuyến đường vòi chính dọc theo đường; nếu phải cắt ngang đường thì có giải pháp chèn tránh xe chạy qua đè làm vỡ vòi",
+        "C. Đặt đường vòi chính ngay giữa dải phân cách lòng đường rồi hạ thấp áp suất máy bơm mỗi khi có xe cứu hộ hoặc xe tiếp nước đi qua vị trí vòi",
+        "D. Chỉ triển khai đội hình chữa cháy từ bình bọt và lăng giá đặt cố định trên nóc xe chữa cháy để tránh phải kéo đường vòi dọc theo lòng đường"
       ]
     },
     {
       "ID": "CTCCOT005",
-      "cauHoi": "Sau khi đám cháy xe ô tô xi téc chở xăng dầu đã được khống chế và đang trong giai đoạn phun nước làm mát để làm nguội hoàn toàn xitéc, lực lượng chữa cháy phải duy trì biện pháp an toàn nào đề phòng cháy lại?",
+      "cauHoi": "Sau khi đám cháy xe ô tô xi téc chở xăng dầu đã được khống chế và đang trong giai đoạn phun nước làm mát để làm nguội hoàn toàn xi téc, lực lượng chữa cháy phải luôn duy trì biện pháp an toàn nào đề phòng cháy lại?",
       "luaChon": [
-        "A. Luôn triển khai sẵn một lăng phun bọt độ nở trung bình để kịp thời dập tắt và ngăn chặn hiện tượng xăng dầu cháy trở lại",
-        "B. Thu hồi toàn bộ các lăng phun bọt cất lên xe và mở toang nắp đỉnh xitéc để hơi xăng dầu thoát tự do ra ngoài không khí",
-        "C. Dùng tia nước đặc áp lực cao phun vuông góc trực tiếp vào thành thiết bị chứa và phun thẳng qua miệng nắp vào trong xitéc",
-        "D. Cho cán bộ chiến sĩ leo lên đứng trên đỉnh xitéc đang nóng để dùng que sắt kiểm tra mức xăng dầu còn lại bên trong"
+        "A. Luôn triển khai sẵn sàng một lăng phun bọt bội số nở trung bình để kịp thời dập tắt ngọn lửa cháy trở lại trên mặt đất",
+        "B. Thu hồi sớm các lăng phun bọt để vệ sinh ống dẫn, đồng thời tăng cường lăng A phun tia nước đặc trực tiếp lên bề mặt sàn có xăng dầu",
+        "C. Mở dần các nắp đỉnh xi téc kết hợp phun tia nước phân tán vào bên trong khoang chứa để hạ nhanh nhiệt độ hơi xăng dầu tích tụ",
+        "D. Duy trì duy nhất một tổ chiến đấu mang bình bột chữa cháy xách tay túc trực cạnh gầm xe và tạm ngừng phun nước làm mát thành xi téc"
       ]
     },
     {
       "ID": "CTCCKB006",
-      "cauHoi": "Trong quá trình kiểm soát an toàn khi chữa cháy kho, bể chứa xăng dầu, việc bố trí vị trí đỗ xe thang và cố định lăng phun bọt trên đầu thang phải tuân thủ yêu cầu kỹ thuật nào?",
+      "cauHoi": "Trong công tác kiểm soát an toàn khi chữa cháy kho, bể chứa xăng dầu, việc bố trí vị trí đỗ xe thang và cố định lăng phun bọt trên đầu thang phải tuân thủ yêu cầu kỹ thuật nào?",
       "luaChon": [
-        "A. Xe thang phải đỗ ngay sát chân bể chứa bên trong lòng đê bao và để lăng phun bọt tự do không cần buộc cố định",
-        "B. Xe thang phải đỗ ở phía cuối chiều gió nơi có nhiều khói nhiệt và cử chiến sĩ đứng cầm tay giữ lăng trên đỉnh thang",
-        "C. Xe thang phải đỗ ở nơi có nền bê tông ngoài lòng đê bao và lăng phun bọt phải được ga rô chắc chắn trên đầu thang",
-        "D. Xe thang phải đỗ nghiêng trên thân đê bao bằng đất cát và nối trực tiếp ống dẫn bọt vào hệ thống van thở của bể"
+        "A. Xe thang đỗ ở cuối chiều gió sát chân đê bao bằng đất nén và bố trí chiến sĩ đứng trực tiếp điều chỉnh tay cầm lăng trên đầu thang",
+        "B. Xe thang đỗ bên trong lòng đê bao tại vị trí không có xăng dầu chảy loang để rút ngắn tầm vươn cần thang khi phun bọt vào miệng bể",
+        "C. Xe thang phải đỗ ở nơi có nền bê tông, ngoài lòng đê bao và lăng phun bọt phải được buộc cố định (ga rô) chắc chắn trên đầu thang, không cho phép dịch chuyển",
+        "D. Xe thang đỗ ngang chiều gió trên đường công vụ bằng đất cát và lắp khớp xoay tự do cho lăng phun bọt dễ đảo hướng khi có gió to"
       ]
     },
     {
       "ID": "CTCCKB007",
-      "cauHoi": "Khi đang tổ chức chữa cháy bể chứa dầu mỏ hoặc ma dút, nếu phát hiện các dấu hiệu như tiếng ồn sôi réo tăng lên, thành bể rung mạnh, khói trắng tăng và ngọn lửa sáng rực màu cam thì chỉ huy phải xử lý thế nào?",
+      "cauHoi": "Khi đang tổ chức chữa cháy bể chứa dầu mỏ hoặc ma dút, nếu phát hiện các dấu hiệu như tiếng ồn sôi réo tăng lên, thành bể rung mạnh, lượng khói trắng tăng và ngọn lửa sáng rực màu cam thì chỉ huy phải xử lý như thế nào?",
       "luaChon": [
-        "A. Điều động thêm toàn bộ cán bộ chiến sĩ tiến sát vào chân bể chứa để phun tia nước đặc trực tiếp vào thành bể đang rung",
-        "B. Nhanh chóng thu hồi phương tiện và rút toàn bộ lực lượng ra vị trí an toàn vì đó là dấu hiệu dầu sắp sôi trào và bắn tung ra ngoài",
-        "C. Giữ nguyên đội hình chiến đấu bên trong lòng đê bao và cho mở các van xả đáy bể để xả dầu đang sôi ra xung quanh",
-        "D. Cử tổ trinh sát trèo theo cầu thang sắt lên đỉnh mái bể chứa để quan sát trực tiếp mức độ sôi của lớp dầu bên trong"
+        "A. Tăng cường ngay số lượng lăng phun bọt độ nở trung bình bắn thẳng vào tâm bề mặt chất lỏng để đè nén lớp hơi nước đang hình thành dưới đáy bể",
+        "B. Ra lệnh nhanh chóng thu hồi phương tiện và rút lực lượng ra vị trí an toàn cách bể cháy 70–100 m vì sắp xảy ra hiện tượng sôi trào, bắn tung",
+        "C. Duy trì nguyên đội hình chiến đấu bên trong đê bao, đồng thời mở van xả đáy của bể chứa để hạ nhanh mức chất lỏng xuống dưới ngưỡng sôi trào",
+        "D. Điều động thêm các tổ chiến đấu tiến sát chân thành bể phun tia nước đặc cường độ lớn nhằm hạ nhiệt đột ngột lớp dầu nặng đang nung nóng"
       ]
     },
     {
       "ID": "CTCCNCT008",
-      "cauHoi": "Khi kiến thiết đường vòi chính từ trên xuống dưới để chữa cháy nhà cao tầng, siêu cao tầng, việc bố trí các ba chạc trên đường vòi được thực hiện như thế nào để bảo đảm an toàn và chủ động?",
+      "cauHoi": "Khi triển khai (kiến thiết) đường vòi chính từ trên xuống dưới để chữa cháy nhà cao tầng, siêu cao tầng, việc bố trí các ba chạc trên đường vòi được thực hiện như thế nào?",
       "luaChon": [
-        "A. Chỉ đặt một ba chạc duy nhất ở trên tầng mái của tòa nhà và khóa chặt toàn bộ các đầu nối không cho xả nước",
-        "B. Đặt các ba chạc nằm rải rác bên trong tất cả các buồng thang máy thông thường để tiện kéo vòi vào phòng cháy",
-        "C. Không sử dụng ba chạc mà nối liền một đường vòi duy nhất từ máy bơm xe chữa cháy thẳng tới đầu lăng phun trên tầng cao",
-        "D. Đặt hai ba chạc gồm một chiếc ở dưới mặt đất cạnh nhà và một chiếc trên chiếu nghỉ tầng thấp hơn tầng bị cháy có đầu nối tự do xả nước"
+        "A. Chỉ đặt một ba chạc duy nhất tại chiếu nghỉ của chính tầng đang bị cháy và khóa kín toàn bộ các đầu nối dự phòng để giữ ổn định cột áp",
+        "B. Đặt ba chạc nối tiếp cách đều nhau sau mỗi năm tầng dọc theo buồng thang bộ rồi kéo trực tiếp đường vòi chính lên tầng mái tòa nhà",
+        "C. Không bố trí ba chạc trên đường vòi chính mà nối thẳng từng đoạn vòi từ họng đẩy máy bơm xe chữa cháy tới vị trí đầu lăng trên tầng cháy",
+        "D. Đặt hai ba chạc gồm một chiếc trên mặt đất cạnh nhà và một chiếc trên chiếu nghỉ tầng thấp hơn tầng bị cháy, để tự do một đầu nối dễ xả nước trước khi thu dọn"
       ]
     },
     {
       "ID": "CTCCNCT009",
-      "cauHoi": "Sau khi đám cháy tại khu vực tầng hầm của nhà cao tầng, siêu cao tầng đã được dập tắt, chỉ huy chữa cháy phải thực hiện biện pháp bắt buộc nào tại khu vực tầng hầm?",
+      "cauHoi": "Sau khi đám cháy tại khu vực tầng hầm của nhà nhiều tầng, cao tầng đã được dập tắt, chỉ huy chữa cháy phải thực hiện biện pháp bắt buộc nào tại khu vực tầng hầm trước khi thu hồi toàn bộ lực lượng?",
       "luaChon": [
-        "A. Đóng kín ngay tất cả các cửa tầng hầm và bơm xả khí gas vào bên trong để kiểm tra độ kín của kết cấu hầm",
-        "B. Cho phép người dân lập tức xuống tầng hầm nổ máy di chuyển toàn bộ các xe ô tô, xe máy ra ngoài ngay lập tức",
-        "C. Bố trí một tổ chữa cháy ở lại tiếp tục phun nước làm mát và ngăn chặn khả năng đám cháy bùng phát trở lại",
-        "D. Bật lại toàn bộ hệ thống điện chiếu sáng và điện động lực bị chập cháy dưới tầng hầm trước khi thu hồi phương tiện"
+        "A. Tắt toàn bộ hệ thống quạt hút khói di động và đóng kín các cửa ngăn cháy tầng hầm để giữ nguyên hiện trường phục vụ công tác khám nghiệm",
+        "B. Bố trí một tổ chiến đấu ở lại thực hiện phun nước làm mát và ngăn chặn khả năng đám cháy bùng phát trở lại",
+        "C. Cho phép chủ phương tiện phối hợp bảo vệ tòa nhà di chuyển ngay các xe không bị cháy ra khỏi tầng hầm trước khi tiến hành làm mát cấu kiện",
+        "D. Thu hồi toàn bộ lực lượng, phương tiện chuyên nghiệp về đơn vị ngay sau khi dập tắt ngọn lửa và giao lực lượng PCCC cơ sở tự theo dõi tầng hầm"
       ]
     },
     {
       "ID": "CNCHBT010",
-      "cauHoi": "Trong công tác bảo đảm an toàn khi cứu nạn, cứu hộ đuối nước tại bãi tắm khu du lịch cũng như tại sông, suối, hồ, ao, khi triển khai lực lượng làm việc dưới mặt nước thì phải thực hiện quy định liên lạc nào?",
+      "cauHoi": "Trong công tác bảo đảm an toàn khi cứu nạn, cứu hộ tai nạn đuối nước tại bãi tắm khu du lịch cũng như tại sông, suối, hồ, ao, khi triển khai lực lượng làm việc dưới mặt nước phải thực hiện quy định liên lạc nào?",
       "luaChon": [
-        "A. Phải quy định tín hiệu dây giữa lực lượng ở trên bờ, trên phương tiện với lực lượng đang làm việc ở dưới mặt nước",
-        "B. Cho cán bộ chiến sĩ lặn hoàn toàn tự do dưới đáy nước sâu mà không cần buộc dây bảo hiểm hay dây tín hiệu liên lạc",
-        "C. Chỉ sử dụng loa phóng thanh cầm tay đứng trên bờ hô to xuống mặt nước để chỉ huy chiến sĩ đang lặn ở dưới đáy sâu",
-        "D. Yêu cầu chiến sĩ lặn tháo bỏ thiết bị hỗ trợ thở mỗi khi cần bơi lên mặt nước để báo cáo tình hình cho chỉ huy"
+        "A. Chỉ sử dụng tín hiệu còi và cờ hiệu từ trên phương tiện thủy để điều hành chiến sĩ đang lặn tìm kiếm dưới đáy khu vực nước sâu",
+        "B. Bố trí chiến sĩ lặn hoạt động độc lập không buộc dây bảo hiểm để tránh vướng mắc vào đá ngầm, cành cây hoặc cấu kiện phương tiện thủy bị chìm",
+        "C. Quy định thời gian ngoi lên mặt nước cố định sau mỗi 15 phút để báo cáo trực tiếp bằng lời nói thay cho việc sử dụng dây tín hiệu liên lạc",
+        "D. Phải quy định tín hiệu dây giữa lực lượng ở trên với lực lượng đang làm việc ở dưới mặt nước"
       ]
     },
     {
       "ID": "CNCHDN011",
-      "cauHoi": "Khi tổ chức cứu nạn, cứu hộ đuối nước tại bãi tắm hoặc sông, suối, hồ, ao trong trường hợp có nhiều người bị nạn cùng lúc dưới nước, lực lượng CNCH phải thực hiện thứ tự ưu tiên như thế nào?",
+      "cauHoi": "Trong chiến thuật cứu nạn, cứu hộ người bị đuối nước tại sông, suối, hồ, ao, phương pháp tiếp cận người bị nạn gián tiếp được thực hiện bằng biện pháp nào đối với nạn nhân còn tỉnh và nạn nhân bị chìm dưới nước sâu, có dòng chảy?",
       "luaChon": [
-        "A. Ưu tiên bơi ra cứu những người đang tỉnh táo và biết bơi ở gần bờ trước, sau đó mới tìm cách tiếp cận người đang chìm",
-        "B. Chờ cho tất cả những người bị nạn tự bám vào nhau thành một cụm lớn rồi mới triển khai một lượt phương tiện ra cứu",
-        "C. Chỉ tập trung trục vớt tài sản và phương tiện thủy bị trôi dạt trước rồi mới quay lại tổ chức cứu người bị nạn sau",
-        "D. Ưu tiên cứu người bị nguy hiểm trước, đồng thời hướng dẫn những người còn tỉnh táo và biết bơi tự bơi vào bờ an toàn"
+        "A. Quăng phao tròn, áo phao, dây cho nạn nhân còn tỉnh bám kéo vào nơi an toàn; hoặc triển khai lưới, hệ móc câu tìm kiếm nạn nhân bị chìm dưới nước sâu",
+        "B. Sử dụng ca nô, xuồng máy chạy sát trực tiếp vị trí nạn nhân còn tỉnh để kéo lên mạn xuồng và cử chiến sĩ lặn mò tìm bằng tay đối với nạn nhân bị chìm",
+        "C. Huy động toàn bộ chiến sĩ bơi trực tiếp ra dìu từng nạn nhân vào bờ đối với trường hợp còn tỉnh và chờ thủy triều rút mới tổ chức rà tìm nạn nhân bị chìm",
+        "D. Dùng dây cứu nạn giăng cố định ngang hai bên bờ sông để nạn nhân tự bám vào di chuyển về phía bãi bồi mà không triển khai phương tiện tìm kiếm dưới đáy"
       ]
     },
     {
       "ID": "CTCCCR012",
-      "cauHoi": "Trong công tác kiểm soát an toàn và bảo đảm hậu cần, y tế khi tổ chức chữa cháy rừng, nếu có người tham gia chữa cháy bị thương nặng hoặc tử vong thì ngoài việc sơ cấp cứu cần phải thực hiện thủ tục gì?",
+      "cauHoi": "Trong công tác kiểm soát an toàn và bảo đảm hậu cần, y tế khi tổ chức chữa cháy rừng, trường hợp có người tham gia chữa cháy bị thương nặng hoặc tử vong thì ngoài việc sơ cứu, đưa đi cấp cứu còn phải thực hiện thủ tục gì?",
       "luaChon": [
-        "A. Giấu kín thông tin không báo cáo cho Ban chỉ huy và tự ý di chuyển người bị nạn về gia đình mà không ghi nhận hiện trường",
-        "B. Phải tiến hành lập biên bản xác nhận sự việc để làm cơ sở giải quyết các chế độ, chính sách theo quy định",
-        "C. Tạm dừng ngay toàn bộ hoạt động chữa cháy rừng của tất cả các đơn vị để tổ chức họp kiểm điểm ngay tại đám cháy",
-        "D. Giao toàn bộ việc xử lý cho người dân địa phương tự giải quyết mà không cần sự can thiệp của lực lượng y tế"
+        "A. Chỉ ghi nhận sơ bộ vào sổ trực ban thông tin của đơn vị sau khi kết thúc hoàn toàn chiến dịch chữa cháy rừng và rút toàn bộ lực lượng về địa phương",
+        "B. Bàn giao hoàn toàn việc xác nhận thương tích cho cơ sở y tế tiếp nhận cấp cứu mà không lập biên bản ghi nhận tại hiện trường đám cháy rừng",
+        "C. Phải tiến hành lập biên bản xác nhận để có cơ sở giải quyết các chế độ, chính sách theo quy định",
+        "D. Yêu cầu chủ rừng trực tiếp chịu trách nhiệm thống kê danh sách người bị thương và báo cáo bổ sung trong đợt tổng kết công tác phòng chống cháy rừng cuối năm"
       ]
     },
     {
       "ID": "CTCCNLK013",
-      "cauHoi": "Khi kiểm soát an toàn trong quá trình chữa cháy nhà liên kế cũng như cơ sở tôn giáo, để tiếp cận căn phòng hoặc vị trí xảy cháy bảo đảm an toàn thì nhất thiết phải triển khai tối thiểu mấy mũi lăng?",
+      "cauHoi": "Trong công tác kiểm soát an toàn khi tổ chức chữa cháy nhà liên kế cũng như cơ sở tôn giáo, để tiếp cận căn phòng hoặc vị trí xảy cháy bảo đảm an toàn thì nhất thiết phải triển khai tối thiểu mấy mũi lăng?",
       "luaChon": [
-        "A. Chỉ cần triển khai duy nhất một mũi lăng công suất nhỏ đi sâu vào trong phòng cháy mà không cần mũi lăng hỗ trợ",
-        "B. Triển khai một chiến sĩ cầm bình chữa cháy xách tay đi một mình vào phòng kín mà không cần triển khai đường vòi nước",
-        "C. Nhất thiết phải triển khai tối thiểu hai mũi lăng, trong đó có một mũi lăng chính và một mũi lăng làm nhiệm vụ bảo vệ",
-        "D. Phải đặt cố định tất cả các lăng chữa cháy ở ngoài đường cái cách xa ngôi nhà bị cháy chứ không tiếp cận cửa phòng"
+        "A. Tối thiểu 01 mũi lăng đa tác dụng có lưu lượng lớn kết hợp một chiến sĩ mang bình bột chữa cháy xách tay đi kèm hỗ trợ phía sau",
+        "B. Tối thiểu 03 mũi lăng phun tia nước đặc đặt đồng loạt ngay tại cửa chính để tạo bức màn nước áp suất cao trước khi tiến vào phòng cháy",
+        "C. Tối thiểu 02 mũi lăng gồm 01 mũi lăng bọt độ nở trung bình đi đầu dập lửa và 01 mũi lăng giá bố trí cố định ở bên ngoài mặt đường",
+        "D. Tối thiểu 02 mũi lăng, gồm 01 mũi lăng chính và 01 mũi lăng bảo vệ"
       ]
     },
     {
       "ID": "CTCCNLK014",
-      "cauHoi": "Trong quá trình chiến đấu trên các tầng gác có nhiều khói của đám cháy nhà liên kế, cán bộ chiến sĩ phải di chuyển như thế nào để bảo đảm an toàn trước nguy cơ sụp đổ cấu kiện?",
+      "cauHoi": "Trong quá trình chiến đấu trên các tầng gác có nhiều khói của đám cháy nhà liên kế, cán bộ chiến sĩ phải di chuyển như thế nào để bảo đảm an toàn trước tác động của khói và nguy cơ sụp đổ cấu kiện?",
       "luaChon": [
-        "A. Không được đi lại vội vàng mà phải hết sức thận trọng, luôn cúi thấp người hoặc bò để hạn chế khói và tránh sụp đổ trần, mái",
-        "B. Phải đứng thẳng người và chạy thật nhanh qua chính giữa các nhịp dầm gỗ đang bốc cháy mạnh để vượt qua vùng khói",
-        "C. Tháo bỏ mặt nạ phòng độc cách ly và nhảy mạnh trên sàn gác gỗ để kiểm tra độ bền chịu lực của kết cấu công trình",
-        "D. Đứng tập trung nhiều chiến sĩ tại một điểm ngay dưới các ô cửa kính lớn và phần mái ngói đang bị biến dạng nhiệt"
+        "A. Di chuyển nhanh ở tư thế đứng thẳng men theo chính giữa nhịp sàn gác để sớm vượt qua vùng khói đặc và nhanh chóng tiếp cận gốc lửa",
+        "B. Không đi lại vội vàng mà phải hết sức thận trọng, cúi thấp người hoặc bò để hạn chế khói và tránh sụp đổ trần, mái, vì kèo bằng gỗ",
+        "C. Tập trung cả tiểu đội tiến cùng một lúc theo hàng ngang trên sàn gác gỗ để giữ khoảng cách liên lạc gần và hỗ trợ nhau kéo đường vòi chính",
+        "D. Mở đồng loạt tất cả các cửa phòng trên tầng gác trong lúc đứng trực diện trước cánh cửa để tạo luồng gió mạnh đẩy khói thoát nhanh ra ngoài"
       ]
     },
     {
       "ID": "CNCHTC015",
-      "cauHoi": "Trong các biện pháp bảo đảm an toàn khi tổ chức cứu nạn, cứu hộ sự cố cháy hoặc tai nạn trên nhà cao tầng, nguyên tắc làm việc khi tìm kiếm cứu người và khi tiếp cận lên tầng mái được quy định thế nào?",
+      "cauHoi": "Trong tổ chức cứu nạn, cứu hộ người có ý định tự tử trên cao bằng biện pháp giải cứu chớp nhoáng, khi các quy trình an toàn (đệm hơi, lưới cứu hộ hoặc dây thả xuống) đã sẵn sàng thì lực lượng tham gia phối hợp triển khai như thế nào?",
       "luaChon": [
-        "A. Cho phép từng chiến sĩ hoạt động độc lập một mình ở các tầng khác nhau để mở rộng phạm vi tìm kiếm người bị nạn",
-        "B. Khi lên tầng mái có thể tháo bỏ dây bảo hiểm và không cần quan tâm đến hệ thống đường ống dẫn khí gas trên mái",
-        "C. Được phép đặt thang cứu nạn trên nền đất lún yếu và không cần cố định chân thang khi có áp suất đầu lăng hoặc gió đẩy",
-        "D. Tuyệt đối không được hoạt động độc lập khi tìm kiếm cứu nạn; khi lên tầng mái phải chú ý nguy cơ nổ hệ thống khí gas và sụp đổ cấu kiện"
+        "A. Ngừng hoàn toàn việc thương thuyết để giữ yên lặng, sau đó cho xe thang vươn nhanh từ dưới mặt đất áp sát trực diện vị trí nạn nhân đứng",
+        "B. Bật đèn chiếu sáng cường độ cao chiếu thẳng vào nạn nhân từ tòa nhà đối diện để buộc nạn nhân tự lùi trở vào hành lang an toàn",
+        "C. Nhân viên cảnh sát đánh lạc hướng sự chú ý của nạn nhân để các chiến sĩ CNCH đồng thời triển khai lưới cứu hộ hoặc thả dây xuống giải cứu chớp nhoáng kịp thời",
+        "D. Chờ nạn nhân tự rời khỏi lan can vào giữa phòng rồi mới bắt đầu lắp dựng đệm hơi và neo lưới cứu hộ nhằm rút ngắn thời gian triển khai"
       ]
     },
     {
       "ID": "CNCHDS016",
-      "cauHoi": "Khi tiến hành cứu nạn, cứu hộ trong trường hợp có nhiều người bị nạn cùng mắc kẹt dưới sâu dễ dẫn đến hoảng hốt, chen lấn xô đẩy tranh nhau lên thang hoặc dây cứu nạn, lực lượng CNCH phải xử lý thế nào?",
+      "cauHoi": "Khi tiến hành cứu nạn, cứu hộ trong trường hợp có nhiều người bị nạn cùng mắc kẹt dưới sâu dễ dẫn đến hoảng hốt, chen lấn xô đẩy tranh nhau lên thang ba hoặc dây cứu nạn, lực lượng CNCH phải xử lý thế nào?",
       "luaChon": [
-        "A. Kéo ngay thang ba và dây cứu nạn lên khỏi miệng hố và ngừng việc giải cứu cho đến khi nạn nhân tự hết hoảng loạn",
-        "B. Động viên, trấn an tinh thần của người bị nạn để họ bình tĩnh nghe theo và làm theo những chỉ dẫn của lực lượng CNCH",
-        "C. Dùng vòi nước phun mạnh từ trên miệng hố xuống vị trí người bị nạn để giải tán đám đông đang chen lấn dưới đáy hố",
-        "D. Cho phép tất cả những người bị nạn cùng bám lên một sợi dây cứu nạn đơn lẻ để kéo toàn bộ lên mặt đất trong một lần"
+        "A. Động viên, trấn an tinh thần của người bị nạn để họ bình tĩnh nghe theo và làm theo những chỉ dẫn của lực lượng CNCH",
+        "B. Rút ngay thang ba và dây cứu nạn lên khỏi miệng hố trong khoảng 15 phút để các nạn nhân tự ổn định trật tự trước khi thả phương tiện xuống lại",
+        "C. Cho phép nhiều nạn nhân còn khỏe cùng bám nối tiếp lên một sợi dây cứu nạn để kéo lên cùng một đợt nhằm giảm tâm lý lo lắng chờ đợi",
+        "D. Sử dụng loa cầm tay yêu cầu tất cả các nạn nhân đứng sát vào một góc đáy hố rồi chỉ thả dây kéo từng người một mà không cử chiến sĩ xuống điều phối"
       ]
     },
     {
       "ID": "CNCHSD017",
-      "cauHoi": "Trong công tác bảo đảm an toàn và phòng ngừa tai nạn thứ cấp khi cứu nạn tại hiện trường sập đổ công trình, đối với khu vực có nguy cơ sập đổ thứ cấp thì phải bố trí lực lượng như thế nào?",
+      "cauHoi": "Trong công tác phòng ngừa tai nạn thứ cấp khi cứu nạn, cứu hộ tại hiện trường sập đổ công trình, đối với khu vực có nguy cơ sập đổ thứ cấp thì chỉ huy phải tổ chức gia cố và bố trí lực lượng như thế nào?",
       "luaChon": [
         "A. Tiến hành gia cố chống sập đổ, đồng thời bố trí lực lượng CNCH ở mức thấp nhất có thể nhưng vẫn bảo đảm hiệu quả công tác",
-        "B. Tập trung tối đa toàn bộ quân số của tất cả các đơn vị đứng dày đặc ngay trên cấu kiện đang có nguy cơ sập đổ thứ cấp",
-        "C. Bỏ qua việc gia cố hay kê chèn cấu kiện để tiết kiệm thời gian và đưa ngay máy xúc hạng nặng đè lên mái nhà bị sập",
-        "D. Cho phép người nhà nạn nhân và phóng viên báo chí tự do đi lại trong vùng 1 để hỗ trợ tìm kiếm cùng chiến sĩ CNCH"
+        "B. Huy động tối đa quân số của các tổ CNCH cùng lúc vào khu vực nguy hiểm để hoàn thành giải cứu trong thời gian ngắn nhất trước khi sập đổ xảy ra",
+        "C. Đưa ngay các phương tiện cơ giới hạng nặng như máy xúc, cần cẩu vào sát tâm vùng sập đổ để nhấc bỏ cấu kiện thay cho việc gia cố kê chèn",
+        "D. Bố trí bổ sung lực lượng dân quân và tình nguyện viên vào hỗ trợ vận chuyển đất đá ngay trong Vùng 1 nhằm giảm tải cho chiến sĩ CNCH chuyên nghiệp"
       ]
     },
     {
       "ID": "CNCHSD018",
-      "cauHoi": "Khi chuyển nạn nhân đã được đặt garo cầm máu hoặc phòng hội chứng vùi lấp từ hiện trường sập đổ công trình đến bệnh viện, việc quản lý và chăm sóc phần chi thể có đặt garo phải tuân thủ quy định nào?",
+      "cauHoi": "Khi chuyển nạn nhân đã được đặt garô từ hiện trường sập đổ công trình đến bệnh viện gần nhất, việc quản lý và chăm sóc phần chi thể có đặt garô phải tuân thủ quy định nào?",
       "luaChon": [
-        "A. Phải dùng nhiều lớp chăn bông quấn kín và chườm nóng liên tục lên phần chân tay có đặt garo để giữ ấm tuyệt đối",
-        "B. Phải tháo bỏ hoàn toàn dây garo ngay trên xe cứu thương mà không cần theo dõi tình trạng chảy máu của vết thương",
-        "C. Phần chân, tay có garo phải được để lộ, không ủ ấm ngay cả khi trời lạnh và phải nới garo định kỳ để tránh hoại tử chi",
-        "D. Phải buộc chặt thêm một dây garo thứ hai đè lên vết thương và giữ nguyên không nới trong suốt nhiều ngày điều trị"
+        "A. Phần chân, tay có garô phải được băng kín bằng chăn giữ nhiệt khi thời tiết lạnh và duy trì siết chặt liên tục cho đến khi vào phòng phẫu thuật",
+        "B. Phải tháo bỏ hoàn toàn dây garô ngay sau khi đã đưa nạn nhân lên xe cứu thương để máu lưu thông tự nhiên trở lại toàn bộ vùng chi bị đè ép",
+        "C. Phần chân, tay có garô phải được để lộ, không ủ ấm ngay cả khi trời lạnh và phải nới garô 30–60 phút một lần để tránh hoại tử chi",
+        "D. Chỉ được phép nới garô sau mỗi 3–4 giờ vận chuyển đường dài và phải chườm nóng liên tục dọc theo phần chi phía dưới vị trí đặt garô"
       ]
     },
     {
       "ID": "CTCCTG019",
       "cauHoi": "Trong công tác kiểm soát an toàn khi tổ chức chữa cháy tại cơ sở tôn giáo có nhiều khói và nhiệt độ cao, các cán bộ chiến sĩ sử dụng mặt nạ phòng độc cách ly phải thực hiện chế độ báo cáo nào?",
       "luaChon": [
-        "A. Không cần báo cáo cho bộ phận tham mưu mà tự ước lượng thời gian làm việc cho đến khi cạn sạch dưỡng khí trong bình",
-        "B. Chỉ cần báo cáo một lần duy nhất sau khi đám cháy đã được dập tắt hoàn toàn và các đơn vị đã thu hồi phương tiện về đơn vị",
-        "C. Tự ý tháo mặt nạ phòng độc cách ly ra bên trong gian thờ đang đầy khói khí độc để nói chuyện trực tiếp với chỉ huy",
+        "A. Chỉ cần tự theo dõi đồng hồ áp suất trên thiết bị thở và báo cáo cho tổ trưởng khi còi báo động cạn khí của mặt nạ bắt đầu phát tín hiệu",
+        "B. Báo cáo tổng hợp một lần duy nhất cho Ban chỉ huy sau khi tổ chiến đấu hoàn thành ca làm việc và đã rút toàn bộ ra ngoài khu vực tập kết",
+        "C. Giao cho chiến sĩ phụ trách trạm bơm xe chữa cháy tự ước lượng thời gian sử dụng dưỡng khí căn cứ theo thời điểm mở van cấp nước của lăng",
         "D. Phải báo cho bộ phận tham mưu và thường xuyên cập nhật thông tin để ghi chép lại thời điểm vào đám cháy và lượng dưỡng khí trong bình"
       ]
     },
     {
       "ID": "CTCCTG020",
-      "cauHoi": "Do đặc điểm cơ sở tôn giáo gắn liền với tín ngưỡng của nhân dân, khi tham gia chữa cháy và cứu nạn tại cơ sở tôn giáo, cán bộ chiến sĩ Cảnh sát PCCC và CNCH cần đặc biệt lưu ý điều gì về tác phong?",
+      "cauHoi": "Do cơ sở tôn giáo gắn liền với tín ngưỡng và chứa đựng nhiều vấn đề nhạy cảm về an ninh, trật tự xã hội, khi làm nhiệm vụ chữa cháy, cứu nạn tại đây, cán bộ chiến sĩ Cảnh sát PCCC và CNCH phải đặc biệt chú ý điều gì về tác phong?",
       "luaChon": [
-        "A. Tự ý đập phá toàn bộ các đồ thờ cúng và tượng thờ không bị cháy đe dọa để mở rộng tối đa lối đi cho xe chữa cháy",
-        "B. Chú ý tác phong, cử chỉ, hành động phù hợp, chuẩn mực trước tín đồ và nhân dân, tránh bị đối tượng xấu lợi dụng, kích động",
-        "C. Cấm tuyệt đối người đứng đầu cơ sở tôn giáo và các chức sắc tôn giáo không được cung cấp thông tin về đặc điểm kiến trúc",
-        "D. Chỉ triển khai chữa cháy ở khu vực cổng tam quan bên ngoài mà không tiến vào cứu tài sản trong khu vực chính điện"
+        "A. Yêu cầu toàn bộ chức sắc và người đứng đầu cơ sở tôn giáo rời khỏi hiện trường ngay lập tức, không tham gia trao đổi thông tin về kiến trúc cơ sở",
+        "B. Chú ý tác phong, cử chỉ, hành động phù hợp, chuẩn mực trước tín đồ tôn giáo và nhân dân, tránh bị đối tượng xấu lợi dụng, kích động",
+        "C. Tuyệt đối không thực hiện bất kỳ biện pháp phá dỡ cấu kiện hay di dời đồ thờ tự nào ngay cả khi đám cháy đang đe dọa cháy lan diện rộng",
+        "D. Chỉ phối hợp với lực lượng dân phòng xử lý ở khu vực sân vườn bên ngoài và chờ văn bản chấp thuận của tổ chức tôn giáo mới tiến vào gian thờ"
       ]
     }
   ],
   "tuLuan": [
     {
       "ID": "TL001",
-      "cauHoi": "Đồng chí hãy trình bày công tác kiểm soát an toàn và những điểm cần lưu ý khi tổ chức chữa cháy nhà cao tầng, siêu cao tầng?",
-      "thangDiem": 2.0,
-      "ghiChu": "Thí sinh trình bày đầy đủ các ý chính theo quy chuẩn chiến thuật PCCC & CNCH."
+      "cauHoi": "Đồng chí hãy trình bày công tác kiểm soát an toàn cho lực lượng và phương tiện khi tổ chức chữa cháy nhà cao tầng, siêu cao tầng?",
+      "thangDiem": 2.0
     },
     {
       "ID": "TL002",
-      "cauHoi": "Đồng chí hãy trình bày cách tổ chức chữa cháy nhà liên kế trong ngõ hẹp, trong điều kiện thiếu nước và các biện pháp kiểm soát an toàn cho cán bộ chiến sĩ?",
-      "thangDiem": 2.0,
-      "ghiChu": "Thí sinh trình bày đầy đủ các ý chính theo quy chuẩn chiến thuật PCCC & CNCH."
+      "cauHoi": "Đồng chí hãy trình bày cách tổ chức chữa cháy nhà liên kế trong ngõ hẹp và trong điều kiện thiếu nước?",
+      "thangDiem": 2.0
     }
   ]
 }
